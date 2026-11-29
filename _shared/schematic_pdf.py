@@ -172,8 +172,9 @@ def identifiers(board: str, meta: media_meta.MediaMeta) -> tuple[bytes, str, str
     return digest.digest()[:16], document, instance
 
 
-def metadata(writer: PdfWriter, board: str) -> None:
-    """Write the document's metadata from its record (``media_meta``, the standard's 5.8)."""
+def metadata(writer: PdfWriter, board: str) -> bytes:
+    """Write the document's metadata from its record (``media_meta``, the standard's 5.8);
+    return the trailer /ID it sets."""
     meta = media_meta.record(f"{board}/schematic/{board}.pdf")
     file_id, document, instance = identifiers(board, meta)
     writer.metadata = {
@@ -189,7 +190,11 @@ def metadata(writer: PdfWriter, board: str) -> None:
     root[NameObject("/ViewerPreferences")] = DictionaryObject(
         {NameObject("/DisplayDocTitle"): BooleanObject(True)}
     )
-    writer._ID = ArrayObject([ByteStringObject(file_id), ByteStringObject(file_id)])
+    # pypdf has no public setter for the trailer /ID, only the private
+    # attribute it writes from (_file_identifiers since 7.2.0, _ID before),
+    # so finish() reads the written file back to prove it took.
+    writer._file_identifiers = ArrayObject([ByteStringObject(file_id), ByteStringObject(file_id)])
+    return file_id
 
 
 def finish(board: str, pdf: Path, links_file: Path | None = None) -> list[str]:
@@ -282,10 +287,13 @@ def finish(board: str, pdf: Path, links_file: Path | None = None) -> list[str]:
                 fit=Fit.xyz(left, top, zoom),
             )
     writer._root_object[NameObject("/PageMode")] = NameObject("/UseOutlines")
-    metadata(writer, board)
+    file_id = metadata(writer, board)
     kit.sort_fonts(writer)
     with open(pdf, "wb") as fh:
         writer.write(fh)
+    ids = PdfReader(pdf).trailer.get("/ID")
+    if not ids or [bytes(i.original_bytes) for i in ids] != [file_id, file_id]:
+        errors.append(f"{pdf.name}: the trailer /ID is not the one derived from its sources")
     return errors
 
 

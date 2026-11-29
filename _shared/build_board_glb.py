@@ -239,7 +239,7 @@ for a STEP, fast-simplification only for ``decimate``, fonttools only for
 
     pip install numpy==2.5.5 shapely==2.2.0 trimesh==5.2.2 mapbox_earcut==2.1.0 \\
         scipy==1.18.1 networkx==3.7 rtree==1.4.1 cascadio==0.1.1 \\
-        fast-simplification==0.2.0 fonttools==4.68.0
+        fast-simplification==0.2.0 fonttools==4.69.1
 
 Usage::
 
@@ -402,7 +402,7 @@ PINNED = {
     "rtree": "1.4.1",
     "cascadio": "0.1.1",
     "fast-simplification": "0.2.0",
-    "fonttools": "4.68.0",
+    "fonttools": "4.69.1",
 }
 #: The ``screen`` mesh's ``extras.uv``. Its words name three.js's switch for an
 #: upload with no vertical flip (``UNPACK_FLIP_Y_WEBGL`` off); they stay as they

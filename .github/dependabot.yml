@@ -38,6 +38,13 @@ updates:
     cooldown:
       default-days: 7
     groups:
+      # The four libraries each model's source.json records it was built
+      # with: their bump also needs the builder's PINNED, its docstring,
+      # legend_mesh.py, docs/models-and-drawings.md and every source.json
+      # re-recorded (_shared/build_board_glb.py --check --record), so it
+      # comes apart and never holds back the rest of the stack.
+      models:
+        patterns: ["numpy", "shapely", "mapbox-earcut", "fonttools"]
       python:
         patterns: ["*"]
   # The hook revisions of .pre-commit-config.yaml, the kit's and third parties'.

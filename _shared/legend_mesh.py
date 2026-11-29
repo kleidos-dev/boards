@@ -63,7 +63,7 @@ than w) the area is about w L and the outline about 2 L, so the figure is
 about w. It is what a reader weighs against its pixels a millimeter to decide
 whether the sheet is worth drawing at all (``build_board_glb.py``).
 
-Needs, beside the builder's libraries, ``pip install fonttools==4.68.0``.
+Needs, beside the builder's libraries, ``pip install fonttools==4.69.1``.
 """
 
 import math
