@@ -282,10 +282,10 @@
           "notes": "Input capacitors C16 10 uF/10 V and C18 100 nF/25 V; output C15 1 nF/25 V at SW, C21, C22, C25 10 uF/10 V on VDD_3V3."
         }
       ],
-      "notes": "The Stamp-S3A documentation lists the module's DC-DC as MUN3CAD01-SC; the Stamp sheet the Cardputer v1.1 page links draws JW5712. The part on a given unit is not confirmed here. On battery, with no USB, VIN_5V carries no supply and the module's VDD_3V3 comes from the carrier's SY8089 through M1 pin 28 (both sheets).",
+      "notes": "The Stamp-S3A page listed the module's DC-DC as MUN3CAD01-SC (the Internet Archive's capture of 2026-08-16); the page as read on 2026-12-10 names no DC-DC part. The Stamp sheet the Cardputer v1.1 page links draws JW5712. The part on a given unit is not confirmed here. On battery, with no USB, VIN_5V carries no supply and the module's VDD_3V3 comes from the carrier's SY8089 through M1 pin 28 (both sheets).",
       "src": [
         "v11-docs-print",
-        "stamp-s3a-docs",
+        "stamp-s3a-docs-2026-08",
         "stamp-schematic"
       ]
     },
@@ -1409,8 +1409,17 @@
       "mirror_of": "https://docs.m5stack.com/en/core/Stamp-S3A",
       "title": "Stamp-S3A (S007-V033), M5Stack documentation",
       "kind": "vendor_docs",
-      "checked": "2026-11-16",
-      "notes": "Read at Switch Science's mirror. The module page lists DC-DC MUN3CAD01-SC, the WS2812B-2020 RGB LED, the 2.4 GHz 3D antenna, 1.27 mm / 2.54 mm IO pitch, a 0.5 mm 12 P or 8 P LCD FPC, 26.0 x 18.0 x 4.7 mm and 2.9 g. The page links the same Sch_StampS3_v0.3.3.pdf as the Cardputer-Adv page."
+      "checked": "2026-12-10",
+      "notes": "Read at Switch Science's mirror, again on 2026-12-10. The module page lists the WS2812B-2020 RGB LED, the 2.4 GHz 3D antenna, 2.54 mm and 1.27 mm IO pitch, a 0.5 mm 12 P or 8 P LCD FPC, 26.0 x 18.0 x 4.7 mm and 2.9 g, under SKU S007-V033. Its specification table no longer has a DC-DC row and the page names no MUN3CAD01-SC; the part it listed is cited to the capture of 2026-08-16 (stamp-s3a-docs-2026-08). The page links the same Sch_StampS3_v0.3.3.pdf as the Cardputer-Adv page."
+    },
+    "stamp-s3a-docs-2026-08": {
+      "url": "https://web.archive.org/web/20260816134307id_/https://docs.m5stack.switch-science.com/en/core/Stamp-S3A",
+      "mirror_of": "https://docs.m5stack.com/en/core/Stamp-S3A",
+      "found_via": "stamp-s3a-docs",
+      "title": "Stamp-S3A (S007-V033), M5Stack documentation, as the Internet Archive captured it on 2026-08-16",
+      "kind": "vendor_docs",
+      "checked": "2026-12-10",
+      "notes": "The capture of Switch Science's mirror of 2026-08-16. Its specification table has a DC-DC row, MUN3CAD01-SC; the live page, read on 2026-12-10, has neither (stamp-s3a-docs)."
     },
     "esp32-s3-datasheet": {
       "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",

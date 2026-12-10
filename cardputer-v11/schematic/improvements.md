@@ -22,7 +22,7 @@ Status words: **settled** (a primary source makes it certain now; the element it
 | T09 | Ghost keys: no diodes in the matrix | The bookmarks: each switch between a Y line and a key line, no diode on page 2 | no entry (an inference about behavior, for the firmware to test) |
 | T10 | Where the base's pogo pins land on the carrier | The base sheet puts VBAT on JP1 and JP3, GND on JP2 and JP4; the carrier has JP1 on VBAT_IN, JP2 on GND, JP3 on BAT, JP4 on GND; no document says which pair the pins touch | needs bench (P04); the base stays off the drawing |
 | T11 | Part numbers the print leaves out (pads, keys, buttons, switches, connectors, ferrites, IR1) | No vendor document gives them | open |
-| T12 | The module's U104 (JW5712 on the sheet, MUN3CAD01-SC on the Stamp-S3A page), J101 / J103's `/NC`, C119's `4.3nH` | As on the Cardputer-Adv (its T03, T05, T06) | open; drawn as printed |
+| T12 | The module's U104 (JW5712 on the sheet, MUN3CAD01-SC on the Stamp-S3A page as captured on 2026-08-16, no DC-DC part on it as read on 2026-12-10), J101 / J103's `/NC`, C119's `4.3nH` | As on the Cardputer-Adv (its T03, T05, T06) | open; drawn as printed |
 
 ## Bench probes (when the unit arrives; none needs the case opened but P04)
 
