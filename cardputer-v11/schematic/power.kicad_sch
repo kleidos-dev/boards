@@ -1,0 +1,3369 @@
+(kicad_sch
+	(version 20250114)
+	(generator "kleidos_boards")
+	(generator_version "1.0")
+	(uuid "b62b5e56-484a-5585-856e-1eff4e920601")
+	(paper "A2")
+	(title_block
+		(title "M5Stack Cardputer v1.1 (K132-V11): Power tree and rails")
+		(date "2026-12-10")
+		(rev "1")
+		(company "Kleidos boards: connectivity documented from the vendor's public documentation")
+		(comment 1 "Sources: M5Stack Cardputer (2023-09-18) and Stamp-S3 v0.3.3 schematics; README.md")
+		(comment 2 "Values as documented. Layout and symbols: Kleidos boards")
+		(comment 3 "With Kleidos additions and corrections, listed on page 1")
+	)
+	(lib_symbols)
+	(text "Power tree and rails"
+		(exclude_from_sim no)
+		(at 15.24 20.32 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f11bf86e-ae71-58fb-8b8e-ba2353ca1676")
+	)
+	(text "Power tree"
+		(exclude_from_sim no)
+		(at 15.24 33.02 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "50283583-a2d1-5c66-b146-beae498ad835")
+	)
+	(rectangle
+		(start 15.24 34.7)
+		(end 39.37 41.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5655f7e4-f073-5476-9c52-95dffa1adc44")
+	)
+	(text "J1 Battery connector"
+		(exclude_from_sim no)
+		(at 16.51 37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "3a146a84-7937-58bb-85e2-dd99aaf72ad8")
+	)
+	(text "Header 2"
+		(exclude_from_sim no)
+		(at 16.51 39.3 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "ee5bb3f9-2561-5142-ad0b-4750205d89cd")
+	)
+	(rectangle
+		(start 43.18 34.7)
+		(end 67.31 41.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 127 230 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "801ab77e-b0f6-5e03-8c0e-01865d566bd3")
+	)
+	(text "BAT"
+		(exclude_from_sim no)
+		(at 44.45 37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "22df2d77-be7e-5891-9d6b-e0449aeefaf4")
+	)
+	(text "Li-ion cell"
+		(exclude_from_sim no)
+		(at 44.45 39.3 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "a7cbfb87-c01b-557c-90ec-0fc93881a5f7")
+	)
+	(rectangle
+		(start 71.12 34.7)
+		(end 95.25 41.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0c1ecaea-5a3d-5228-af73-11cae592ca4d")
+	)
+	(text "Q2 P-channel MOSFET"
+		(exclude_from_sim no)
+		(at 72.39 37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "80bcb875-303e-5477-a971-e2e27552c32a")
+	)
+	(text "LP3218DT1G"
+		(exclude_from_sim no)
+		(at 72.39 39.3 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "e9f4f099-5d2b-5da4-9b42-df2028b10a79")
+	)
+	(rectangle
+		(start 99.06 34.7)
+		(end 123.19 41.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5607f645-a28a-5e23-b799-c3f987d1dcee")
+	)
+	(text "Q3 P-channel MOSFET"
+		(exclude_from_sim no)
+		(at 100.33 37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "fc17abf4-7b1b-5057-864a-50a6a36340dd")
+	)
+	(text "LP3218DT1G"
+		(exclude_from_sim no)
+		(at 100.33 39.3 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "1633e496-390f-5022-88c9-3e41150127e5")
+	)
+	(rectangle
+		(start 127 52.48)
+		(end 151.13 59.28)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "03a632d1-834e-5c26-bfa5-45e4ffff69be")
+	)
+	(text "R1 Resistor"
+		(exclude_from_sim no)
+		(at 128.27 54.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "8d0dbaf2-bf28-5e3f-add2-2ff72d2868c0")
+	)
+	(text "0.8Ω"
+		(exclude_from_sim no)
+		(at 128.27 57.08 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "800cb703-ccea-5474-8d8b-f84ad45392d1")
+	)
+	(rectangle
+		(start 154.94 52.48)
+		(end 179.07 59.28)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b6525a75-2de8-5bf2-a2d5-54fdca33e2f2")
+	)
+	(text "U1 Li-ion charger"
+		(exclude_from_sim no)
+		(at 156.21 54.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "7a9355f9-2842-5694-a046-567d5842ef33")
+	)
+	(text "TP4057"
+		(exclude_from_sim no)
+		(at 156.21 57.08 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "0398133d-324b-5985-8a4c-79545ce52089")
+	)
+	(rectangle
+		(start 182.88 52.48)
+		(end 207.01 59.28)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 127 230 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3468532b-b5b1-5144-8015-8f6dd8f0b869")
+	)
+	(text "VBAT_IN"
+		(exclude_from_sim no)
+		(at 184.15 54.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "597316e0-a9fc-5fa1-a947-6863c8528798")
+	)
+	(text "Li-ion cell"
+		(exclude_from_sim no)
+		(at 184.15 57.08 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "8496cbf2-919f-535a-916a-6d83908483fe")
+	)
+	(rectangle
+		(start 210.82 52.48)
+		(end 234.95 59.28)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e49701c4-51a4-50c8-b387-c194ffcdf766")
+	)
+	(text "Q1 P-channel MOSFET"
+		(exclude_from_sim no)
+		(at 212.09 54.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "aea0647b-0de4-5ace-83d3-c6b79a40e613")
+	)
+	(text "LP3218DT1G"
+		(exclude_from_sim no)
+		(at 212.09 57.08 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "f2a944d7-cb55-5de3-aca4-dca1341eb776")
+	)
+	(rectangle
+		(start 238.76 52.48)
+		(end 262.89 59.28)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 127 230 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6ea012bb-1f7b-5151-856d-40fbaa7b1c10")
+	)
+	(text "VBAT_OUT"
+		(exclude_from_sim no)
+		(at 240.03 54.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "25bed69e-5189-5f42-a44d-389a5f291a1c")
+	)
+	(text "VBAT_IN or +5VIN"
+		(exclude_from_sim no)
+		(at 240.03 57.08 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "5b251715-07af-5674-8381-8f3571e8a941")
+	)
+	(text "K4"
+		(exclude_from_sim no)
+		(at 260.69 51.38 0)
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#1")
+		)
+		(uuid "4a2c30cc-512c-52dc-87a6-b22e5a3c3ec4")
+	)
+	(rectangle
+		(start 15.24 70.26)
+		(end 39.37 77.06)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "10ef60dc-098b-50bf-b2da-4f345b875d52")
+	)
+	(text "J102 USB-C"
+		(exclude_from_sim no)
+		(at 16.51 72.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "2faf37bc-5fdd-5b91-83db-ddfc07e96e5f")
+	)
+	(text "USB-TYPEC"
+		(exclude_from_sim no)
+		(at 16.51 74.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "d89aa0e4-5106-5457-8de6-321efa9d1c5d")
+	)
+	(text "K9"
+		(exclude_from_sim no)
+		(at 37.17 69.16 0)
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#1")
+		)
+		(uuid "e8ccff10-9c56-561d-8186-5f4c13132f9a")
+	)
+	(rectangle
+		(start 43.18 70.26)
+		(end 67.31 77.06)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 127 230 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2a95fe34-cb70-5a6f-8a91-06a22d462d54")
+	)
+	(text "USB_VBUS"
+		(exclude_from_sim no)
+		(at 44.45 72.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "c5adcaec-dcd7-5a90-922a-478cd6df6ba4")
+	)
+	(text "5 V"
+		(exclude_from_sim no)
+		(at 44.45 74.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "870d439f-4db9-5079-9250-c69a4022e09a")
+	)
+	(rectangle
+		(start 71.12 70.26)
+		(end 95.25 77.06)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1da2c446-5905-5930-b086-257cbf7daa57")
+	)
+	(text "F101 PPTC fuse"
+		(exclude_from_sim no)
+		(at 72.39 72.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "88b02d08-90b6-56c4-810d-2d47b7ed4222")
+	)
+	(text "6V/1A/PPTC"
+		(exclude_from_sim no)
+		(at 72.39 74.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "15f28b50-f894-5d45-878a-86a729a4711a")
+	)
+	(rectangle
+		(start 99.06 70.26)
+		(end 123.19 77.06)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 127 230 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a7b7b9cf-2bed-5d34-b400-4ec754298ef2")
+	)
+	(text "+5VIN"
+		(exclude_from_sim no)
+		(at 100.33 72.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "fe326e7c-4b4b-5ed2-a7bf-33ec49facb5c")
+	)
+	(text "5 V"
+		(exclude_from_sim no)
+		(at 100.33 74.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "e93c501f-99a7-5c52-ac6b-0fab2a28e60b")
+	)
+	(rectangle
+		(start 127 70.26)
+		(end 151.13 77.06)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2cdf2737-39c1-508b-98ce-038b4f6512a1")
+	)
+	(text "D1 Schottky diode"
+		(exclude_from_sim no)
+		(at 128.27 72.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "a2539fae-6a8c-5851-adb9-c4123da1c63c")
+	)
+	(text "SS34"
+		(exclude_from_sim no)
+		(at 128.27 74.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "412db5dc-8cf9-572d-a801-3121df8b49d6")
+	)
+	(rectangle
+		(start 266.7 70.26)
+		(end 290.83 77.06)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d3df0b80-51a9-5ae0-8b24-23e15b457db5")
+	)
+	(text "R2 Resistor"
+		(exclude_from_sim no)
+		(at 267.97 72.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "0ff9ef0f-9341-5942-9416-a1f88097fb11")
+	)
+	(text "0Ω"
+		(exclude_from_sim no)
+		(at 267.97 74.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "156c768b-c7d0-5ec5-99dc-4ceb0fc82cbf")
+	)
+	(rectangle
+		(start 294.64 69.11)
+		(end 318.77 78.21)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7818c96f-4a91-5f29-9079-b119e33daf75")
+	)
+	(text "U2 Boost converter"
+		(exclude_from_sim no)
+		(at 295.91 71.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "eb40c2a6-4217-55b9-892b-7e8c17f9981e")
+	)
+	(text "SY7088"
+		(exclude_from_sim no)
+		(at 295.91 73.71 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "183839d5-f378-54e3-82a6-1139659c3f35")
+	)
+	(text "EN U2_IN"
+		(exclude_from_sim no)
+		(at 295.91 76.01 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "f1486fb6-787c-543e-8ee6-ba2cf263eb8b")
+	)
+	(rectangle
+		(start 322.58 70.26)
+		(end 346.71 77.06)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 127 230 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "caa43a27-9471-502e-aa5c-0c2967aa803c")
+	)
+	(text "BOOST_OUT"
+		(exclude_from_sim no)
+		(at 323.85 72.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "cbe99d51-77fd-54e7-a0b6-432974218bda")
+	)
+	(text "5.03 V"
+		(exclude_from_sim no)
+		(at 323.85 74.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "fa09ce14-8b25-55ad-818c-057ddb8f7b4a")
+	)
+	(rectangle
+		(start 350.52 70.26)
+		(end 374.65 77.06)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "85d9d1a8-c325-5f9e-b9a6-972c8b2b82d4")
+	)
+	(text "D2 Schottky diode"
+		(exclude_from_sim no)
+		(at 351.79 72.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "8cfe09a3-f438-5e18-baca-55e4aeab692a")
+	)
+	(text "SS34"
+		(exclude_from_sim no)
+		(at 351.79 74.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "fc285287-54b8-5cce-9f32-b3d22ba95b40")
+	)
+	(rectangle
+		(start 378.46 70.26)
+		(end 402.59 77.06)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 127 230 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1b2e9d2c-ce8c-5a5a-8d24-976cfa8e6d1f")
+	)
+	(text "+5VOUT"
+		(exclude_from_sim no)
+		(at 379.73 72.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "cddbf94d-7498-5e76-8089-cf76cfe74087")
+	)
+	(text "5 V"
+		(exclude_from_sim no)
+		(at 379.73 74.86 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "6a1b94d5-0382-5dac-a800-03a02918f8b9")
+	)
+	(rectangle
+		(start 266.7 86.89)
+		(end 290.83 95.99)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b25b3c06-6449-5c53-9338-3fb7ba9bdbe5")
+	)
+	(text "U4 Buck converter"
+		(exclude_from_sim no)
+		(at 267.97 89.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "ce15e4cc-9041-574f-90d1-28150fa819ab")
+	)
+	(text "SY8089"
+		(exclude_from_sim no)
+		(at 267.97 91.49 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "15c17448-9205-5d7f-a107-3815ea0f6224")
+	)
+	(text "always on"
+		(exclude_from_sim no)
+		(at 267.97 93.79 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "cc24407f-637d-5f5b-a6a1-fb6d171538b7")
+	)
+	(rectangle
+		(start 294.64 88.04)
+		(end 318.77 94.84)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fb0b4b70-ff63-5a4f-83b8-e3837428a643")
+	)
+	(text "L2 Inductor"
+		(exclude_from_sim no)
+		(at 295.91 90.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "aeab239e-1928-5371-a05d-b1a275a6a0e2")
+	)
+	(text "3015 4.7uH"
+		(exclude_from_sim no)
+		(at 295.91 92.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "6da4529b-5074-5961-937a-8c336fdf7f4b")
+	)
+	(rectangle
+		(start 322.58 88.04)
+		(end 346.71 94.84)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 127 230 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "34491ab2-f33b-583c-a810-3675e148bf4e")
+	)
+	(text "+3.3V"
+		(exclude_from_sim no)
+		(at 323.85 90.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "776b5c37-6959-5373-b254-cc238ae54d05")
+	)
+	(text "3.3 V"
+		(exclude_from_sim no)
+		(at 323.85 92.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "1a39af68-dda7-5be1-9306-bc0b8360dff7")
+	)
+	(text "K6"
+		(exclude_from_sim no)
+		(at 344.51 86.94 0)
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#1")
+		)
+		(uuid "0a623cb6-066d-5720-b48b-03e09d243cb3")
+	)
+	(rectangle
+		(start 350.52 86.89)
+		(end 374.65 95.99)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0235dca5-9566-5437-ba6c-3993e4f23626")
+	)
+	(text "U102 Load switch"
+		(exclude_from_sim no)
+		(at 351.79 89.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "6e9e270f-6cc9-5e01-ac18-b6f22eafb646")
+	)
+	(text "AW35122FDR"
+		(exclude_from_sim no)
+		(at 351.79 91.49 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "a7272074-f3da-5a4c-bccd-411bd3b7a958")
+	)
+	(text "EN DISP_BL"
+		(exclude_from_sim no)
+		(at 351.79 93.79 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "a2c525ee-1297-54e7-b226-753aa4abc349")
+	)
+	(rectangle
+		(start 378.46 88.04)
+		(end 402.59 94.84)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 127 230 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "caad2e73-eae6-5bf8-9667-bf0360c2f440")
+	)
+	(text "BL_3V3"
+		(exclude_from_sim no)
+		(at 379.73 90.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "f517e196-b17b-5b92-884d-c6f6ab4b9fd5")
+	)
+	(text "3.3 V"
+		(exclude_from_sim no)
+		(at 379.73 92.64 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "345a8fad-4802-560c-9d6d-73935eb235a9")
+	)
+	(rectangle
+		(start 127 104.67)
+		(end 151.13 113.77)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "39d5615b-ea17-5b50-89ca-c3d81bce5013")
+	)
+	(text "U104 Buck converter"
+		(exclude_from_sim no)
+		(at 128.27 106.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "b5a50654-2c12-51e8-9277-972f6d47bbf2")
+	)
+	(text "JW5712"
+		(exclude_from_sim no)
+		(at 128.27 109.27 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "36351e4c-b345-5bca-a941-258d393d457b")
+	)
+	(text "EN U104_EN"
+		(exclude_from_sim no)
+		(at 128.27 111.57 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "86c25f45-f92e-54e8-b3b8-b2fd713f7459")
+	)
+	(rectangle
+		(start 350.52 105.82)
+		(end 374.65 112.62)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f34cd40b-dcc6-53d6-b882-e4009a517ed3")
+	)
+	(text "FB1 Ferrite bead"
+		(exclude_from_sim no)
+		(at 351.79 108.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "4babe9c0-c4f4-52fa-9134-76d6af5c3ba4")
+	)
+	(text "120Ω/MB"
+		(exclude_from_sim no)
+		(at 351.79 110.42 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "13a6e9b8-1c42-5152-871d-316b4a227569")
+	)
+	(rectangle
+		(start 378.46 105.82)
+		(end 402.59 112.62)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 127 230 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b07b7c6b-1892-5c21-990a-ed0c6eb5a0e9")
+	)
+	(text "AMP_VDD"
+		(exclude_from_sim no)
+		(at 379.73 108.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "0c929ac2-82ae-5c66-92a3-9475f5f58fee")
+	)
+	(text "3.3 V"
+		(exclude_from_sim no)
+		(at 379.73 110.42 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "289ba492-5bae-5e47-b093-0a3e6d60288d")
+	)
+	(rectangle
+		(start 99.06 123.6)
+		(end 123.19 130.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 127 230 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1b4a297b-adce-5179-9b57-1ef6555de1fd")
+	)
+	(text "+5VOUT"
+		(exclude_from_sim no)
+		(at 100.33 125.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "9bba24bf-186e-5b94-8baf-1bfce8d94d95")
+	)
+	(text "5 V"
+		(exclude_from_sim no)
+		(at 100.33 128.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "382ab262-a3ae-58da-a230-91faf7feaa48")
+	)
+	(rectangle
+		(start 127 123.6)
+		(end 151.13 130.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 224 224 224 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8ac2b530-0d3a-5669-b223-4c220293a8e9")
+	)
+	(text "SW2 SPDT switch"
+		(exclude_from_sim no)
+		(at 128.27 125.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "cd0ab412-9dc6-5c1c-99ad-78215970503e")
+	)
+	(text "SW-SPDT"
+		(exclude_from_sim no)
+		(at 128.27 128.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "e1d4d892-0574-56bb-80f4-cdcba5d580eb")
+	)
+	(rectangle
+		(start 154.94 123.6)
+		(end 179.07 130.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 127 230 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "96a6cd88-c33b-5c77-be4c-97e8114cf428")
+	)
+	(text "+5VGrove"
+		(exclude_from_sim no)
+		(at 156.21 125.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "e94d80ef-379a-56d9-9a9a-d99fc8a21008")
+	)
+	(text "5 V"
+		(exclude_from_sim no)
+		(at 156.21 128.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "b0451454-95ec-5b6a-939f-30d4b14d6542")
+	)
+	(polyline
+		(pts
+			(xy 39.37 38.1)
+			(xy 41.91 38.1)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a94443dc-6033-5222-a762-68b5386d4208")
+	)
+	(polyline
+		(pts
+			(xy 41.91 37.465)
+			(xy 43.18 38.1)
+			(xy 41.91 38.735)
+			(xy 41.91 37.465)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "83298cc3-760a-5be7-bf13-37359810edfa")
+	)
+	(polyline
+		(pts
+			(xy 67.31 38.1)
+			(xy 69.85 38.1)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "41ef1392-52fc-5af6-b805-b367788c6227")
+	)
+	(polyline
+		(pts
+			(xy 69.85 37.465)
+			(xy 71.12 38.1)
+			(xy 69.85 38.735)
+			(xy 69.85 37.465)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "1d82c343-4020-562e-83a5-fd21a820acc7")
+	)
+	(polyline
+		(pts
+			(xy 95.25 38.1)
+			(xy 97.79 38.1)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c503c64b-104e-5503-9691-922542f42045")
+	)
+	(polyline
+		(pts
+			(xy 97.79 37.465)
+			(xy 99.06 38.1)
+			(xy 97.79 38.735)
+			(xy 97.79 37.465)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "54a9d836-bbaa-5db0-a715-4a5313274519")
+	)
+	(polyline
+		(pts
+			(xy 123.19 38.1)
+			(xy 180.975 38.1)
+			(xy 180.975 55.88)
+			(xy 181.61 55.88)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8648d416-01a0-5a79-8acb-749a395c3c66")
+	)
+	(polyline
+		(pts
+			(xy 181.61 55.245)
+			(xy 182.88 55.88)
+			(xy 181.61 56.515)
+			(xy 181.61 55.245)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "eaa4be5f-69a0-58c0-afe3-3d63444f1888")
+	)
+	(polyline
+		(pts
+			(xy 39.37 73.66)
+			(xy 41.91 73.66)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a68728fc-f5bb-5cf9-9c27-47a4445ffc58")
+	)
+	(polyline
+		(pts
+			(xy 41.91 73.025)
+			(xy 43.18 73.66)
+			(xy 41.91 74.295)
+			(xy 41.91 73.025)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "c728c2ec-a4e7-5306-8002-1ca53dd3803f")
+	)
+	(polyline
+		(pts
+			(xy 67.31 73.66)
+			(xy 69.85 73.66)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b219528f-f369-5199-937c-e3716c82a055")
+	)
+	(polyline
+		(pts
+			(xy 69.85 73.025)
+			(xy 71.12 73.66)
+			(xy 69.85 74.295)
+			(xy 69.85 73.025)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "cfb33057-a685-527c-97ed-1f17fecbf311")
+	)
+	(polyline
+		(pts
+			(xy 95.25 73.66)
+			(xy 97.79 73.66)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d13cd860-1513-5183-8e58-fadfb6aab17c")
+	)
+	(polyline
+		(pts
+			(xy 97.79 73.025)
+			(xy 99.06 73.66)
+			(xy 97.79 74.295)
+			(xy 97.79 73.025)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "05e2df97-3653-5951-bda6-422b82d641d9")
+	)
+	(polyline
+		(pts
+			(xy 123.19 73.66)
+			(xy 125.095 73.66)
+			(xy 125.095 55.88)
+			(xy 125.73 55.88)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "34bc7b9d-5009-564f-8623-537fcbd5aadc")
+	)
+	(polyline
+		(pts
+			(xy 125.73 55.245)
+			(xy 127 55.88)
+			(xy 125.73 56.515)
+			(xy 125.73 55.245)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "61e1f0bc-beef-552c-a28e-28bcfa3c01e1")
+	)
+	(polyline
+		(pts
+			(xy 151.13 55.88)
+			(xy 153.67 55.88)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8fb4d7ac-6923-539b-8831-063852ccf3ac")
+	)
+	(polyline
+		(pts
+			(xy 153.67 55.245)
+			(xy 154.94 55.88)
+			(xy 153.67 56.515)
+			(xy 153.67 55.245)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "4df53344-a8cb-5640-a89d-dd2c47f8d3c5")
+	)
+	(polyline
+		(pts
+			(xy 179.07 55.88)
+			(xy 181.61 55.88)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8fcef1df-0092-5612-990f-36bd9bd4375e")
+	)
+	(polyline
+		(pts
+			(xy 181.61 55.245)
+			(xy 182.88 55.88)
+			(xy 181.61 56.515)
+			(xy 181.61 55.245)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "636544f0-0c35-5c9a-b3e4-09475c23c3d4")
+	)
+	(polyline
+		(pts
+			(xy 207.01 55.88)
+			(xy 209.55 55.88)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1febd7e6-6be1-5d98-b27a-8f02de200e23")
+	)
+	(polyline
+		(pts
+			(xy 209.55 55.245)
+			(xy 210.82 55.88)
+			(xy 209.55 56.515)
+			(xy 209.55 55.245)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "517d0c66-a1ac-5f3d-ba6f-c37d0bfc2f73")
+	)
+	(polyline
+		(pts
+			(xy 234.95 55.88)
+			(xy 237.49 55.88)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ce22049c-684c-50d7-ae0f-d9304e8abc25")
+	)
+	(polyline
+		(pts
+			(xy 237.49 55.245)
+			(xy 238.76 55.88)
+			(xy 237.49 56.515)
+			(xy 237.49 55.245)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "7be3955c-16c5-5be0-8487-b0d15fc1e4d0")
+	)
+	(polyline
+		(pts
+			(xy 123.19 73.66)
+			(xy 125.73 73.66)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8c1a76eb-5c44-5ae1-84a7-68428e1a4f32")
+	)
+	(polyline
+		(pts
+			(xy 125.73 73.025)
+			(xy 127 73.66)
+			(xy 125.73 74.295)
+			(xy 125.73 73.025)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "91f0a7f9-25eb-5ca7-844c-206a778fbeaf")
+	)
+	(polyline
+		(pts
+			(xy 151.13 73.66)
+			(xy 236.855 73.66)
+			(xy 236.855 55.88)
+			(xy 237.49 55.88)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dbb94feb-b68a-5cf3-9d50-e343079236fa")
+	)
+	(polyline
+		(pts
+			(xy 237.49 55.245)
+			(xy 238.76 55.88)
+			(xy 237.49 56.515)
+			(xy 237.49 55.245)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "05a0b4ae-c2da-568f-b301-e477f1630070")
+	)
+	(polyline
+		(pts
+			(xy 262.89 55.88)
+			(xy 264.795 55.88)
+			(xy 264.795 73.66)
+			(xy 265.43 73.66)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ebf8cfa0-9336-5a94-aa99-4c9962f3bb8d")
+	)
+	(polyline
+		(pts
+			(xy 265.43 73.025)
+			(xy 266.7 73.66)
+			(xy 265.43 74.295)
+			(xy 265.43 73.025)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "72281dcd-138e-5243-ab05-2f7d73c1b56d")
+	)
+	(polyline
+		(pts
+			(xy 290.83 73.66)
+			(xy 293.37 73.66)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3b740ffe-6dfc-50ea-a997-0f23f64ce0b3")
+	)
+	(polyline
+		(pts
+			(xy 293.37 73.025)
+			(xy 294.64 73.66)
+			(xy 293.37 74.295)
+			(xy 293.37 73.025)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "e8438082-34f3-51b3-872f-536db96028ef")
+	)
+	(polyline
+		(pts
+			(xy 318.77 73.66)
+			(xy 321.31 73.66)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "351693b5-287e-56c9-a9f2-a48c076e2156")
+	)
+	(polyline
+		(pts
+			(xy 321.31 73.025)
+			(xy 322.58 73.66)
+			(xy 321.31 74.295)
+			(xy 321.31 73.025)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "09648fb9-cb5c-5ee7-a1d5-7650968071a6")
+	)
+	(polyline
+		(pts
+			(xy 346.71 73.66)
+			(xy 349.25 73.66)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0e5efc8c-576c-5d5b-926e-3e21d366248b")
+	)
+	(polyline
+		(pts
+			(xy 349.25 73.025)
+			(xy 350.52 73.66)
+			(xy 349.25 74.295)
+			(xy 349.25 73.025)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "5d88c632-7256-517a-8d30-274afea5010b")
+	)
+	(polyline
+		(pts
+			(xy 374.65 73.66)
+			(xy 377.19 73.66)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "59dff8bc-f4a8-5e99-b920-9cfa9065e666")
+	)
+	(polyline
+		(pts
+			(xy 377.19 73.025)
+			(xy 378.46 73.66)
+			(xy 377.19 74.295)
+			(xy 377.19 73.025)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "011d278c-e126-507c-a9b2-0ebd6917bdf2")
+	)
+	(polyline
+		(pts
+			(xy 262.89 55.88)
+			(xy 264.795 55.88)
+			(xy 264.795 91.44)
+			(xy 265.43 91.44)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5562a946-e8b2-5941-b83f-33799155d963")
+	)
+	(polyline
+		(pts
+			(xy 265.43 90.805)
+			(xy 266.7 91.44)
+			(xy 265.43 92.075)
+			(xy 265.43 90.805)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "5c706622-a6cb-59a2-a914-a8eefbf4f5df")
+	)
+	(polyline
+		(pts
+			(xy 290.83 91.44)
+			(xy 293.37 91.44)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f45f708f-b829-54fe-850a-e311efc18f10")
+	)
+	(polyline
+		(pts
+			(xy 293.37 90.805)
+			(xy 294.64 91.44)
+			(xy 293.37 92.075)
+			(xy 293.37 90.805)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "92ecf280-6bc2-527a-b119-21e88d3f2479")
+	)
+	(polyline
+		(pts
+			(xy 318.77 91.44)
+			(xy 321.31 91.44)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d6288343-d2bb-5d94-bc52-ccd92f6e9ee4")
+	)
+	(polyline
+		(pts
+			(xy 321.31 90.805)
+			(xy 322.58 91.44)
+			(xy 321.31 92.075)
+			(xy 321.31 90.805)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "fc2afe6c-b10a-56cb-b4b0-deb2b3b94f3f")
+	)
+	(polyline
+		(pts
+			(xy 123.19 73.66)
+			(xy 125.095 73.66)
+			(xy 125.095 109.22)
+			(xy 125.73 109.22)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5797b275-ee80-59cc-8f3b-63caf2490c6a")
+	)
+	(polyline
+		(pts
+			(xy 125.73 108.585)
+			(xy 127 109.22)
+			(xy 125.73 109.855)
+			(xy 125.73 108.585)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "01cec480-d2b9-5dea-a46a-8536092da00d")
+	)
+	(polyline
+		(pts
+			(xy 151.13 109.22)
+			(xy 320.675 109.22)
+			(xy 320.675 91.44)
+			(xy 321.31 91.44)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3f553733-4cd5-54a2-8412-fc9dc0c7bb98")
+	)
+	(polyline
+		(pts
+			(xy 321.31 90.805)
+			(xy 322.58 91.44)
+			(xy 321.31 92.075)
+			(xy 321.31 90.805)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "c2b1e502-319e-5dd0-a0a6-c39c0f80ebda")
+	)
+	(polyline
+		(pts
+			(xy 346.71 91.44)
+			(xy 349.25 91.44)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5c643d16-b5ca-5032-95d8-7110d276105f")
+	)
+	(polyline
+		(pts
+			(xy 349.25 90.805)
+			(xy 350.52 91.44)
+			(xy 349.25 92.075)
+			(xy 349.25 90.805)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "be10f7cf-2f72-58ac-9492-3a84c71a997d")
+	)
+	(polyline
+		(pts
+			(xy 374.65 91.44)
+			(xy 377.19 91.44)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b5ab4867-ccbb-57c4-875f-e409b298bcde")
+	)
+	(polyline
+		(pts
+			(xy 377.19 90.805)
+			(xy 378.46 91.44)
+			(xy 377.19 92.075)
+			(xy 377.19 90.805)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "b2f1ec44-b009-5b20-88a9-f699f34bda64")
+	)
+	(polyline
+		(pts
+			(xy 346.71 91.44)
+			(xy 348.615 91.44)
+			(xy 348.615 109.22)
+			(xy 349.25 109.22)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a7aed93d-9f79-55a7-978a-bc0175216c58")
+	)
+	(polyline
+		(pts
+			(xy 349.25 108.585)
+			(xy 350.52 109.22)
+			(xy 349.25 109.855)
+			(xy 349.25 108.585)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "5b46e3a3-ccf9-5fc0-9d49-d1a012b0a43f")
+	)
+	(polyline
+		(pts
+			(xy 374.65 109.22)
+			(xy 377.19 109.22)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d3e4d70c-e61a-5c90-97ae-18d7b8297dc8")
+	)
+	(polyline
+		(pts
+			(xy 377.19 108.585)
+			(xy 378.46 109.22)
+			(xy 377.19 109.855)
+			(xy 377.19 108.585)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "8267b76b-8bd4-54a5-81a7-aeba20bc4490")
+	)
+	(polyline
+		(pts
+			(xy 123.19 73.66)
+			(xy 125.095 73.66)
+			(xy 125.095 127)
+			(xy 125.73 127)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a2357708-a25f-538c-a2c2-0336563093cd")
+	)
+	(polyline
+		(pts
+			(xy 125.73 126.365)
+			(xy 127 127)
+			(xy 125.73 127.635)
+			(xy 125.73 126.365)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "f2a4ee13-088a-5164-a0e3-b7f0cc6c2820")
+	)
+	(polyline
+		(pts
+			(xy 123.19 127)
+			(xy 125.73 127)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "86e65009-4f59-566d-bd0c-70c019a4c623")
+	)
+	(polyline
+		(pts
+			(xy 125.73 126.365)
+			(xy 127 127)
+			(xy 125.73 127.635)
+			(xy 125.73 126.365)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "a02ea5a3-dbb5-544b-a69b-7c2f37e68fab")
+	)
+	(polyline
+		(pts
+			(xy 151.13 127)
+			(xy 153.67 127)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9becd210-a988-5dd2-acc4-168d0a0fe5a4")
+	)
+	(polyline
+		(pts
+			(xy 153.67 126.365)
+			(xy 154.94 127)
+			(xy 153.67 127.635)
+			(xy 153.67 126.365)
+		)
+		(stroke
+			(width 0.2)
+			(type solid)
+			(color 136 153 170 1)
+		)
+		(fill
+			(type color)
+			(color 136 153 170 1)
+		)
+		(uuid "3762936b-5303-5f03-b060-1e031dade15b")
+	)
+	(text "+5VOUT is drawn twice: D2 feeds it from the boost, and SW2 takes it (or +5VIN) for the Grove port. Q2 and Q3, back to back, pass the cell to VBAT_IN as SW1 sets Q3's gate (Q2's is on GND); Q1 passes VBAT_IN to VBAT_OUT, its gate held by the CN809J U3 that watches +5VIN. The module's U104 and the carrier's U4 both drive +3.3V; FB1 takes it to the amplifier's AMP_VDD."
+		(exclude_from_sim no)
+		(at 15.24 135.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d5b7de3-29bb-5808-acf8-ac61b988ad4f")
+	)
+	(text "Rails"
+		(exclude_from_sim no)
+		(at 15.24 145.64 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4860bd33-8aed-57f8-99f7-2fb6852c7853")
+	)
+	(text "Rail"
+		(exclude_from_sim no)
+		(at 15.24 150.085 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "9e5a4034-0221-5469-87f7-a988c648253d")
+	)
+	(text "Nominal"
+		(exclude_from_sim no)
+		(at 27.94 150.085 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ee8823ad-53e5-57fc-8ca7-203b9726e240")
+	)
+	(text "What feeds it, and what it supplies"
+		(exclude_from_sim no)
+		(at 49.53 150.085 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "99d65449-1a55-569d-8d53-438db5a1a9d0")
+	)
+	(text "Enable"
+		(exclude_from_sim no)
+		(at 130.81 150.085 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4979b142-cb42-5689-b3b5-be2ff7e407a4")
+	)
+	(text "Drawn at"
+		(exclude_from_sim no)
+		(at 179.07 150.085 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5f4d535f-de31-57ec-8e29-8853c7a211a1")
+	)
+	(polyline
+		(pts
+			(xy 15.24 151.685)
+			(xy 195.58 151.685)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b6715ed1-4347-5669-86a7-5059fd9525d6")
+	)
+	(text "USB_VBUS"
+		(exclude_from_sim no)
+		(at 15.24 153.425 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "99ddd6f4-cad0-5d25-8d94-311b9bffbbc5")
+	)
+	(text "5 V"
+		(exclude_from_sim no)
+		(at 27.94 153.425 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c5c42cb0-bdcc-541b-8778-5287fd07671e")
+	)
+	(text "USB-C VBUS on the module (J102), into the fuse F101 6V/1A/PPTC."
+		(exclude_from_sim no)
+		(at 49.53 153.425 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f3f74332-d2fd-5591-a1bc-1c1208957afb")
+	)
+	(text "4/E1"
+		(exclude_from_sim no)
+		(at 179.07 153.425 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "c2f5db76-2f31-5d82-9b08-8a8734acc1e1")
+	)
+	(text "+5VIN"
+		(exclude_from_sim no)
+		(at 15.24 155.965 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "59d160a8-f059-58cf-94ae-37f8a26a6ff9")
+	)
+	(text "5 V"
+		(exclude_from_sim no)
+		(at 27.94 155.965 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5fa50a71-8a7b-5a0f-a949-73f27d47e15d")
+	)
+	(text "USB VBUS after F101 (the module's VIN_5V, on M101 pin 13 / P1 pin 13)."
+		(exclude_from_sim no)
+		(at 49.53 155.965 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0a055e33-cb82-5fdf-b4d0-9ac8e8beffc8")
+	)
+	(text "Feeds the module's buck U104 and its LCD connector J101 pin 12, and on"
+		(exclude_from_sim no)
+		(at 49.53 158.505 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7349b5bc-b554-509b-8894-e928f37f8668")
+	)
+	(text "the carrier the charger U1 (through R1 0.8Ω), the supervisor U3, D1"
+		(exclude_from_sim no)
+		(at 49.53 161.045 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "54762aea-9972-5089-8748-21211ac7f681")
+	)
+	(text "into VBAT_OUT and SW2."
+		(exclude_from_sim no)
+		(at 49.53 163.585 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e3b4da24-4721-59dd-863f-b6b63765ec5d")
+	)
+	(text "2/A2"
+		(exclude_from_sim no)
+		(at 179.07 155.965 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "64e854b9-57bc-5ca6-900a-3c8dca0b7c30")
+	)
+	(text "4/F4"
+		(exclude_from_sim no)
+		(at 184.82 155.965 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "d4ac1499-cffc-5ba4-9fc9-fa4eac627326")
+	)
+	(text "BAT"
+		(exclude_from_sim no)
+		(at 15.24 166.125 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7b3bbb9d-bbeb-5c6c-9595-4ad859e37108")
+	)
+	(text "Li-ion cell"
+		(exclude_from_sim no)
+		(at 27.94 166.125 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cba6a609-568b-589b-8c45-6ace329cc911")
+	)
+	(text "The internal cell's connector J1 (BAT+ pin 2, BAT- pin 1), with the"
+		(exclude_from_sim no)
+		(at 49.53 166.125 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a14b1690-c204-59c7-ad6e-096233b52561")
+	)
+	(text "pads JP3 (BAT) and JP4 (GND); to Q2."
+		(exclude_from_sim no)
+		(at 49.53 168.665 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ef62ab45-eda5-5c25-ba94-fadbb4fdac8f")
+	)
+	(text "2/A4"
+		(exclude_from_sim no)
+		(at 179.07 166.125 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "8b7b67d9-2487-5ddb-8f2f-8c5fafef8647")
+	)
+	(text "VBAT_IN"
+		(exclude_from_sim no)
+		(at 15.24 171.205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dcd9b5ab-b3b6-55b9-b059-3bbba26be682")
+	)
+	(text "Li-ion cell"
+		(exclude_from_sim no)
+		(at 27.94 171.205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "19475a49-8cd9-5430-89a8-d91aab5e5c23")
+	)
+	(text "U1 TP4057 charger output (BAT, PROG R5 3.3KΩ), with the pad JP1;"
+		(exclude_from_sim no)
+		(at 49.53 171.205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "44171c78-c1e9-5194-93b1-79edff4e0253")
+	)
+	(text "joined to BAT through Q2 and Q3, back to back (Q2's gate on GND; SW1"
+		(exclude_from_sim no)
+		(at 49.53 173.745 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad5377ff-3692-532f-b95a-ab54787d1fc8")
+	)
+	(text "sets Q3's through R9). Divided by R8 / R12 100KΩ to G10."
+		(exclude_from_sim no)
+		(at 49.53 176.285 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "42148f6c-068c-5f29-ba3d-3e7356aab468")
+	)
+	(text "2/A1"
+		(exclude_from_sim no)
+		(at 179.07 171.205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "220683b5-1d91-5887-a284-ac04ff927efc")
+	)
+	(text "VBAT_OUT"
+		(exclude_from_sim no)
+		(at 15.24 178.825 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7ff58258-05c7-594c-b4bc-23092bd028ff")
+	)
+	(text "VBAT_IN or +5VIN"
+		(exclude_from_sim no)
+		(at 27.94 178.825 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "60694f24-b163-56e0-8fc9-e1b57189766b")
+	)
+	(text "Q1 from VBAT_IN, its gate held by the CN809J U3 (RESET, watching"
+		(exclude_from_sim no)
+		(at 49.53 178.825 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "89447f8d-ace7-510f-8920-aa332086115c")
+	)
+	(text "+5VIN: low below 4.00 V, so Q1 conducts only without USB) and R7 100KΩ"
+		(exclude_from_sim no)
+		(at 49.53 181.365 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df1751ed-b8f8-5900-9d73-77b82331aea4")
+	)
+	(text "to GND; D1 SS34 from +5VIN. Feeds the boost U2 (through R2 0Ω) and the"
+		(exclude_from_sim no)
+		(at 49.53 183.905 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a27f5054-28ef-5d99-a954-18a055350f85")
+	)
+	(text "buck U4."
+		(exclude_from_sim no)
+		(at 49.53 186.445 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f0899724-3783-5b6f-a1d5-1f350a6b8793")
+	)
+	(text "Q1 gate: U3 RESET"
+		(exclude_from_sim no)
+		(at 130.81 178.825 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "60d81957-a602-5913-969c-b3801fde015c")
+	)
+	(text "2/B7"
+		(exclude_from_sim no)
+		(at 179.07 178.825 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "9f615cca-74e9-5c43-a425-8bdf2fdbb8ee")
+	)
+	(text "BOOST_OUT"
+		(exclude_from_sim no)
+		(at 15.24 188.985 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6d2d50ca-f68d-57c1-a447-1f0c7d32e4f0")
+	)
+	(text "5.03 V"
+		(exclude_from_sim no)
+		(at 27.94 188.985 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8f0fa99c-62ff-556a-beb3-2d5510e369ae")
+	)
+	(text "U2 SY7088 boost from VBAT_OUT through L1 3015 1.5uH; R4 150KΩ over R6"
+		(exclude_from_sim no)
+		(at 49.53 188.985 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4925482a-d4cb-59bb-a05e-323b8b3e81ad")
+	)
+	(text "47KΩ on FB, by the printed formula Vout = 1.2V*(R1/R2+1): 5.03 V. To"
+		(exclude_from_sim no)
+		(at 49.53 191.525 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bc4715f3-70c6-57ef-9690-3d46a8183b90")
+	)
+	(text "D2."
+		(exclude_from_sim no)
+		(at 49.53 194.065 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "15a3272e-9e90-59ab-a4a2-3bc62dcec755")
+	)
+	(text "2/A9"
+		(exclude_from_sim no)
+		(at 179.07 188.985 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "799fe94c-7682-534b-8da5-e9c7fc5e7761")
+	)
+	(text "+5VOUT"
+		(exclude_from_sim no)
+		(at 15.24 196.605 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "17c01eb5-c72b-52bb-8eb8-88fb3a7e3310")
+	)
+	(text "5 V"
+		(exclude_from_sim no)
+		(at 27.94 196.605 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2852940f-4ed6-5de9-a611-9076bdea45d2")
+	)
+	(text "BOOST_OUT through D2 SS34. To SW2 (Grove)."
+		(exclude_from_sim no)
+		(at 49.53 196.605 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ff08af08-6f32-5e1a-a9e8-732a21a95e6a")
+	)
+	(text "2/A10"
+		(exclude_from_sim no)
+		(at 179.07 196.605 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "448284c4-69e0-5fcb-b7d3-c1461f5a1797")
+	)
+	(text "+5VGrove"
+		(exclude_from_sim no)
+		(at 15.24 199.145 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5c62160e-f3ff-52bf-94a5-f81cea2ddef3")
+	)
+	(text "5 V"
+		(exclude_from_sim no)
+		(at 27.94 199.145 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3abe3276-d345-5298-b735-41c837bbccd5")
+	)
+	(text "SW2 picks +5VOUT (pin 1) or +5VIN (pin 3) for the Grove port J2 pin 3."
+		(exclude_from_sim no)
+		(at 49.53 199.145 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "50b376fc-45ad-58ac-8ef2-3f9f65199df9")
+	)
+	(text "2/E7"
+		(exclude_from_sim no)
+		(at 179.07 199.145 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "bc07ec07-078d-549f-be64-5ffb56f5a979")
+	)
+	(text "+3.3V"
+		(exclude_from_sim no)
+		(at 15.24 201.685 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "080d7f1a-b4b0-5c6f-9ee8-a698cbe1ef44")
+	)
+	(text "3.3 V"
+		(exclude_from_sim no)
+		(at 27.94 201.685 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "309bf76d-6af0-5c74-9dbb-f55ece1fa32d")
+	)
+	(text "U4 SY8089 buck from VBAT_OUT through L2 3015 4.7uH (R11 68KΩ over R13"
+		(exclude_from_sim no)
+		(at 49.53 201.685 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b0d1812d-0a39-53f6-a84b-c963dbaaf192")
+	)
+	(text "15KΩ on FB: 0.6 V × (1 + 68K/15K) = 3.32 V); and the module's U104"
+		(exclude_from_sim no)
+		(at 49.53 204.225 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f7e6dccf-9be7-576b-8f80-1783b55679bd")
+	)
+	(text "JW5712 buck from +5VIN through L104 (\"IOUT: 0~0.6A\" printed), the"
+		(exclude_from_sim no)
+		(at 49.53 206.765 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "67b21d85-defa-5b32-802d-d994c636be1c")
+	)
+	(text "module's VDD_3V3, joined through M101 pin 28 / P2 pin 1. Supplies the"
+		(exclude_from_sim no)
+		(at 49.53 209.305 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b9b4f102-0e45-5aca-b1cb-0c4d88a0d527")
+	)
+	(text "ESP32-S3, the key decoder U7, the microphone U5, the amplifier U6"
+		(exclude_from_sim no)
+		(at 49.53 211.845 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4bd52127-9fb0-563a-ba2a-8050d86fb3f3")
+	)
+	(text "(through FB1), the microSD card, the LCD connectors J101 / J103 (pin"
+		(exclude_from_sim no)
+		(at 49.53 214.385 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "19f39692-b3c3-5c0c-b7ec-b4114254cba5")
+	)
+	(text "2) and the backlight switch U102, and the pull-ups."
+		(exclude_from_sim no)
+		(at 49.53 216.925 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7f12b1ac-4e3c-5388-be0d-6aa2714ca6dd")
+	)
+	(text "U4: EN tied to IN; U104: EN pulled up to"
+		(exclude_from_sim no)
+		(at 130.81 201.685 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6e02b8b8-b087-5e8a-ba96-1d75d1304993")
+	)
+	(text "+5VIN by R116 100K/1%"
+		(exclude_from_sim no)
+		(at 130.81 204.225 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a87b6309-6d97-5f06-b9a5-f58628babf08")
+	)
+	(text "2/B9"
+		(exclude_from_sim no)
+		(at 179.07 201.685 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "885dfc08-18e9-5405-a8f6-837b985624e2")
+	)
+	(text "3/A2"
+		(exclude_from_sim no)
+		(at 184.82 201.685 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#3")
+		)
+		(uuid "92de4c92-fa65-5799-8ae3-765472669e27")
+	)
+	(text "4/B7"
+		(exclude_from_sim no)
+		(at 190.57 201.685 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "9843110b-2cdc-56a1-ae79-eb7f1f0948c1")
+	)
+	(text "AMP_VDD"
+		(exclude_from_sim no)
+		(at 15.24 219.465 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "54712436-34eb-5b69-a275-c423af49965a")
+	)
+	(text "3.3 V"
+		(exclude_from_sim no)
+		(at 27.94 219.465 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "547bc81f-37ae-55c6-8e89-d420b6d03557")
+	)
+	(text "+3.3V through the ferrite bead FB1 120Ω/MB, with C15 100uF, C16 100nF"
+		(exclude_from_sim no)
+		(at 49.53 219.465 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6e50da21-4cf8-5d7b-8af6-5743ef798f34")
+	)
+	(text "and C17 10uF to DGND: the amplifier U6's VDD (pin 6) and CTRL (pin 1)."
+		(exclude_from_sim no)
+		(at 49.53 222.005 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c86f0e08-dbc8-5de7-a132-8a8c8e8b9a42")
+	)
+	(text "2/E5"
+		(exclude_from_sim no)
+		(at 179.07 219.465 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "f31b569d-9404-5699-aa32-58bafde17824")
+	)
+	(text "BL_3V3"
+		(exclude_from_sim no)
+		(at 15.24 224.545 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d0c48399-57a2-58ae-9ad9-89bbbb616c2d")
+	)
+	(text "3.3 V"
+		(exclude_from_sim no)
+		(at 27.94 224.545 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "43bd1589-f907-5ca6-a356-f1c97ab99d65")
+	)
+	(text "U102 AW35122FDR load switch from +3.3V. Supplies the LCD backlight"
+		(exclude_from_sim no)
+		(at 49.53 224.545 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4c29b17b-2b41-51b3-8222-65d3feabcb36")
+	)
+	(text "(J101 and J103 pin 8) and the RGB LED U103."
+		(exclude_from_sim no)
+		(at 49.53 227.085 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a79af6ab-193c-52ff-99b4-f9cba15d327c")
+	)
+	(text "DISP_BL (GPIO38)"
+		(exclude_from_sim no)
+		(at 130.81 224.545 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d4ff0093-65fb-57eb-a738-c2c8d6412d6a")
+	)
+	(text "4/D2"
+		(exclude_from_sim no)
+		(at 179.07 224.545 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "efee2961-905b-571a-a19b-3d282bfc5481")
+	)
+	(text "FLASH_VCC"
+		(exclude_from_sim no)
+		(at 15.24 229.625 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1d6bb053-eb75-5d36-9356-224817fbaedf")
+	)
+	(text "3.3 V"
+		(exclude_from_sim no)
+		(at 27.94 229.625 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bf57ebb6-ae8a-5dc8-b6a5-87bfd5296b08")
+	)
+	(text "The ESP32-S3FN8's VDD_SPI pin (29), decoupled by C104 and C126: the"
+		(exclude_from_sim no)
+		(at 49.53 229.625 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b17ae07a-69e1-51a4-85fd-f1209064dce2")
+	)
+	(text "supply of the flash in the package, 3.3 V (the FN8's VDD_SPI voltage)"
+		(exclude_from_sim no)
+		(at 49.53 232.165 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5c8aac9b-024b-510f-b39c-8a8d88b5f015")
+	)
+	(text "from VDD3P3_RTC through RSPI; GPIO45, unconnected, latches low unless"
+		(exclude_from_sim no)
+		(at 49.53 234.705 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5a31f2e0-39fd-5fd6-977f-5c7b0be3b011")
+	)
+	(text "something drives it, which selects 3.3 V unless an eFuse forces"
+		(exclude_from_sim no)
+		(at 49.53 237.245 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f1ac36c5-a049-56d1-9ccf-cc50d90023bb")
+	)
+	(text "VDD_SPI."
+		(exclude_from_sim no)
+		(at 49.53 239.785 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2eb479a9-25ab-550a-bd3f-83937efac1b2")
+	)
+	(text "4/A1"
+		(exclude_from_sim no)
+		(at 179.07 229.625 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "b3189c85-6c24-5a8b-b566-4f45c87baabd")
+	)
+	(text "K4"
+		(exclude_from_sim no)
+		(at 196.85 178.825 0)
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#1")
+		)
+		(uuid "b1fb2405-d109-5bab-b6f3-f8c50bf96770")
+	)
+	(text "K6"
+		(exclude_from_sim no)
+		(at 196.85 201.685 0)
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#1")
+		)
+		(uuid "41954d77-adf1-5eea-87ec-cc0f13cfbdd5")
+	)
+	(text "K14"
+		(exclude_from_sim no)
+		(at 196.85 229.625 0)
+		(effects
+			(font
+				(size 1 1)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#1")
+		)
+		(uuid "28f75912-1af2-5eb7-b461-cab4b1498662")
+	)
+	(text "Contents"
+		(exclude_from_sim no)
+		(at 482 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+			(href "#1")
+		)
+		(uuid "b27bc716-0b41-59a7-a286-ae6872f8a689")
+	)
+	(text "Pages:"
+		(exclude_from_sim no)
+		(at 495.5827 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "0ab001cc-4fc9-5fd8-83d7-cdf16a9f467e")
+	)
+	(text "[1]"
+		(exclude_from_sim no)
+		(at 505.0197 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#1")
+		)
+		(uuid "9bde5dd9-3585-5c65-9e96-ca1199aa67db")
+	)
+	(text "[2]"
+		(exclude_from_sim no)
+		(at 510.4947 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "9e7af23f-e54f-5b0e-8aa2-6e42b0eb8b2e")
+	)
+	(text "[3]"
+		(exclude_from_sim no)
+		(at 515.9697 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#3")
+		)
+		(uuid "e04352de-95f1-57bd-84b6-7dc98a49a4a6")
+	)
+	(text "[4]"
+		(exclude_from_sim no)
+		(at 521.4447 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "17bcb8c9-1ac7-51b5-a626-69314978301b")
+	)
+	(text "[5]"
+		(exclude_from_sim no)
+		(at 526.9197 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "1e13a4d6-d2d8-58cf-98ea-fb97406a6f6c")
+	)
+	(text "[6]"
+		(exclude_from_sim no)
+		(at 532.3947 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#6")
+		)
+		(uuid "b4c11f07-3f04-5779-97cc-7688d8f5c50e")
+	)
+	(text "[7]"
+		(exclude_from_sim no)
+		(at 537.8697 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#7")
+		)
+		(uuid "9a363bce-a989-5bcf-8d19-21fb2118efb6")
+	)
+	(embedded_fonts no)
+)

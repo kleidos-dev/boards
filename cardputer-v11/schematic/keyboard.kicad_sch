@@ -1,0 +1,9105 @@
+(kicad_sch
+	(version 20250114)
+	(generator "kleidos_boards")
+	(generator_version "1.0")
+	(uuid "71786bd0-150a-5eb0-abf3-b4b48f2ebf50")
+	(paper "A2")
+	(title_block
+		(title "M5Stack Cardputer v1.1 (K132-V11): Keyboard")
+		(date "2026-12-10")
+		(rev "1")
+		(company "Kleidos boards: connectivity documented from the vendor's public documentation")
+		(comment 1 "Sources: M5Stack Cardputer (2023-09-18) and Stamp-S3 v0.3.3 schematics; README.md")
+		(comment 2 "Values as documented. Layout and symbols: Kleidos boards")
+		(comment 3 "With Kleidos additions and corrections, listed on page 1")
+	)
+	(lib_symbols
+		(symbol "cardputer-v11:74HC138"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74HC138"
+				(at 0 -19.05 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "3-to-8 line decoder, active-low outputs"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "74HC138_0_1"
+				(rectangle
+					(start -7.62 12.7)
+					(end 7.62 -17.78)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "74HC138_1_1"
+				(pin passive line
+					(at -10.16 10.16 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "A0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "E3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -7.62 0)
+					(length 2.54)
+					(name "~{E1}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -10.16 0)
+					(length 2.54)
+					(name "~{E2}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 10.16 180)
+					(length 2.54)
+					(name "~{Y0}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 7.62 180)
+					(length 2.54)
+					(name "~{Y1}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "~{Y2}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "~{Y3}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "~{Y4}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "~{Y5}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -5.08 180)
+					(length 2.54)
+					(name "~{Y6}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -7.62 180)
+					(length 2.54)
+					(name "~{Y7}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -20.32 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kleidos:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "C"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Kleidos boards: C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.635)
+						(xy 2.032 0.635)
+					)
+					(stroke
+						(width 0.381)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.635)
+						(xy 2.032 -0.635)
+					)
+					(stroke
+						(width 0.381)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.175)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.175)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kleidos:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "#PWR"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Kleidos boards: GND"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27)
+						(xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -1.905)
+						(xy 0.762 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 -2.54)
+						(xy 0.254 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kleidos:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Kleidos boards: R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -0.889 -2.54)
+					(end 0.889 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "kleidos:SW_Push"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Kleidos boards: SW_Push"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 1.27)
+						(xy 2.286 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27)
+						(xy 0 2.794)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 2.794)
+						(xy 0.762 2.794)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_Push_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "cardputer-v11:74HC138")
+		(at 50.8 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e15abd1c-a559-5735-8792-579741769114")
+		(property "Reference" "U7"
+			(at 40.64 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74HC138"
+			(at 40.64 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "739a99e1-22fc-5880-a3ac-132fea4b167d")
+		)
+		(pin "10"
+			(uuid "5e016158-c774-50f4-b949-ff2ef17a50f1")
+		)
+		(pin "11"
+			(uuid "460b7c0c-1443-542f-a186-d141f6d69a1c")
+		)
+		(pin "12"
+			(uuid "af0af2c1-bcb6-5286-8d05-9297f4bab951")
+		)
+		(pin "13"
+			(uuid "38ab9df7-20fb-51e8-bbdf-41e6b33fecf0")
+		)
+		(pin "14"
+			(uuid "cf11c8ad-85c2-5869-b505-d3d3a7914255")
+		)
+		(pin "15"
+			(uuid "cae3255e-e394-5de3-9fca-73966531ae8b")
+		)
+		(pin "16"
+			(uuid "a08b1033-8171-58b0-b76b-ca6d4513b4d8")
+		)
+		(pin "2"
+			(uuid "2779ac3d-2cb4-5546-957f-54e852635cf8")
+		)
+		(pin "3"
+			(uuid "d76a2fff-1f9c-5710-ac69-fd7872fcc709")
+		)
+		(pin "4"
+			(uuid "d630c563-15ee-5cda-be75-30f9e81f73b0")
+		)
+		(pin "5"
+			(uuid "c521d14c-0ea3-5630-8584-e8285bd55bd5")
+		)
+		(pin "6"
+			(uuid "8f553db3-7462-5a37-bd3c-cc9a1c473387")
+		)
+		(pin "7"
+			(uuid "5f6fb31b-e2f5-5eca-92a3-df67c60fde8d")
+		)
+		(pin "8"
+			(uuid "12ada6d0-3dc0-5d48-8613-81579da65213")
+		)
+		(pin "9"
+			(uuid "e19507a7-ceaa-57fa-91fb-cb250ab30a19")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 40.64 31.75)
+			(xy 38.1 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2596d335-75a6-59e8-8d1e-96bc27bed38f")
+	)
+	(global_label "+3.3V"
+		(shape passive)
+		(at 38.1 31.75 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c285356a-38ee-5602-ad62-8d01f3079c9a")
+	)
+	(text "[2/B9]"
+		(exclude_from_sim no)
+		(at 17.6 31.75 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "6cb7dd16-c5f3-511b-8bd2-930d142521e4")
+	)
+	(text "[4/B7]"
+		(exclude_from_sim no)
+		(at 24.1 31.75 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "572181fb-8cb3-5bcb-b726-eeb2282b6b78")
+	)
+	(wire
+		(pts
+			(xy 40.64 36.83)
+			(xy 38.1 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "210f73bb-9bb9-5d94-a108-d8c4db5bc7e9")
+	)
+	(global_label "G8"
+		(shape passive)
+		(at 38.1 36.83 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "75f8b76e-8e1a-5aeb-821a-824501b489f1")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 20.9 36.83 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "c93f01f7-649a-5e7d-b320-6b847e569e9b")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 27.4 36.83 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "327453d1-3252-5343-ba2e-2bf653069cd9")
+	)
+	(wire
+		(pts
+			(xy 40.64 39.37)
+			(xy 38.1 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edf093ca-8085-59f9-af24-95b3ed00e375")
+	)
+	(global_label "G9"
+		(shape passive)
+		(at 38.1 39.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "98ef04f4-aba2-5f6e-ad3c-e2c37a10abe5")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 20.9 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "48059cd7-c6ae-5d17-868e-46f2318c381d")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 27.4 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "7c943a35-da1b-5bf1-bea4-f4c1ab9e070f")
+	)
+	(wire
+		(pts
+			(xy 40.64 41.91)
+			(xy 38.1 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6ba60a3-fbfe-56b5-afab-d13000f700ae")
+	)
+	(global_label "G11"
+		(shape passive)
+		(at 38.1 41.91 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9d5f6754-02c4-559f-a4d5-dcb80cf33e99")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 19.8 41.91 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "8d52192c-64ac-52c8-af43-e1b397c5180a")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 26.3 41.91 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "d1d5b378-9e30-504f-9d7f-0d07524f02ed")
+	)
+	(wire
+		(pts
+			(xy 40.64 46.99)
+			(xy 38.1 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dba6365a-4dcb-5a02-86ac-839e35e61a11")
+	)
+	(global_label "+3.3V"
+		(shape passive)
+		(at 38.1 46.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2d42b4db-6696-5c8e-8313-8073a6c1e51a")
+	)
+	(text "[2/B9]"
+		(exclude_from_sim no)
+		(at 17.6 46.99 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "5da75a5f-185c-51c6-9d35-9776a7fa8ad6")
+	)
+	(text "[4/B7]"
+		(exclude_from_sim no)
+		(at 24.1 46.99 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "c001a247-5c51-52a7-bdc8-3236d76780cf")
+	)
+	(wire
+		(pts
+			(xy 40.64 49.53)
+			(xy 38.1 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6a4ee35-bb62-562e-9c8b-3b441f6aee37")
+	)
+	(wire
+		(pts
+			(xy 40.64 52.07)
+			(xy 38.1 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "091ac01c-cfa8-54bc-a045-467183157d74")
+	)
+	(wire
+		(pts
+			(xy 38.1 49.53)
+			(xy 38.1 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a1cbebb-8ba6-50a6-9d16-3eff6490c959")
+	)
+	(junction
+		(at 38.1 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "02ad4a90-5d5d-5fbc-b268-888876224979")
+	)
+	(wire
+		(pts
+			(xy 38.1 49.53)
+			(xy 35.56 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea582a4a-2c16-5db5-b9a3-bb99a725d280")
+	)
+	(symbol
+		(lib_id "kleidos:GND")
+		(at 35.56 49.53 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d4b70843-9b2b-5a01-b5fc-0e0be45c9b63")
+		(property "Reference" "#PWR063"
+			(at 35.56 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 32.16 49.53 90)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 35.56 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "faa09e4e-3ce7-52f7-9563-9b95f8b16082")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 60.96 31.75)
+			(xy 63.5 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1e8f0d9-89d1-5262-9b23-c1e9abff5716")
+	)
+	(global_label "U7_Y0"
+		(shape passive)
+		(at 63.5 31.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c4241c04-bd73-5eee-bc17-050e85c439ce")
+	)
+	(wire
+		(pts
+			(xy 60.96 34.29)
+			(xy 63.5 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efa1aa2a-4f91-532f-8bc9-2502a1689439")
+	)
+	(global_label "U7_Y1"
+		(shape passive)
+		(at 63.5 34.29 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "feb17769-6af2-5739-83fe-1e109d61a89c")
+	)
+	(wire
+		(pts
+			(xy 60.96 36.83)
+			(xy 63.5 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cebeca63-249d-5b9e-8de7-d71d6c5f4df8")
+	)
+	(global_label "U7_Y2"
+		(shape passive)
+		(at 63.5 36.83 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b2655020-8efb-52e3-9bfe-f26004d05134")
+	)
+	(wire
+		(pts
+			(xy 60.96 39.37)
+			(xy 63.5 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08852a96-0ca6-572f-986c-5de2a3e2ca97")
+	)
+	(global_label "U7_Y3"
+		(shape passive)
+		(at 63.5 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7f2d1b2c-7e15-52ca-9936-224641f1a582")
+	)
+	(wire
+		(pts
+			(xy 60.96 41.91)
+			(xy 63.5 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a74d5a24-3d6f-5128-bfe8-5e52f0367a69")
+	)
+	(global_label "U7_Y4"
+		(shape passive)
+		(at 63.5 41.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c03dba77-738a-56b6-8895-2473f06ba58e")
+	)
+	(wire
+		(pts
+			(xy 60.96 44.45)
+			(xy 63.5 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65ac0a9f-5921-524c-954d-e3a58a77d3cf")
+	)
+	(global_label "U7_Y5"
+		(shape passive)
+		(at 63.5 44.45 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8731145d-cacf-50cc-9829-ee1efd42c4c1")
+	)
+	(wire
+		(pts
+			(xy 60.96 46.99)
+			(xy 63.5 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05ac5fca-9f14-582e-a8cd-f76099e1e9b5")
+	)
+	(global_label "U7_Y6"
+		(shape passive)
+		(at 63.5 46.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f433e6b5-43f0-5cd2-b597-d3d538af0333")
+	)
+	(wire
+		(pts
+			(xy 60.96 49.53)
+			(xy 63.5 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e391060-cab0-5b20-a38b-e1c56704a00d")
+	)
+	(global_label "U7_Y7"
+		(shape passive)
+		(at 63.5 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a69c4d64-10ec-5268-a777-e92b525604e9")
+	)
+	(wire
+		(pts
+			(xy 50.8 62.23)
+			(xy 50.8 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b3c5181-aaac-535a-8c06-444ee20f0a8e")
+	)
+	(symbol
+		(lib_id "kleidos:GND")
+		(at 50.8 64.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c87c233b-296f-5548-9d31-a0c622b5637d")
+		(property "Reference" "#PWR064"
+			(at 50.8 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 50.8 68.77 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bf901d81-c260-5169-b253-daeb1f04e829")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "kleidos:C")
+		(at 88.9 29.21 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "629c0ed3-0a4b-5df5-b5b2-5b318687ebb1")
+		(property "Reference" "C21"
+			(at 88.9 25.908 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 88.9 32.512 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2bb99edf-60f5-5c01-b468-e675807124e2")
+		)
+		(pin "2"
+			(uuid "287922e2-ba76-56ac-9ea1-aab4e326c505")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "kleidos:GND")
+		(at 85.09 29.21 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "866242b6-20ee-5c34-b93c-255026ab440a")
+		(property "Reference" "#PWR065"
+			(at 85.09 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 81.69 29.21 90)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 85.09 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "54998040-20e3-588a-97c9-8e7fa7c681b9")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "#PWR065")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "+3.3V"
+		(shape passive)
+		(at 92.71 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aeaab3ea-092d-51d9-b8c9-242325b263f6")
+	)
+	(text "[2/B9]"
+		(exclude_from_sim no)
+		(at 101.01 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "388a537d-2b7a-5878-849f-38910d7e762b")
+	)
+	(text "[4/B7]"
+		(exclude_from_sim no)
+		(at 107.51 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "ddb16f25-2cb0-53ab-b844-0d2b855325d7")
+	)
+	(symbol
+		(lib_id "kleidos:R")
+		(at 132.08 29.21 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "00e98aed-c80a-5580-994b-6b06d4f6940b")
+		(property "Reference" "R27"
+			(at 132.08 26.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R/1%"
+			(at 132.08 31.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "56a137e5-98e2-5e76-837d-d0b0a0eb9723")
+		)
+		(pin "2"
+			(uuid "dc7d77cb-9ba9-5a47-a8c2-0ba1360238a2")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "U7_Y7"
+		(shape passive)
+		(at 128.27 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "35924ae1-758b-51db-8385-acf7860c7caa")
+	)
+	(global_label "Y7"
+		(shape passive)
+		(at 135.89 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8dbe1bee-8182-5d38-9ae3-57321342bbf7")
+	)
+	(symbol
+		(lib_id "kleidos:R")
+		(at 132.08 38.1 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "10901f0e-23c4-51f9-8f4d-e61289fbbb17")
+		(property "Reference" "R28"
+			(at 132.08 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R/1%"
+			(at 132.08 40.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f4ded44c-1686-58b1-9d8e-76523a6357bb")
+		)
+		(pin "2"
+			(uuid "151d0a42-e8cc-5a87-8bfb-28225521b74f")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "U7_Y6"
+		(shape passive)
+		(at 128.27 38.1 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "177b7bf3-62b3-5df3-ab0f-a1234abddc62")
+	)
+	(global_label "Y6"
+		(shape passive)
+		(at 135.89 38.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1e5628a0-e1f5-5d09-aa9c-78794b96737d")
+	)
+	(symbol
+		(lib_id "kleidos:R")
+		(at 132.08 46.99 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c8a87377-8529-5a3f-8092-245c11ede991")
+		(property "Reference" "R29"
+			(at 132.08 44.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R/1%"
+			(at 132.08 49.53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dbf73f1c-574b-58e9-ada0-87807a5bed04")
+		)
+		(pin "2"
+			(uuid "23a5dc06-de02-5170-9299-290042bf2844")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "U7_Y5"
+		(shape passive)
+		(at 128.27 46.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8a13f98d-5675-5295-892b-b6dbb6b928b3")
+	)
+	(global_label "Y5"
+		(shape passive)
+		(at 135.89 46.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "65725456-98db-5498-ac06-b2a70a451a10")
+	)
+	(symbol
+		(lib_id "kleidos:R")
+		(at 132.08 55.88 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c6f06b93-ea81-5e72-86c2-820029e8e4fa")
+		(property "Reference" "R30"
+			(at 132.08 53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R/1%"
+			(at 132.08 58.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 132.08 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "65d31508-f24e-57e1-98d8-6d1d574cee1c")
+		)
+		(pin "2"
+			(uuid "94c6644b-ca7e-5060-8be1-8e8baa24ecb3")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "U7_Y4"
+		(shape passive)
+		(at 128.27 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c26a4ea3-6bc5-5606-bf34-82c3a52112ae")
+	)
+	(global_label "Y4"
+		(shape passive)
+		(at 135.89 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "492edae2-2ca0-5acd-85d0-1db30e3df935")
+	)
+	(symbol
+		(lib_id "kleidos:R")
+		(at 158.75 29.21 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4865f3c4-be84-57ce-8c58-ded9bd29b1b4")
+		(property "Reference" "R31"
+			(at 158.75 26.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R/1%"
+			(at 158.75 31.75 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 158.75 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b21b3565-07d1-5548-9812-652c60f6ad94")
+		)
+		(pin "2"
+			(uuid "dad55de3-cba6-5288-a4f9-25deb478b6ea")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "U7_Y3"
+		(shape passive)
+		(at 154.94 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6170a7c7-6409-5306-a7e2-68c67cd249b5")
+	)
+	(global_label "Y3"
+		(shape passive)
+		(at 162.56 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b730279d-bf13-5873-8684-d5a7df164a4e")
+	)
+	(symbol
+		(lib_id "kleidos:R")
+		(at 158.75 38.1 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8385c1db-7b3a-571a-8d7a-24db510046f0")
+		(property "Reference" "R32"
+			(at 158.75 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R/1%"
+			(at 158.75 40.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 158.75 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "48841080-8911-505e-91b9-f22cfad4b20c")
+		)
+		(pin "2"
+			(uuid "a5efb1b1-0866-5488-9cd7-c1244cb825f4")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "U7_Y2"
+		(shape passive)
+		(at 154.94 38.1 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "61928e99-cfd7-5c4f-8d2e-4b25f53f94aa")
+	)
+	(global_label "Y2"
+		(shape passive)
+		(at 162.56 38.1 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8b26b54e-ecec-5c11-bebc-85b418456688")
+	)
+	(symbol
+		(lib_id "kleidos:R")
+		(at 158.75 46.99 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "40ff6836-450c-54d9-a80b-25f2f2f7bf2f")
+		(property "Reference" "R33"
+			(at 158.75 44.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R/1%"
+			(at 158.75 49.53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 158.75 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "394133b5-dc84-5f3d-9446-5841c8946f83")
+		)
+		(pin "2"
+			(uuid "30f50cac-dd8f-5ed5-be8b-f59d89439b90")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "U7_Y1"
+		(shape passive)
+		(at 154.94 46.99 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3b2e2a52-de35-5d59-90e1-823e5da1e87d")
+	)
+	(global_label "Y1"
+		(shape passive)
+		(at 162.56 46.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5b85693-c73c-5897-8f7f-e15f8485e13d")
+	)
+	(symbol
+		(lib_id "kleidos:R")
+		(at 158.75 55.88 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "863ee47e-47b9-5ab1-b57c-d3c730bbd66a")
+		(property "Reference" "R34"
+			(at 158.75 53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22R/1%"
+			(at 158.75 58.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 158.75 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "329b89ae-87d3-5ae2-bad8-84540a0048fc")
+		)
+		(pin "2"
+			(uuid "ba9e0b4d-0b24-5867-a1bb-4ad6d7d542f7")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "U7_Y0"
+		(shape passive)
+		(at 154.94 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e5537649-d3cd-59bc-bc69-c1fdd808c81e")
+	)
+	(global_label "Y0"
+		(shape passive)
+		(at 162.56 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bfb8eaff-3aff-551c-a40b-6b740b111a0b")
+	)
+	(rectangle
+		(start 12.7 12.7)
+		(end 172.72 76.2)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "24213ec5-dab2-5f32-8436-c5d5b5bd2603")
+	)
+	(text "Key decoder"
+		(exclude_from_sim no)
+		(at 14.605 14.605 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "67e83968-6bb8-5e46-8e9a-4bc561aae0e2")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 194.31 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d7367d02-3217-5811-9004-1cd83c838218")
+		(property "Reference" "S1"
+			(at 194.31 25.146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 194.31 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "97afb0d1-9603-56b6-9ce5-40d663d5b0fc")
+		)
+		(pin "2"
+			(uuid "157e7618-8dce-5423-bb20-04a630d047ae")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y7"
+		(shape passive)
+		(at 189.23 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "25a70155-2593-527a-8411-5589c59dbbe4")
+	)
+	(global_label "G13"
+		(shape passive)
+		(at 199.39 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f89f4d05-b0a0-56fb-ab0c-35f9fb61e1c6")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 205.49 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "2986917b-ad40-5533-ab25-c48a18782741")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 211.99 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "49fba360-9572-5110-b87e-3392e48c97c1")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 194.31 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8103f2db-d970-5a5c-a74d-4d63ff38f49c")
+		(property "Reference" "S15"
+			(at 194.31 35.306 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 194.31 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9726db2f-d9fe-5e55-8e88-017806199cbb")
+		)
+		(pin "2"
+			(uuid "ef517bf0-deb0-5dad-a28e-63fc8e6f1411")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y6"
+		(shape passive)
+		(at 189.23 39.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b39af6a7-09f8-5d9d-b009-80acc026c407")
+	)
+	(global_label "G13"
+		(shape passive)
+		(at 199.39 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "91a0eb0f-1708-56e0-898b-7bb65ab30a40")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 205.49 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "5ff79d7b-c12d-5099-b8e8-dc0809b8dbd5")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 211.99 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "379675f1-c9b6-5679-a5b0-99d97c549524")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 194.31 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "97e32b7c-3b75-547c-b786-76d5e9a5334d")
+		(property "Reference" "S29"
+			(at 194.31 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 194.31 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b171b254-8f47-56b6-bd6c-59500a08e8be")
+		)
+		(pin "2"
+			(uuid "d1a77b27-fa17-5658-8bc2-3f7a0b379a92")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y5"
+		(shape passive)
+		(at 189.23 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d8ca7590-bd37-5bb8-8f1a-2c45b566a086")
+	)
+	(global_label "G13"
+		(shape passive)
+		(at 199.39 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d11c6a7f-ea64-5515-824c-1e87c47f6d24")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 205.49 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "50169614-0cdb-570b-a8b8-2fd31160c3ab")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 211.99 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "8934688b-90a2-55fe-896c-9e18cea9cef5")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 194.31 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8221678f-101b-52cb-8fe7-7defbd55dfcd")
+		(property "Reference" "S43"
+			(at 194.31 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 194.31 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "09dfe4cb-c222-57bd-b63f-73c9abfddc70")
+		)
+		(pin "2"
+			(uuid "24966074-4870-5947-9c52-c49b76652257")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y4"
+		(shape passive)
+		(at 189.23 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e9252a24-35ef-5068-85d3-bf9b42bcebfa")
+	)
+	(global_label "G13"
+		(shape passive)
+		(at 199.39 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "820a1e35-fd5b-5d2a-8347-69fa89dfb7c5")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 205.49 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "3608bf02-b854-577c-bf99-225949152149")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 211.99 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "1c54d545-295f-5a2a-bcfe-79d06f9a5b4d")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 234.95 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d358f057-d269-5c8e-adf9-bc1c85f221b9")
+		(property "Reference" "S2"
+			(at 234.95 25.146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 234.95 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 234.95 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ffd2b280-028c-5564-a342-1fa25f31c095")
+		)
+		(pin "2"
+			(uuid "3f40897d-fa99-5146-81f7-0a5583760e88")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y3"
+		(shape passive)
+		(at 229.87 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0c7c7857-b567-55c8-a781-d43b9a3e01c9")
+	)
+	(global_label "G13"
+		(shape passive)
+		(at 240.03 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fd3bff5a-654d-5ac0-a6da-7f426550a33d")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 246.13 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "ab5c97b3-2fad-5fe4-bac8-277eb46aad4b")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 252.63 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "567b5ae6-d538-58b6-a1f9-b57b773293bb")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 234.95 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "38a6e43f-ff96-5139-aac7-08801c5971ab")
+		(property "Reference" "S16"
+			(at 234.95 35.306 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 234.95 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 234.95 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "794403fc-c2fc-5526-bb87-086988b3605e")
+		)
+		(pin "2"
+			(uuid "2076f0b5-9afd-5e61-9ff8-65a570cb1c5b")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y2"
+		(shape passive)
+		(at 229.87 39.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d55ea3bd-f013-5737-816d-e89957f6e4f3")
+	)
+	(global_label "G13"
+		(shape passive)
+		(at 240.03 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "245683c8-a726-5e8a-960b-99a9b82f608f")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 246.13 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "9b359113-2703-5639-ae9f-223774823a30")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 252.63 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "e7e893b5-0f2c-503b-8f32-ec035dae3611")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 234.95 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0f850a5d-680f-565f-961c-d82c9ea8deb3")
+		(property "Reference" "S30"
+			(at 234.95 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 234.95 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 234.95 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7352460b-ffc1-5862-ba52-eae5ce29ffb3")
+		)
+		(pin "2"
+			(uuid "43e8c406-ea24-565e-ba1c-215d044a1a61")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y1"
+		(shape passive)
+		(at 229.87 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fdd9aa13-ce87-50c7-a937-c3fd87e865a0")
+	)
+	(global_label "G13"
+		(shape passive)
+		(at 240.03 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d6f397e3-23b4-5fc8-8aaa-2d1a64b153d9")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 246.13 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "5596b15e-f4dd-5d33-8139-f2fb18feaf25")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 252.63 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "216ba05a-4379-526b-a126-ede6bcfefb4a")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 234.95 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "34dc1bf8-fa10-589a-a049-4f9f176d8b3b")
+		(property "Reference" "S44"
+			(at 234.95 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 234.95 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 234.95 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ecc084d6-d6cd-56b1-b722-55e4bbdb4272")
+		)
+		(pin "2"
+			(uuid "d318b0d9-32e8-5c0b-bcb5-ae9e3075c38a")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y0"
+		(shape passive)
+		(at 229.87 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9a7f823b-eef2-5451-af88-edbe61e22f1d")
+	)
+	(global_label "G13"
+		(shape passive)
+		(at 240.03 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e854a6e4-769d-53f7-89b0-3b833fbe52d1")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 246.13 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "468deeb5-708c-5ce1-a454-138abd752c94")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 252.63 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "fd4380e1-f1bb-5b9c-a738-f74b96915f44")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 275.59 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2c1b8f75-ebc9-594e-9667-7844efdcf29f")
+		(property "Reference" "S3"
+			(at 275.59 25.146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 275.59 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 275.59 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "80da50d3-0a22-5f93-a849-1ed01bf553f9")
+		)
+		(pin "2"
+			(uuid "317f56ea-21c4-5265-8135-022909a31e54")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y7"
+		(shape passive)
+		(at 270.51 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7be33229-a708-5a8f-bf03-3dde139ef98a")
+	)
+	(global_label "G15"
+		(shape passive)
+		(at 280.67 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "36360720-f719-532b-858d-72a9893cdcb4")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 286.77 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "5d675190-4e6b-53cf-aad9-c7b3b0ea8291")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 293.27 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "af71294d-1432-5ccf-aa8c-3c33dd9c41a8")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 275.59 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "73bf1a38-1db8-5e3b-a9e9-ab25300f1e7b")
+		(property "Reference" "S17"
+			(at 275.59 35.306 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 275.59 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 275.59 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1a1eefe4-5ab2-5b23-83f6-c73d4b6fff80")
+		)
+		(pin "2"
+			(uuid "2342d060-f149-5d2a-b73b-497fd0c367f7")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y6"
+		(shape passive)
+		(at 270.51 39.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d62b42c9-e654-5def-bef2-82e940a608bf")
+	)
+	(global_label "G15"
+		(shape passive)
+		(at 280.67 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "050b30d1-9bde-5c31-af0d-b85be1f748ee")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 286.77 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "8ffd8447-fcd8-5192-a9c3-67b8d072b873")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 293.27 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "524fd03d-10d2-5dbf-841e-e6497736134e")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 275.59 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8bf4f74e-9e6b-53e4-b1bf-663ba3bd3eae")
+		(property "Reference" "S31"
+			(at 275.59 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 275.59 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 275.59 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7a4a8b0b-c4bd-542b-a20b-e56d8ba4c4f1")
+		)
+		(pin "2"
+			(uuid "36044e5b-03be-52b0-a68e-5affb8d5a872")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y5"
+		(shape passive)
+		(at 270.51 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "06e5bde5-fd30-5232-b6cf-3e0dff861efb")
+	)
+	(global_label "G15"
+		(shape passive)
+		(at 280.67 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a50a8c6f-303f-53c6-a255-6f7546237e31")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 286.77 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "d946125b-4503-5445-94de-3e76103646dc")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 293.27 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "56f5d3ab-b2ab-5c8b-863b-dc47320ff177")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 275.59 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e711b3f4-9219-5908-a582-91a8e9d79f9d")
+		(property "Reference" "S45"
+			(at 275.59 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 275.59 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 275.59 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f3da2232-4235-52e7-bf1c-b26476d29c81")
+		)
+		(pin "2"
+			(uuid "45eb114b-b6a0-5e12-91ae-c5a3e69f2252")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y4"
+		(shape passive)
+		(at 270.51 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e58786fe-c33b-54d0-8c06-d6e5fe091a8c")
+	)
+	(global_label "G15"
+		(shape passive)
+		(at 280.67 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2f72597b-2e41-5a62-bf72-cc7a4ff105f9")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 286.77 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "9bd802ae-6927-5954-b941-1942582d536c")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 293.27 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "c75bc124-c03a-57cc-89e9-52fd0a844604")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 316.23 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7bbfc7a4-82a0-50eb-85ea-9e11e925639a")
+		(property "Reference" "S4"
+			(at 316.23 25.146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 316.23 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 316.23 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 316.23 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c7fa0894-ef18-5e20-a79b-2a91d51c5854")
+		)
+		(pin "2"
+			(uuid "74eda67d-c49f-5860-9a99-44ee754b036c")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y3"
+		(shape passive)
+		(at 311.15 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eba5168c-b7dd-5e68-a95d-4f1724023ccf")
+	)
+	(global_label "G15"
+		(shape passive)
+		(at 321.31 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e423a612-5b82-5fd9-8443-767f954bd63f")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 327.41 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "610c0289-eae3-5e31-b08d-dd2373167561")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 333.91 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "817ab70f-c072-5a08-a1c6-92d9f25d9b80")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 316.23 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eaac2a35-e301-52ee-8e0a-e659a89e9796")
+		(property "Reference" "S18"
+			(at 316.23 35.306 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 316.23 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 316.23 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 316.23 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a89f20b6-b49e-5459-b727-2a861100c7fe")
+		)
+		(pin "2"
+			(uuid "79902f5c-d4b9-5b97-977c-ede68f08ae80")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y2"
+		(shape passive)
+		(at 311.15 39.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "28157b37-255e-568d-bdae-b2a042fa9727")
+	)
+	(global_label "G15"
+		(shape passive)
+		(at 321.31 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "612728d7-e1ee-59b1-a3ec-9e2a0cac7948")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 327.41 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "8aa7caf5-d9f7-5d2d-b714-0123b850bb6f")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 333.91 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "942c2485-4c20-5a4d-9dc6-219a35933a9d")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 316.23 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "361ff108-02b6-592e-a70d-f58f7f79ab20")
+		(property "Reference" "S32"
+			(at 316.23 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 316.23 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 316.23 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 316.23 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "acdf9135-bf4d-563b-8927-652b42f69f81")
+		)
+		(pin "2"
+			(uuid "5374728e-eb7c-524a-9af2-ce7f3b23cfaa")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y1"
+		(shape passive)
+		(at 311.15 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "92b39f3d-d4c8-5134-a8d8-9e90ad5f7361")
+	)
+	(global_label "G15"
+		(shape passive)
+		(at 321.31 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "59d95cbb-13fe-5a1a-8f8e-59d5852ff6f8")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 327.41 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "77b04226-ac18-5e0a-bb18-487601281fbc")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 333.91 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "14cea155-f1ed-5275-86aa-2796f593a8bf")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 316.23 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "74008186-bc67-59b6-8721-7d758ddcccaf")
+		(property "Reference" "S46"
+			(at 316.23 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 316.23 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 316.23 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 316.23 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9d69a330-672a-5373-b4e1-b00f538daaf3")
+		)
+		(pin "2"
+			(uuid "6c851e09-da19-5dac-b1f9-caec7d398919")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y0"
+		(shape passive)
+		(at 311.15 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "355da335-9d49-5f11-8eb2-38634276992c")
+	)
+	(global_label "G15"
+		(shape passive)
+		(at 321.31 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3eb81065-c272-5491-8280-147e9bead638")
+	)
+	(text "[2/C1]"
+		(exclude_from_sim no)
+		(at 327.41 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "a46bde3e-af0f-541e-8272-cc2e13be81d3")
+	)
+	(text "[4/B2]"
+		(exclude_from_sim no)
+		(at 333.91 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "33d9905c-8618-514f-a5aa-837f63b84543")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 356.87 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "69dd546b-a664-511d-99ea-434c3ad9fb11")
+		(property "Reference" "S5"
+			(at 356.87 25.146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 356.87 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 356.87 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 356.87 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "67ce1ffe-d585-52f1-b7f1-d67e6998b709")
+		)
+		(pin "2"
+			(uuid "8e7d1dab-545f-5d1e-bd82-1fb1f60cbb39")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y7"
+		(shape passive)
+		(at 351.79 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0b95dfc1-1a49-53ad-a4c5-2998703c24af")
+	)
+	(global_label "G3"
+		(shape passive)
+		(at 361.95 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ef733ad8-44d7-58d3-b591-034206875cc7")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 366.95 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "bdff4202-d53a-5268-8f6f-8b2b0e56fe5b")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 373.45 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "314f13ec-f018-5652-9d16-1781bca472b6")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 356.87 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "28a1d612-7c1f-514b-af5f-4971d85bf982")
+		(property "Reference" "S19"
+			(at 356.87 35.306 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 356.87 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 356.87 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 356.87 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d066dae0-6544-57e0-aa8d-8967f87ef3d9")
+		)
+		(pin "2"
+			(uuid "248ec7af-b3b8-5d12-a415-547f5bed3650")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y6"
+		(shape passive)
+		(at 351.79 39.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a82f0f51-3eba-55d6-a572-7a981374b138")
+	)
+	(global_label "G3"
+		(shape passive)
+		(at 361.95 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e61bfbb7-9303-5781-9bc8-b7de86640fd0")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 366.95 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "cbcf94d4-8092-5496-94e7-c7e0c4c5fd8f")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 373.45 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "43830380-213c-559b-b56a-0b6357460f50")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 356.87 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "074b6afc-06a7-5b17-b817-02638674ebf0")
+		(property "Reference" "S33"
+			(at 356.87 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 356.87 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 356.87 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 356.87 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "da1dd60c-434d-5cce-b308-4150b1c747ee")
+		)
+		(pin "2"
+			(uuid "453aaea2-a56c-50cf-b6ea-d3e4784836e8")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y5"
+		(shape passive)
+		(at 351.79 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e943f5fd-c26c-568c-8023-f974579f1005")
+	)
+	(global_label "G3"
+		(shape passive)
+		(at 361.95 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "01a8bd20-a5fe-5ccc-9001-37f041d58d75")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 366.95 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "3dfaf9d1-6a7a-5083-a37d-736823f48fde")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 373.45 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "d0298be1-1adc-56b8-9782-c148faa3b9f9")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 356.87 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "25efd899-4f8d-520c-ab35-a37274163b1e")
+		(property "Reference" "S47"
+			(at 356.87 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 356.87 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 356.87 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 356.87 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9a7096a0-dfcc-5886-99fb-9318aa5d5086")
+		)
+		(pin "2"
+			(uuid "e7fa0a55-3727-5af5-8af0-e4c05f154753")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y4"
+		(shape passive)
+		(at 351.79 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "df753251-0d67-579b-a913-52117d3b5bd3")
+	)
+	(global_label "G3"
+		(shape passive)
+		(at 361.95 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "38f64a30-281f-5086-8918-58daee1961f0")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 366.95 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "841b63c5-9151-5694-8c5a-2180f84b2650")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 373.45 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "d849a8e6-19dd-530d-8e2e-691107ba54a3")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 396.24 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "15ea733e-cc51-5f01-bea2-a2628a7b0624")
+		(property "Reference" "S6"
+			(at 396.24 25.146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 396.24 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 396.24 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 396.24 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 396.24 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "032d0f8f-8c01-5f2d-9461-1032ae5fbfb9")
+		)
+		(pin "2"
+			(uuid "8b6ed2df-11e8-567d-98d8-906ffa0fb770")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y3"
+		(shape passive)
+		(at 391.16 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f5dd3a26-e058-5173-8f74-804f36c6cce1")
+	)
+	(global_label "G3"
+		(shape passive)
+		(at 401.32 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "085e85d2-f0f9-5ae5-a76a-680009cd5e52")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 406.32 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "ed31c809-4f04-5a7c-9d3e-d64eeed95654")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 412.82 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "3bd7e5f8-1b99-5137-877d-4621dbb762fa")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 396.24 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "16aec9ba-5b66-549f-bfd9-0f20c3b59c04")
+		(property "Reference" "S20"
+			(at 396.24 35.306 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 396.24 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 396.24 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 396.24 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 396.24 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d7da6532-0770-5a78-9513-5171f0a883bc")
+		)
+		(pin "2"
+			(uuid "5617a5f1-7d56-54b4-81a1-013b0ff25547")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y2"
+		(shape passive)
+		(at 391.16 39.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eb917203-b18f-5865-98fa-a339f2ecbc99")
+	)
+	(global_label "G3"
+		(shape passive)
+		(at 401.32 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "278cba59-a04c-5b77-8845-5db424a2a9e7")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 406.32 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "a8b03a79-b445-5a39-b250-2dead8f20157")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 412.82 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "0acf7d06-83e5-5ab8-a55b-28449aaa75e0")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 396.24 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a8e1c8f4-d978-50ee-8ac1-be97d49a83bf")
+		(property "Reference" "S34"
+			(at 396.24 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 396.24 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 396.24 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 396.24 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 396.24 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e4ba08b9-f94a-5587-93c7-84baf77c6ed2")
+		)
+		(pin "2"
+			(uuid "856031c6-ae01-5200-9394-fe88ebffffb3")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y1"
+		(shape passive)
+		(at 391.16 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "28ddf153-d153-50bc-b39d-01e680df5a33")
+	)
+	(global_label "G3"
+		(shape passive)
+		(at 401.32 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a32a9453-e4fd-5295-a382-2e3aa6f05e80")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 406.32 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "69598e9c-c03b-54c0-bd75-42d907de555b")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 412.82 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "d0d5cfe7-1aaa-54c0-af05-d7971e606950")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 396.24 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ee08f9a3-7027-529a-a9d9-b40735a46c40")
+		(property "Reference" "S48"
+			(at 396.24 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 396.24 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 396.24 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 396.24 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 396.24 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "16c9d062-129e-5d9a-a55d-edf83c941466")
+		)
+		(pin "2"
+			(uuid "ec8236f1-801c-5e66-a459-2e1c80390a0c")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y0"
+		(shape passive)
+		(at 391.16 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "35756a2c-2805-5ace-b912-56ae0e177f70")
+	)
+	(global_label "G3"
+		(shape passive)
+		(at 401.32 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5372d1d1-2fd1-5f70-b420-7e81cb9c4e15")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 406.32 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "95a93e5f-523b-5a86-92d7-c255cc1ae355")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 412.82 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "7ddac601-c8a5-553e-bf64-05c9af62166d")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 435.61 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "20db40eb-f003-505c-81a1-d44b0b1cfcff")
+		(property "Reference" "S7"
+			(at 435.61 25.146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 435.61 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 435.61 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 435.61 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 435.61 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3d5053a7-9c99-5c79-ab8e-b6008fc9d0e0")
+		)
+		(pin "2"
+			(uuid "fc1e3175-a1d7-589a-94c7-5d6e955dd39b")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y7"
+		(shape passive)
+		(at 430.53 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "db70eaf9-e5a7-5412-be54-f7699f03544c")
+	)
+	(global_label "G4"
+		(shape passive)
+		(at 440.69 29.21 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7b9c2ddf-db3c-593e-a666-02f938d64b75")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 445.69 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "8c6a7d86-cb68-5875-9005-b241233cb7ec")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 452.19 29.21 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "226c345d-b4e2-510d-94bb-17746ec02b1b")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 435.61 39.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "13de5996-1753-5813-8dab-670c146313a6")
+		(property "Reference" "S21"
+			(at 435.61 35.306 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 435.61 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 435.61 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 435.61 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 435.61 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9f1d53e0-2679-5abc-853e-dc456ccbe3d7")
+		)
+		(pin "2"
+			(uuid "d7d68161-c8ed-5c84-b044-16fac14271dd")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y6"
+		(shape passive)
+		(at 430.53 39.37 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "875044b0-1f63-5514-914f-71bbabcc4317")
+	)
+	(global_label "G4"
+		(shape passive)
+		(at 440.69 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9e70670c-101c-51d1-92d1-69d5d4ae59d5")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 445.69 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "594d2dc8-f635-58bd-a2d5-95a1637ab930")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 452.19 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "925520ee-96f5-5d29-b714-7801bd390137")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 435.61 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "970930f9-0e24-50c3-89f4-87da12186727")
+		(property "Reference" "S35"
+			(at 435.61 45.466 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 435.61 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 435.61 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 435.61 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 435.61 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3b16c86f-1147-5b3f-9d64-9ab54086e8a0")
+		)
+		(pin "2"
+			(uuid "e315225b-8a78-544f-8520-e35a3fefbbd7")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y5"
+		(shape passive)
+		(at 430.53 49.53 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7586c255-110c-59a4-a1f4-d16ee1e4403a")
+	)
+	(global_label "G4"
+		(shape passive)
+		(at 440.69 49.53 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "58d37c83-f01e-5d8c-81d4-892cc3c851fd")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 445.69 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "6b7998f7-0cf3-592d-ab34-79f83dbdd6e7")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 452.19 49.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "2e02e823-b60b-58a1-a770-222b0b5c0fc3")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 435.61 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a71dcf88-ef4d-513b-a9e9-4c47dfabfeb1")
+		(property "Reference" "S49"
+			(at 435.61 55.626 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 435.61 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 435.61 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 435.61 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 435.61 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c3a2b9ea-e2c3-583c-a1b0-7f988879fc82")
+		)
+		(pin "2"
+			(uuid "d977022f-6cc7-5787-98e0-054f233a294c")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y4"
+		(shape passive)
+		(at 430.53 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "70352e27-72c7-55ab-a9cc-a09b72b63f79")
+	)
+	(global_label "G4"
+		(shape passive)
+		(at 440.69 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ad97e07-5c61-54f5-b8f3-7926a325dce0")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 445.69 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "c7cb6ab6-6da5-520b-b4e6-d091a201c673")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 452.19 59.69 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "a3d7abec-29d6-551b-9575-6c8f190a3e52")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 194.31 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4c57b9f7-6682-5a55-8951-034d7d29a9eb")
+		(property "Reference" "S8"
+			(at 194.31 72.136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 194.31 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "df06b332-8473-5175-a81f-3382435eb981")
+		)
+		(pin "2"
+			(uuid "b21520bb-0eaa-5c5e-9342-42b34ef40e09")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y3"
+		(shape passive)
+		(at 189.23 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2d0a0e26-35b0-57da-a1b8-40cc4bd20720")
+	)
+	(global_label "G4"
+		(shape passive)
+		(at 199.39 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f469e97d-33ac-5e55-94e6-7457193d18ab")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 204.39 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "15d720e5-b52a-54b9-aa97-1b2d06eb0149")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 210.89 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "5e728f36-a794-5318-99e0-b752a1e9a842")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 194.31 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cd58de4f-be0c-52ff-a6ed-76821f341700")
+		(property "Reference" "S22"
+			(at 194.31 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 194.31 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5f63c8b1-8735-5a5d-b847-443e1b3a1d3e")
+		)
+		(pin "2"
+			(uuid "23d47dca-9673-5bc9-bbac-3aa7c5e94a0e")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y2"
+		(shape passive)
+		(at 189.23 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "04b5ee2f-4488-5c88-9ac1-60e270ec1e09")
+	)
+	(global_label "G4"
+		(shape passive)
+		(at 199.39 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cb59dd40-8567-5d60-9fd9-f83c804abd80")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 204.39 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "b401fd2a-59a7-5a22-b0df-72c31bc55cf2")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 210.89 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "7fc40930-dc4e-5e94-ba04-6a3bf22f0b7b")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 194.31 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "74dd6122-999c-5e16-a6e6-42141039b822")
+		(property "Reference" "S36"
+			(at 194.31 92.456 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 194.31 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1f00e058-15a4-5e60-a6ae-93353ca9829d")
+		)
+		(pin "2"
+			(uuid "c44ef565-9fdc-5b6d-81de-82303393caa6")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y1"
+		(shape passive)
+		(at 189.23 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f3019486-0c89-5002-981b-7de1b88c698f")
+	)
+	(global_label "G4"
+		(shape passive)
+		(at 199.39 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "00048dff-72db-5e92-97b8-89422ef2efed")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 204.39 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "3f13d16b-d958-5c30-97b3-3421327dfea3")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 210.89 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "2c30d0af-141b-5ed4-8c2d-4b6b360be03c")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 194.31 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bda72045-0b38-5404-8b07-f882d8c33ac3")
+		(property "Reference" "S50"
+			(at 194.31 102.616 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 194.31 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c06c8c0b-b86d-5ed9-99ec-aec509996a84")
+		)
+		(pin "2"
+			(uuid "31b30944-756b-5266-baf7-c432de973567")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y0"
+		(shape passive)
+		(at 189.23 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3f9ed492-b1f8-57c9-873b-39292505fa70")
+	)
+	(global_label "G4"
+		(shape passive)
+		(at 199.39 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "78fd90d8-099a-585e-970c-ca0af78f62f0")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 204.39 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "f1c05043-ac48-5c30-9c55-a3b036592c16")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 210.89 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "483f4d66-670d-58be-82e1-24225dc0cabb")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 233.68 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "88bd5cc9-3500-501c-8082-bfd91650b869")
+		(property "Reference" "S9"
+			(at 233.68 72.136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 233.68 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 233.68 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0ae64574-5117-5423-a1ec-aa5d5c9d0391")
+		)
+		(pin "2"
+			(uuid "f16aa4ee-5fdd-57f6-a8dc-8c86a926387e")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y7"
+		(shape passive)
+		(at 228.6 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a56b645f-2a6b-51d2-85ed-ec3a36c59524")
+	)
+	(global_label "G5"
+		(shape passive)
+		(at 238.76 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "40e7d171-0380-5568-ae5c-a672333f4266")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 243.76 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "8dc843af-6648-56c4-a259-0889979bae9b")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 250.26 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "7cc20134-d0ce-5d9c-82f2-02d0a41b1914")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 233.68 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a475044b-d08d-5ede-8d61-bbf7c7ae761d")
+		(property "Reference" "S23"
+			(at 233.68 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 233.68 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 233.68 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f2e92c5e-b5f8-5c63-9840-1220851a78e5")
+		)
+		(pin "2"
+			(uuid "91d27263-fb01-5ffe-a54c-5cd43a60ea02")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y6"
+		(shape passive)
+		(at 228.6 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "727f19d5-86d2-59af-8df7-b06593a07dcd")
+	)
+	(global_label "G5"
+		(shape passive)
+		(at 238.76 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "99de9af2-1659-526a-ab05-824e1c03000d")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 243.76 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "df299446-a022-5c1d-b75c-8aec69981be7")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 250.26 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "b1cbdedc-7695-5a56-aa1d-4e73b8e42839")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 233.68 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "66d2c55e-e715-5dad-b75a-596b897a1ef1")
+		(property "Reference" "S37"
+			(at 233.68 92.456 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 233.68 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 233.68 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4aa40b88-7064-5d1a-ad29-0130dda276ee")
+		)
+		(pin "2"
+			(uuid "9e2c5405-8a7b-5079-8c18-0034029d47eb")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y5"
+		(shape passive)
+		(at 228.6 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8a93239f-0e6f-534d-ba0d-8042e7bf6f54")
+	)
+	(global_label "G5"
+		(shape passive)
+		(at 238.76 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "db63c1a1-54bf-576d-b4f8-0d4a2439521b")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 243.76 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "46ed9dd8-a9ef-5d3d-8cf3-5b7e04d77391")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 250.26 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "53da77d8-d77b-548c-b1c9-ef1572c4562f")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 233.68 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8641886b-7ab8-51b6-a582-0160b404830c")
+		(property "Reference" "S51"
+			(at 233.68 102.616 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 233.68 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 233.68 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2b7ec0cf-f26a-5ba5-9824-15d4aa1a4d10")
+		)
+		(pin "2"
+			(uuid "4711334f-4647-5f69-b801-f581a74ab07b")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y4"
+		(shape passive)
+		(at 228.6 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ce4d6f2b-4aff-5f5d-b14a-d9e8008f4975")
+	)
+	(global_label "G5"
+		(shape passive)
+		(at 238.76 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0cb798b1-0cfd-50ab-b90c-f978c0181ae4")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 243.76 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "31195a8e-e658-5053-b8e0-fe2a91e962c8")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 250.26 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "8717ac92-23a7-5774-858e-ddaec8c1589e")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 273.05 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "188fd0dd-b085-50ce-9f0f-9d6bfbaeefb4")
+		(property "Reference" "S10"
+			(at 273.05 72.136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 273.05 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 273.05 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5cc37e15-4939-5bfd-be03-61263bd9d406")
+		)
+		(pin "2"
+			(uuid "551b2a02-a1a5-5db6-bfcc-e6c4fc560206")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y3"
+		(shape passive)
+		(at 267.97 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "942e1834-a5d7-506a-a200-a9c65d218285")
+	)
+	(global_label "G5"
+		(shape passive)
+		(at 278.13 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b23626ef-58e4-55cb-9daa-86848eb1a690")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 283.13 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "6a4bd573-ff6f-50ea-aa35-b88ae11beff1")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 289.63 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "22677a9b-1cf6-5bf2-9353-5f9b30466f62")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 273.05 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "15094c7f-49ae-5378-bf6e-e3bcc94c4b36")
+		(property "Reference" "S24"
+			(at 273.05 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 273.05 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 273.05 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f8e309c1-d083-5437-810f-cafa4b7457e9")
+		)
+		(pin "2"
+			(uuid "6c505704-f3f4-544a-9cb6-93d79b76fe3f")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y2"
+		(shape passive)
+		(at 267.97 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7d52d600-882c-5381-b705-0730c861645e")
+	)
+	(global_label "G5"
+		(shape passive)
+		(at 278.13 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2d1920bd-a199-50b8-a375-701fe4290c22")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 283.13 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "f3ab52b6-d0bb-56fc-b037-31138338ff88")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 289.63 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "e150bccf-c2dc-5a35-9cdb-09b74b8a4682")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 273.05 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "463a0436-d7bd-580e-ba38-b67009620a84")
+		(property "Reference" "S38"
+			(at 273.05 92.456 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 273.05 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 273.05 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7a7e50cd-cb8e-51ad-a138-835feeef6e90")
+		)
+		(pin "2"
+			(uuid "982e0d24-f5d0-554c-a669-2a9053741e55")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y1"
+		(shape passive)
+		(at 267.97 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "65b4f5d6-8ae5-54e2-afa1-c4bf2b05bdfc")
+	)
+	(global_label "G5"
+		(shape passive)
+		(at 278.13 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "55ee1ffc-8f5f-55ce-b812-f0e302b17b0e")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 283.13 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "f2aa60b5-b8dc-5bf7-9632-7b2147452e33")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 289.63 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "d0789473-d1b6-5962-8c1c-62d4b96148e5")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 273.05 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f1ece917-32cb-5742-b681-50e7d62866b5")
+		(property "Reference" "S52"
+			(at 273.05 102.616 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 273.05 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 273.05 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6dc367f2-34cf-5596-9d21-840a21218730")
+		)
+		(pin "2"
+			(uuid "bc6add80-6944-5b54-a6af-5c6fc044a9cd")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y0"
+		(shape passive)
+		(at 267.97 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "90df5818-8d62-579f-baac-cddf36119166")
+	)
+	(global_label "G5"
+		(shape passive)
+		(at 278.13 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f7d23fd2-909d-5004-b77b-3ec64179a72e")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 283.13 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "3e7ee5ef-4586-5c93-a946-9aabd4c75633")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 289.63 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "89c8c1d7-4fc7-5cb7-b633-4d3076457b18")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 312.42 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c0b5c7a3-c47c-5588-9cff-f8f92ea34cb1")
+		(property "Reference" "S11"
+			(at 312.42 72.136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 312.42 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 312.42 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 312.42 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 312.42 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c025e4fb-c831-5137-b3e0-8a304dcfc58d")
+		)
+		(pin "2"
+			(uuid "e71e5acb-331b-56a2-a39d-a1bfdaa396a3")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y7"
+		(shape passive)
+		(at 307.34 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "38256b8d-0938-5563-b655-a7b1a38946af")
+	)
+	(global_label "G6"
+		(shape passive)
+		(at 317.5 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fdc363f5-9660-5572-b852-d6264d6ad797")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 322.5 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "e72a586e-84d4-5e90-8389-f9cfe0558ef7")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 329 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "48b2bb14-a191-5acf-9f48-593f1e5886f4")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 312.42 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "17edf2a1-e8fd-55a9-a21a-6e4eceea0dde")
+		(property "Reference" "S25"
+			(at 312.42 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 312.42 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 312.42 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 312.42 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 312.42 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2c367502-61f8-57ef-a83c-802a0d974d8e")
+		)
+		(pin "2"
+			(uuid "7597d5e9-6704-5ebc-9df9-adecd7403462")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y6"
+		(shape passive)
+		(at 307.34 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "438fb747-cfcb-515d-a5b5-6a544806ef86")
+	)
+	(global_label "G6"
+		(shape passive)
+		(at 317.5 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6f514958-bf47-5d18-ab02-b5ca7959b0d8")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 322.5 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "6648f63d-f7f4-5e96-a52d-b9221317f4ce")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 329 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "cecfcf3f-a2cf-518a-bbe4-5f445b579b2f")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 312.42 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bb2ffe78-b093-50ae-b98b-c8762ae82d27")
+		(property "Reference" "S39"
+			(at 312.42 92.456 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 312.42 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 312.42 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 312.42 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 312.42 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7a465e13-05be-5f3a-8b31-0fa09872ad5d")
+		)
+		(pin "2"
+			(uuid "e2e6d393-5c35-5773-b007-bc0b7d252999")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y5"
+		(shape passive)
+		(at 307.34 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1c93c4a6-7d91-5361-a6b3-1cf53a54dfc2")
+	)
+	(global_label "G6"
+		(shape passive)
+		(at 317.5 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "70d0672e-47c1-5fb9-b2ca-734277bedfbb")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 322.5 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "05dbf05e-c778-5157-b30e-d435a70f9bb0")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 329 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "2ddab158-92cc-5c66-b159-b2a1179580dd")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 312.42 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "489468c1-4b79-53c6-819f-1c10d2aa3da7")
+		(property "Reference" "S53"
+			(at 312.42 102.616 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 312.42 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 312.42 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 312.42 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 312.42 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b3bd8c2d-eb2c-553e-8e8a-a99c63574627")
+		)
+		(pin "2"
+			(uuid "948d73eb-1f1f-54d0-9c26-7b622d40214b")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y4"
+		(shape passive)
+		(at 307.34 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d3b84f54-108e-5f1f-a366-bc383e200a1b")
+	)
+	(global_label "G6"
+		(shape passive)
+		(at 317.5 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8c4bf4ea-2335-59ce-9aff-bec681d0b10f")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 322.5 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "fad1726c-fc03-5583-9d0a-401b3837d7c5")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 329 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "061b3dd8-0868-5a98-9dfc-75bd975ae119")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 351.79 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4e4d1f07-a4ba-5211-b12c-66d271c0d972")
+		(property "Reference" "S12"
+			(at 351.79 72.136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 351.79 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 351.79 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8f1b164b-e5bd-599d-9fee-c29df8f94a6d")
+		)
+		(pin "2"
+			(uuid "71e880c3-41a0-5c5c-915a-80142c740a96")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y3"
+		(shape passive)
+		(at 346.71 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3c43ead5-26d1-5f0c-b757-1a216160b33d")
+	)
+	(global_label "G6"
+		(shape passive)
+		(at 356.87 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "41eaa58a-3da1-5b37-ac80-35ac358fb3de")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 361.87 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "2d93ee5c-2723-592e-b7df-3e7fbfdd59c2")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 368.37 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "4271140f-c95c-5427-be88-614dff9fcc8f")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 351.79 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "81b44422-0b15-5642-bdac-37d709721b2c")
+		(property "Reference" "S26"
+			(at 351.79 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 351.79 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 351.79 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cbfcdb5c-9559-5d9e-a33b-df836419264d")
+		)
+		(pin "2"
+			(uuid "5d260c68-621f-5923-b86e-e9a9307efdd4")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y2"
+		(shape passive)
+		(at 346.71 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1fa9fbd4-7b01-5aca-9d3c-70976b8e8c26")
+	)
+	(global_label "G6"
+		(shape passive)
+		(at 356.87 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "db0d6619-c9b8-5224-95d5-261442f0d616")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 361.87 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "c2a859b8-37db-5551-ba26-2250d46aeb7b")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 368.37 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "bf9cec77-09e8-5246-a4b8-71052fdf6b69")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 351.79 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3d8563bc-ec84-5b45-8f72-fd5416803447")
+		(property "Reference" "S40"
+			(at 351.79 92.456 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 351.79 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 351.79 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "45ef5130-8209-5caf-8099-1ac18761dcf0")
+		)
+		(pin "2"
+			(uuid "94b53c71-269a-5f8a-8555-5807a45f9bca")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y1"
+		(shape passive)
+		(at 346.71 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e8616284-de91-5644-9602-b9b66e1edaa6")
+	)
+	(global_label "G6"
+		(shape passive)
+		(at 356.87 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0b3bc25d-bad3-583e-a7a9-05ccbdfb50ca")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 361.87 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "5e165542-36c2-5daa-ba10-355081f860b8")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 368.37 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "65cab047-c920-595b-80f7-94b6c70fd3fc")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 351.79 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bfce0a5f-18e2-55ef-aee7-8078335e598f")
+		(property "Reference" "S54"
+			(at 351.79 102.616 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 351.79 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 351.79 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9b0da6e9-a965-5a58-a476-b9d2fab0c863")
+		)
+		(pin "2"
+			(uuid "71eb5032-0e1a-533f-951f-621660c3361a")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y0"
+		(shape passive)
+		(at 346.71 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7461ae45-d476-5e5c-b2b2-240afaa8901e")
+	)
+	(global_label "G6"
+		(shape passive)
+		(at 356.87 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "307e2d2b-d2a9-5473-9426-402df89118ba")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 361.87 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "abeaddd7-2c73-527d-a573-fc90e23aa6b1")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 368.37 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "412fd17b-3e11-5f44-a2c1-e98ff3d86e8c")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 391.16 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a5f76bbd-e624-50dd-93e6-44347bbdcb60")
+		(property "Reference" "S13"
+			(at 391.16 72.136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 391.16 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 391.16 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 391.16 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 391.16 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "25f27c50-773a-59cf-bbf6-d2d8dece688f")
+		)
+		(pin "2"
+			(uuid "0d1bf465-d85a-5547-bdf1-d8ed21ede275")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y7"
+		(shape passive)
+		(at 386.08 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f63ce90d-e3c8-56b6-8547-50bf40cbe7ac")
+	)
+	(global_label "G7"
+		(shape passive)
+		(at 396.24 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "34e9b0fd-819f-5cbe-97a2-296dceaf53f0")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 401.24 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "8a24c7a0-a6f5-5f68-a786-e8860912c992")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 407.74 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "138316ea-5d92-50e9-b429-5b0d349655a5")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 391.16 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4f029c00-d45a-5275-89ff-3dd036b5d5dd")
+		(property "Reference" "S27"
+			(at 391.16 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 391.16 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 391.16 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 391.16 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 391.16 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b3893276-9568-51a9-a8b6-61fbcc94bd78")
+		)
+		(pin "2"
+			(uuid "a9a9b11f-a587-5aa4-9093-5ca0dd524c82")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y6"
+		(shape passive)
+		(at 386.08 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4f539ae7-88cb-5f1f-aad4-6fe00e8d68df")
+	)
+	(global_label "G7"
+		(shape passive)
+		(at 396.24 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c8b0a20e-3b99-5ff4-ac2c-676d38922d2b")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 401.24 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "d15bcd0a-0757-5cef-be00-f80ccfad4a63")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 407.74 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "98567c42-01c0-50e2-88d3-e0270ff567b4")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 391.16 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6f901a11-790c-5428-bf7f-c1678779954c")
+		(property "Reference" "S41"
+			(at 391.16 92.456 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 391.16 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 391.16 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 391.16 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 391.16 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "78075588-1848-5ba9-8efe-56890fa3d5bd")
+		)
+		(pin "2"
+			(uuid "8299261a-b908-51d1-a54c-b1b45d9e526a")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y5"
+		(shape passive)
+		(at 386.08 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "42183930-2215-574e-bd45-963c7b01490e")
+	)
+	(global_label "G7"
+		(shape passive)
+		(at 396.24 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b708f86c-7898-527d-a747-6bb6221f71e0")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 401.24 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "92f1fcc8-3bbd-5e14-906b-841a13a53d25")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 407.74 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "b9af9435-8b4f-53d3-97a1-d695e3874080")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 391.16 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "709260a3-3e06-5229-9586-4155bb15104c")
+		(property "Reference" "S55"
+			(at 391.16 102.616 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 391.16 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 391.16 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 391.16 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 391.16 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9da71788-ffeb-5766-af84-aa829b1b1103")
+		)
+		(pin "2"
+			(uuid "74d61a32-ab70-5986-9908-c6efcbf04588")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y4"
+		(shape passive)
+		(at 386.08 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "73756f3f-7133-5bfc-85a0-2ee494435949")
+	)
+	(global_label "G7"
+		(shape passive)
+		(at 396.24 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7d359638-63cb-562c-abb8-f96d29b502ff")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 401.24 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "9dc63793-bd09-5fdc-81c1-4ddec6b53367")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 407.74 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "26c6bd78-8cad-5921-b22a-97588d2642a1")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 430.53 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "39d05bfc-b9e2-53dc-8760-8792f958807a")
+		(property "Reference" "S14"
+			(at 430.53 72.136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 430.53 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 430.53 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 430.53 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 430.53 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2a2f2c41-026a-5cc7-abd0-fb5b74715efa")
+		)
+		(pin "2"
+			(uuid "cb4a8b40-2c6f-581b-8add-94551b90818a")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y3"
+		(shape passive)
+		(at 425.45 76.2 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "566bf57b-3440-56fd-a929-0b3f9e181f3a")
+	)
+	(global_label "G7"
+		(shape passive)
+		(at 435.61 76.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ff5334a2-bf9a-50b7-ad53-a7086423d99f")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 440.61 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "5cafdd90-5e5b-5d88-a0b2-0aa3242bd516")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 447.11 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "12de7553-c6ba-5c9b-ab96-42ef079f66e6")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 430.53 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8ff943b1-797d-55b9-9db8-1359c8046425")
+		(property "Reference" "S28"
+			(at 430.53 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 430.53 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 430.53 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 430.53 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 430.53 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "85fc3866-3282-5f1b-af16-ae80e428c178")
+		)
+		(pin "2"
+			(uuid "1b57a99c-ac6b-59b1-92f6-984b447511c8")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y2"
+		(shape passive)
+		(at 425.45 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "71e5bbc2-cebe-57d4-81d0-eb3c8428cb4a")
+	)
+	(global_label "G7"
+		(shape passive)
+		(at 435.61 86.36 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "495be813-2ea0-5a77-8a6b-46c36442baac")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 440.61 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "b2182186-9cc7-5a6f-8cf2-b193a66eca54")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 447.11 86.36 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "c4b0aece-665c-5d88-9398-100ba82b6cb1")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 430.53 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a59d919d-ea3a-530c-a5a1-5c5dc0f142c0")
+		(property "Reference" "S42"
+			(at 430.53 92.456 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 430.53 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 430.53 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 430.53 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 430.53 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "73c811aa-9528-58b3-b8e5-4da50660c300")
+		)
+		(pin "2"
+			(uuid "c1630fe9-a2d3-5082-ac19-27210c8c369e")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y1"
+		(shape passive)
+		(at 425.45 96.52 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6ac830dc-0d93-560a-bbe8-08170f976b76")
+	)
+	(global_label "G7"
+		(shape passive)
+		(at 435.61 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7e4e572e-4d8f-5d38-a5a2-6ee6ef3f3eac")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 440.61 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "8e6afaf6-3804-56b3-aaf9-699433c1668e")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 447.11 96.52 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "aefc8e65-9c00-5a87-9e0f-0c3537cfaed0")
+	)
+	(symbol
+		(lib_id "kleidos:SW_Push")
+		(at 430.53 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b49a1031-53ad-57a4-b9f1-0ffacc870765")
+		(property "Reference" "S56"
+			(at 430.53 102.616 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW-PB"
+			(at 430.53 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 430.53 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 430.53 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 430.53 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ffaf9c07-e920-53ae-9d99-7d51ab8063cb")
+		)
+		(pin "2"
+			(uuid "81ea258f-2521-52a1-92a1-c5c2936eb9e8")
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939/90814b02-3988-58e9-b462-d9ac0d3c62bc"
+					(reference "S56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "Y0"
+		(shape passive)
+		(at 425.45 106.68 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0d3a093e-ea5d-5250-9f02-82d9a5360ee3")
+	)
+	(global_label "G7"
+		(shape passive)
+		(at 435.61 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "382f523c-b2ae-566b-9ba5-ba26d72265e0")
+	)
+	(text "[2/B1]"
+		(exclude_from_sim no)
+		(at 440.61 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "9364fb33-74ef-54b4-b261-645c36d412a2")
+	)
+	(text "[4/A2]"
+		(exclude_from_sim no)
+		(at 447.11 106.68 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "27d5d9a7-5a11-52ef-b1cd-8f58bafc51ff")
+	)
+	(rectangle
+		(start 180.34 12.7)
+		(end 464.82 116.84)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9a4d67c6-3000-54df-a833-617415e27e11")
+	)
+	(text "Keys: the vendor's four rows of 14, its left seven columns above and its right seven below (key lines G13, G15, G3-G7; decoder lines Y0-Y7)"
+		(exclude_from_sim no)
+		(at 182.245 14.605 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "0e52575b-11b7-5c0c-b8b8-ae31d2bea1a1")
+	)
+	(text "Contents"
+		(exclude_from_sim no)
+		(at 482 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+			(href "#1")
+		)
+		(uuid "9b90d29c-7739-5a15-8a55-249fe003a17d")
+	)
+	(text "Pages:"
+		(exclude_from_sim no)
+		(at 495.5827 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "23f06bef-d3b7-5eaf-92d3-1c03776d9298")
+	)
+	(text "[1]"
+		(exclude_from_sim no)
+		(at 505.0197 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#1")
+		)
+		(uuid "3e219af7-0835-595f-93ec-904c75d84770")
+	)
+	(text "[2]"
+		(exclude_from_sim no)
+		(at 510.4947 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "352a5478-6389-50b6-8f85-409006c6b6bb")
+	)
+	(text "[3]"
+		(exclude_from_sim no)
+		(at 515.9697 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "c6f6fec9-aa53-5241-b4c9-6247978e3986")
+	)
+	(text "[4]"
+		(exclude_from_sim no)
+		(at 521.4447 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "99945f08-f5ba-55eb-9784-e0ad8908145c")
+	)
+	(text "[5]"
+		(exclude_from_sim no)
+		(at 526.9197 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#5")
+		)
+		(uuid "5e8a9193-a631-5cd6-a565-a188c6c2a4e6")
+	)
+	(text "[6]"
+		(exclude_from_sim no)
+		(at 532.3947 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#6")
+		)
+		(uuid "cbb0a0a3-433d-50e1-8375-5b6554bceabe")
+	)
+	(text "[7]"
+		(exclude_from_sim no)
+		(at 537.8697 373 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#7")
+		)
+		(uuid "7011c9a0-cb18-5b86-bf56-80a1572edb56")
+	)
+	(embedded_fonts no)
+)

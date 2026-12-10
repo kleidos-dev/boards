@@ -1,0 +1,1820 @@
+(kicad_sch
+	(version 20250114)
+	(generator "kleidos_boards")
+	(generator_version "1.0")
+	(uuid "1c75e33e-51b9-5788-abe3-1eb005ed0939")
+	(paper "A2")
+	(title_block
+		(title "M5Stack Cardputer v1.1 (K132-V11): Contents")
+		(date "2026-12-10")
+		(rev "1")
+		(company "Kleidos boards: connectivity documented from the vendor's public documentation")
+		(comment 1 "Sources: M5Stack Cardputer (2023-09-18) and Stamp-S3 v0.3.3 schematics; README.md")
+		(comment 2 "Values as documented. Layout and symbols: Kleidos boards")
+		(comment 3 "With Kleidos additions and corrections, listed on page 1")
+	)
+	(lib_symbols)
+	(text "M5Stack Cardputer v1.1 (K132-V11) schematic"
+		(exclude_from_sim no)
+		(at 25.4 22.86 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "44dfd5da-e666-5299-bc68-4433e5aa8daa")
+	)
+	(text "Kleidos boards: every part, pin and net of the carrier and its Stamp-S3A module, connectivity documented from the vendor's public documentation, with Kleidos additions and corrections"
+		(exclude_from_sim no)
+		(at 25.4 29.21 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+			)
+			(justify left top)
+		)
+		(uuid "9e8d62ed-b173-5d71-820a-098521059194")
+	)
+	(text "Pages:"
+		(exclude_from_sim no)
+		(at 25.4 36.83 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "698a5588-639b-5918-9487-4eea09746c2d")
+	)
+	(text "[1]"
+		(exclude_from_sim no)
+		(at 34.837 36.83 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "799b46e0-c5bf-5464-9a5b-7ec47383f30d")
+	)
+	(text "[2]"
+		(exclude_from_sim no)
+		(at 40.312 36.83 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "3c2e90ec-ef6e-5ae1-8344-37fec25333b2")
+	)
+	(text "[3]"
+		(exclude_from_sim no)
+		(at 45.787 36.83 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#3")
+		)
+		(uuid "9f62f0c9-1baf-58be-acd6-9be2b40f8c7d")
+	)
+	(text "[4]"
+		(exclude_from_sim no)
+		(at 51.262 36.83 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "87e673cd-400d-585b-bb53-ebe583d0ea50")
+	)
+	(text "[5]"
+		(exclude_from_sim no)
+		(at 56.737 36.83 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#5")
+		)
+		(uuid "d1e027e5-d39c-59ee-8ce8-50cd5be22904")
+	)
+	(text "[6]"
+		(exclude_from_sim no)
+		(at 62.212 36.83 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#6")
+		)
+		(uuid "aa8a5dca-6b7d-5369-889e-3bcd2e0a0f8f")
+	)
+	(text "[7]"
+		(exclude_from_sim no)
+		(at 67.687 36.83 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+			(href "#7")
+		)
+		(uuid "a3c0f983-1c53-5811-b983-203bc895a56f")
+	)
+	(sheet
+		(at 25.4 40.64)
+		(size 172.72 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5e65d4b6-f0d9-55b2-a489-a99dd59dad4d")
+		(property "Sheetname" "Power, ports and audio"
+			(at 27.94 43.18 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "carrier_main.kicad_sch"
+			(at 25.4 69.1684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "Page 2"
+		(exclude_from_sim no)
+		(at 195.58 43.18 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right top)
+		)
+		(uuid "81dfaa1f-97ab-5dab-a3e8-19c6e9852e31")
+	)
+	(text "Carrier sheet 1: the charger, battery, power switch and power path, the 5 V boost and 3.3 V buck, the\nmodule's sockets, the reset and G0 buttons, the microSD socket, the Grove port, the IR emitter, the PDM\nmicrophone and the I2S amplifier with its speaker connector.\n\nMain parts: U1 TP4057, J1 battery, Q1-Q3 LP3218DT1G, SW1, U3 CN809J, U2 SY7088, U4 SY8089, P1 P2 module\nsockets, BTN1 BTN2, J3 microSD, J2 Grove, SW2, IR1, U5 SPM1423HM4H-B, U6 NS4168, J4 speaker"
+		(exclude_from_sim no)
+		(at 27.94 48.26 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+			)
+			(justify left top)
+		)
+		(uuid "48e3f143-eb94-5afd-8784-f8ca26ae194f")
+	)
+	(sheet
+		(at 25.4 72.39)
+		(size 172.72 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "90814b02-3988-58e9-b462-d9ac0d3c62bc")
+		(property "Sheetname" "Keyboard"
+			(at 27.94 74.93 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "keyboard.kicad_sch"
+			(at 25.4 100.9184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text "Page 3"
+		(exclude_from_sim no)
+		(at 195.58 74.93 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right top)
+		)
+		(uuid "6b1b28fe-f5b2-5c52-b7e9-8db2e9df9fd3")
+	)
+	(text "Carrier sheet 2: the 74HC138 decoder on three GPIOs, its eight output resistors and the 56 keys, each\nbetween one of the decoder's lines Y0-Y7 and one of seven GPIO key lines, with no diodes.\n\nMain parts: U7 74HC138, R27-R34, S1-S56"
+		(exclude_from_sim no)
+		(at 27.94 80.01 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+			)
+			(justify left top)
+		)
+		(uuid "62decaf9-b917-505e-9ab8-e862a0301179")
+	)
+	(sheet
+		(at 25.4 104.14)
+		(size 172.72 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "79865a7e-b019-5afa-83f6-71f9a3d02ec6")
+		(property "Sheetname" "Stamp-S3A module"
+			(at 27.94 106.68 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "module.kicad_sch"
+			(at 25.4 132.6684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text "Page 4"
+		(exclude_from_sim no)
+		(at 195.58 106.68 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right top)
+		)
+		(uuid "da49a6e1-eae7-5592-b264-b41e24b62835")
+	)
+	(text "The module's sheet (Stamp-S3 v0.3.3): the ESP32-S3FN8 with its RF path, crystal and decoupling, the 3.3 V\nbuck, the LCD connectors and backlight switch, the RGB LED, the G0 button, the USB-C and the module's pins.\n\nMain parts: U101 ESP32-S3FN8, ANT101, X101, U104 JW5712, U102 AW35122FDR, J101 J103 LCD FPC, U103 WS2812,\nS101, J102 USB-C, F101, M101 module pins"
+		(exclude_from_sim no)
+		(at 27.94 111.76 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+			)
+			(justify left top)
+		)
+		(uuid "d7af9182-8886-5da9-a3f3-56ee04767582")
+	)
+	(sheet
+		(at 25.4 135.89)
+		(size 172.72 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a1dc0347-ddde-523a-be79-43dfdc2c0588")
+		(property "Sheetname" "Power tree and rails"
+			(at 27.94 138.43 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 25.4 154.2584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text "Page 5"
+		(exclude_from_sim no)
+		(at 195.58 138.43 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right top)
+		)
+		(uuid "f9bc5006-e4db-5180-ae88-58ef2beaa4f5")
+	)
+	(text "How power flows from the USB-C and the battery to every rail, and each rail's nominal voltage, source and\nenable. Every box leads to where it is drawn."
+		(exclude_from_sim no)
+		(at 27.94 143.51 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+			)
+			(justify left top)
+		)
+		(uuid "02824fce-3556-572a-9c7b-eb0ef82ec003")
+	)
+	(sheet
+		(at 25.4 156.21)
+		(size 172.72 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "dd473e73-b277-5797-b791-8afd5cd34759")
+		(property "Sheetname" "Nets and signals"
+			(at 27.94 158.75 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "nets.kicad_sch"
+			(at 25.4 174.5784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939"
+					(page "6")
+				)
+			)
+		)
+	)
+	(text "Page 6"
+		(exclude_from_sim no)
+		(at 195.58 158.75 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right top)
+		)
+		(uuid "15d56c68-3305-50dc-a74a-792b5ae903b0")
+	)
+	(text "Every rail and every net drawn on more than one page, with the page/zone of its labels; the ESP32-S3 GPIO,\nthe pads, every pull-up and pull-down."
+		(exclude_from_sim no)
+		(at 27.94 163.83 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+			)
+			(justify left top)
+		)
+		(uuid "bea78971-ca32-58be-9c3c-cf579c98846f")
+	)
+	(sheet
+		(at 25.4 176.53)
+		(size 172.72 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4510f926-e5ce-50ed-ad24-6b1249e86934")
+		(property "Sheetname" "Parts"
+			(at 27.94 179.07 0)
+			(effects
+				(font
+					(size 2 2)
+					(bold yes)
+				)
+				(justify left top)
+			)
+		)
+		(property "Sheetfile" "parts.kicad_sch"
+			(at 25.4 194.8984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "cardputer-v11"
+				(path "/1c75e33e-51b9-5788-abe3-1eb005ed0939"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text "Page 7"
+		(exclude_from_sim no)
+		(at 195.58 179.07 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify right top)
+		)
+		(uuid "4190d1fc-cd2b-5202-b9ff-f6c42c757c8d")
+	)
+	(text "Every part: its value as printed, what it is, its nets, whether it is fitted and where it is drawn. A\nreference on the drawing leads to its row, the row back to it."
+		(exclude_from_sim no)
+		(at 27.94 184.15 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+			)
+			(justify left top)
+		)
+		(uuid "f60d65e4-d8a2-5639-bd22-ecfa6448c5a7")
+	)
+	(text "How to read it"
+		(exclude_from_sim no)
+		(at 215.9 40.64 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "6c46df55-45e5-50a5-9b2c-a8e95da46ba3")
+	)
+	(text "Click a box on the left to open its page. \"Contents\" and the page\nnumbers at the bottom right of every page lead back here and to each page.\n\nCyan lines are connections: wires and pin ends, all one width.\nA dot joins lines; a cross on a pin end means the pin is not connected.\nPins connect by net labels (the boxed names): pins whose labels carry\nthe same name are on one net, on any page.\n[3/C4] after a label: page 3 carries that net too, its label in zone C4\n(column 4, row C of the border). Click it to land on that label.\nNo [page/zone]: the net is on this page only.\nClick a part's reference to find its row in the parts list; the row's\npage/zone leads back. A part crossed out in red is not fitted (DNP).\nWhite: parts and their references. Grey: values, pin names, pin numbers.\nA dashed frame is a block of the circuit, titled at its top left.\nAn amber K3 marks a Kleidos addition or correction: it leads to its\nrow below."
+		(exclude_from_sim no)
+		(at 215.9 45.085 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+			)
+			(justify left top)
+		)
+		(uuid "e068c27c-9d83-5272-bf40-2eba703826e6")
+	)
+	(text "Notes"
+		(exclude_from_sim no)
+		(at 215.9 99.035 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "42817fe3-898e-5ea8-9ffb-b009b29a5273")
+	)
+	(text "Every part, pin and net of the Cardputer v1.1, with the values the vendor\ndocuments: connectivity documented from the vendor's public documentation,\nwith Kleidos additions and corrections listed on page 1 (M5Stack's\nCardputer schematic of 2023-09-18, which the v1.1 page links, the\nStamp-S3 schematic v0.3.3, the docs pages and the datasheets each entry\ncites; README.md and netlist.yaml beside this file). Drawn before the\nboard reached the bench: no entry rests on a probe yet.\nLayout and symbols are this project's. No footprints, no PCB, no part\nnumbers beyond the documented ones. Values are as the vendor prints\nthem (10KΩ, 10K/1%, 22uF), but where an entry below says otherwise.\nA value of NC means not fitted: that part is marked DNP.\nPages 2 and 3 are the carrier's two sheets, page 4 the module's.\nBoth number their parts from 1, so the module's are numbered +100\nhere (its U1 is U101, its M1, the module's pins, is M101).\nThe module's pins land on the carrier's sockets P1 and P2. A net\nthey share takes the carrier's name (GPIO8 on the module is G8).\nGI and GO are the vendor's names for the Grove pair (GPIO1, GPIO2).\nNets the vendor left unnamed carry names of ours (U2_FB, SD_CS...).\nThe battery base's own sheet is not drawn (README.md).\nZones: numbered columns and rows A-H, 50 mm apart, printed in the border."
+		(exclude_from_sim no)
+		(at 215.9 103.48 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+			)
+			(justify left top)
+		)
+		(uuid "d2154076-92a8-51f5-8bfe-17ba1ead426d")
+	)
+	(text "Kleidos additions and corrections"
+		(exclude_from_sim no)
+		(at 215.9 169.33 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "520b7c03-39a8-59e8-abc2-b62a90447834")
+	)
+	(text "Id"
+		(exclude_from_sim no)
+		(at 215.9 175.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4c9f9717-c35d-5353-aac9-60659515334d")
+	)
+	(text "Kind"
+		(exclude_from_sim no)
+		(at 222.25 175.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "210564f8-a8de-5e6e-a8c1-a9f184862b54")
+	)
+	(text "What"
+		(exclude_from_sim no)
+		(at 236.22 175.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "db46c27c-7392-595e-8c3d-4cca3670c258")
+	)
+	(text "Source"
+		(exclude_from_sim no)
+		(at 300.99 175.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d0b547bc-834b-5779-8583-1f36041229e7")
+	)
+	(polyline
+		(pts
+			(xy 215.9 177.28)
+			(xy 355.6 177.28)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "95ab5803-c935-5b06-8779-1aa54b0e697a")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 179.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e96c90ba-51e9-5514-898b-2d303dc011f5")
+	)
+	(text "Q1_GATE drives Q1, a 12 V P-channel MOSFET: drain on"
+		(exclude_from_sim no)
+		(at 236.22 179.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3623ab6e-b88e-59be-84b5-713326ce69b5")
+	)
+	(text "VBAT_IN, source on VBAT_OUT."
+		(exclude_from_sim no)
+		(at 236.22 181.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aa625767-a5af-563d-aaf2-73f52b29c430")
+	)
+	(text "datasheet: LP3218DT1G datasheet Rev.B, p. 1, pin"
+		(exclude_from_sim no)
+		(at 300.99 179.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a3cf5678-677e-5b6b-8149-c161c375a6b2")
+	)
+	(text "configuration: 1, 2, 5, 6 drain, 3 gate, 4"
+		(exclude_from_sim no)
+		(at 300.99 181.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "70bd5434-d204-59d4-8156-7451d628bf60")
+	)
+	(text "source"
+		(exclude_from_sim no)
+		(at 300.99 184.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5e40226b-6333-5a5e-a70f-6265014d8935")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 186.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a53e332b-23a9-5944-85ad-23c6a7df5728")
+	)
+	(text "BAT_SW joins the sources of Q2 (drain on BAT, gate on"
+		(exclude_from_sim no)
+		(at 236.22 186.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "17093599-1aa5-544b-a9db-7c6cf8ffede2")
+	)
+	(text "GND) and Q3, back to back."
+		(exclude_from_sim no)
+		(at 236.22 189.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "24e39409-0aba-5a71-aab4-3eefcb66feb3")
+	)
+	(text "datasheet: LP3218DT1G datasheet Rev.B, p. 1, pin"
+		(exclude_from_sim no)
+		(at 300.99 186.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9724bc1b-024c-527f-866b-74d8e9fd032c")
+	)
+	(text "configuration"
+		(exclude_from_sim no)
+		(at 300.99 189.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f9145ad5-0310-574e-afeb-c1365fa49dc4")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 191.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "70c478c9-33e7-54ef-9421-c655c6c2ebca")
+	)
+	(text "Q3_GATE drives Q3, P-channel: drain on VBAT_IN, source"
+		(exclude_from_sim no)
+		(at 236.22 191.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "965db1f4-e7d5-5a84-8031-f603896a293f")
+	)
+	(text "on BAT_SW."
+		(exclude_from_sim no)
+		(at 236.22 194.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5d79dc9-9f32-59c8-98d9-321ba710b32b")
+	)
+	(text "datasheet: LP3218DT1G datasheet Rev.B, p. 1, pin"
+		(exclude_from_sim no)
+		(at 300.99 191.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7ef97ae6-c7bf-5a82-9a3c-00bc401ce343")
+	)
+	(text "configuration"
+		(exclude_from_sim no)
+		(at 300.99 194.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2fc79b26-a946-5a5e-a6cc-a0800224276d")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 196.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3d5d065a-2f39-5514-87fa-c6df82f26af4")
+	)
+	(text "VBAT_OUT takes the cell through Q1 only while +5VIN is"
+		(exclude_from_sim no)
+		(at 236.22 196.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3d3371fc-40b1-5aff-977e-b26787200c19")
+	)
+	(text "under 4.00 V: U3 holds RESET low there (push-pull, 140"
+		(exclude_from_sim no)
+		(at 236.22 199.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c2656600-e264-5623-96f6-c0eecfa84ea7")
+	)
+	(text "ms min.)."
+		(exclude_from_sim no)
+		(at 236.22 201.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8a2613b3-4a61-58b8-abd3-c1a7d54f6293")
+	)
+	(text "datasheet: CN803/809/810 datasheet Rev 0, pp. 2,"
+		(exclude_from_sim no)
+		(at 300.99 196.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "16ca2c78-e7c9-5b22-bb7a-20deef012f0c")
+	)
+	(text "4 (CN809J: 4.00 V, active low)"
+		(exclude_from_sim no)
+		(at 300.99 199.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5914c93e-a786-5d3a-9ec0-dc63143eacb2")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 204.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "43093160-7678-5eae-bc88-cdbd8bdf995b")
+	)
+	(text "R5 3.3KΩ sets U1's charge current, about 0.30 A (float"
+		(exclude_from_sim no)
+		(at 236.22 204.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6a699e9e-2db3-5ac9-8070-d4e7ed9ad61c")
+	)
+	(text "4.2 V)."
+		(exclude_from_sim no)
+		(at 236.22 206.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5dac3ed-5e32-5a0d-9563-79ba8481e94b")
+	)
+	(text "datasheet: TP4057 datasheet, p. 7: RPROG = 1000"
+		(exclude_from_sim no)
+		(at 300.99 204.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "74455d50-b42f-59a6-98fd-1ecdfb8ffb1a")
+	)
+	(text "/ IBAT; VFLOAT 4.2 V"
+		(exclude_from_sim no)
+		(at 300.99 206.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "16484e45-7c9f-5de2-988b-c8b339964768")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 209.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "be85995b-6e13-5570-bdba-c280ec5007bf")
+	)
+	(text "+3.3V from U4 is 0.6 V × (1 + 68K/15K) = 3.32 V."
+		(exclude_from_sim no)
+		(at 236.22 209.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0b43ad1c-806d-521c-84a1-95669a8a9697")
+	)
+	(text "datasheet: AN_SY8089 Rev 0.9A, p. 2 (pin table:"
+		(exclude_from_sim no)
+		(at 300.99 209.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ff1c005c-078f-5637-a5e3-9e76b274a58b")
+	)
+	(text "Vout = 0.6 × (1 + R1/R2)), p. 4 (VREF 0.6 V)"
+		(exclude_from_sim no)
+		(at 300.99 212.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b5f40f24-fad1-5fbf-9ed7-effa85294057")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 214.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9e56e8a8-ac10-5805-be95-dd88fd6b9ad0")
+	)
+	(text "ANT101, on ANT_FEED, is a 2.4 GHz 3D antenna."
+		(exclude_from_sim no)
+		(at 236.22 214.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "757681a8-1efc-5d6f-9135-6cbbe2ab8a0d")
+	)
+	(text "vendor-doc: Stamp-S3A docs page, specifications"
+		(exclude_from_sim no)
+		(at 300.99 214.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fb74456b-6cf2-5215-a24c-f1ae4e068950")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 217.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "956878f5-8858-5266-a964-906af482b3f5")
+	)
+	(text "U103, the RGB LED GPIO21 drives, is a WS2812B-2020."
+		(exclude_from_sim no)
+		(at 236.22 217.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fa9f5a24-e9e7-564d-8ade-3da8fbd032b3")
+	)
+	(text "vendor-doc: Stamp-S3A docs page, specifications"
+		(exclude_from_sim no)
+		(at 300.99 217.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33a7fefb-dbcd-5dc9-b47d-31bc25437918")
+	)
+	(text "correction"
+		(exclude_from_sim no)
+		(at 222.25 219.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "031aa9a7-eb41-5d78-927f-e80f902e691f")
+	)
+	(text "J102's block is a USB-C port: its part is USB-TYPEC,"
+		(exclude_from_sim no)
+		(at 236.22 219.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0da063df-09ab-5112-a4c4-d6b433a8f58f")
+	)
+	(text "with CC pull-downs. The vendor's print: the block is"
+		(exclude_from_sim no)
+		(at 236.22 222.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "39898c15-769b-5fcd-93fb-f66aaf342e0d")
+	)
+	(text "titled Type-A USB"
+		(exclude_from_sim no)
+		(at 236.22 224.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f8c667ff-0279-5a12-bf67-e7be8e2716cf")
+	)
+	(text "vendor-doc: Cardputer v1.1 and Stamp-S3A docs"
+		(exclude_from_sim no)
+		(at 300.99 219.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6dcdc380-9b1a-5853-89d3-ceffad2e7057")
+	)
+	(text "pages (USB Type-C); the sheet's part USB-TYPEC,"
+		(exclude_from_sim no)
+		(at 300.99 222.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a5abd41d-2e20-54d9-a215-65cf8a958fc8")
+	)
+	(text "R101, R102"
+		(exclude_from_sim no)
+		(at 300.99 224.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2810ace9-d5b3-59bc-940d-678c2349905e")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 227.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "35d8f0ec-dc9f-5023-bc10-2e606a3a6cba")
+	)
+	(text "GPIO0 is a strap, weak pull-up at reset: low, with"
+		(exclude_from_sim no)
+		(at 236.22 227.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "51f3e2bf-4b19-554a-be48-634daade0f37")
+	)
+	(text "GPIO46 low, selects download boot."
+		(exclude_from_sim no)
+		(at 236.22 229.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "66ae4b3e-d08e-5f24-9263-dc08114fe9c3")
+	)
+	(text "datasheet: ESP32-S3 datasheet v2.2, Tables 3-1,"
+		(exclude_from_sim no)
+		(at 300.99 227.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "de1a86db-12a4-5c42-a3b2-5ad008de3c31")
+	)
+	(text "3-3, pp. 32-33"
+		(exclude_from_sim no)
+		(at 300.99 229.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ea628519-544f-59cb-8fab-5dfcb4b5885a")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 232.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1e8f0156-bb3a-54cc-84d1-2d2b33a2f8c8")
+	)
+	(text "GPIO3 is a strap (JTAG signal source), floating at"
+		(exclude_from_sim no)
+		(at 236.22 232.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "223127d7-62f3-54e7-88a5-903e03aa144d")
+	)
+	(text "reset."
+		(exclude_from_sim no)
+		(at 236.22 234.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2f318739-69db-5964-aa9e-ca8ce5e0dc00")
+	)
+	(text "datasheet: ESP32-S3 datasheet v2.2, Table 3-1,"
+		(exclude_from_sim no)
+		(at 300.99 232.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a269de94-59dd-5212-9e3a-dc11af7c258f")
+	)
+	(text "p. 32"
+		(exclude_from_sim no)
+		(at 300.99 234.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9e45d2e4-904e-52a5-8fdd-62b2648b6876")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 237.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cde65c8f-2436-5949-98d0-c3b42837457e")
+	)
+	(text "GPIO45, unconnected, is a strap with a weak pull-down:"
+		(exclude_from_sim no)
+		(at 236.22 237.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d5dc1b3d-3f68-5d88-87e1-99653af7eae1")
+	)
+	(text "low selects VDD_SPI 3.3 V unless an eFuse forces it."
+		(exclude_from_sim no)
+		(at 236.22 239.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "62588b9e-4c79-5c21-a026-1ec148e90007")
+	)
+	(text "datasheet: ESP32-S3 datasheet v2.2, Tables 3-1,"
+		(exclude_from_sim no)
+		(at 300.99 237.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2a0f5435-047c-5549-aff3-33e0de58dc46")
+	)
+	(text "3-4, pp. 32, 34"
+		(exclude_from_sim no)
+		(at 300.99 239.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7900a908-8b01-5da9-9729-447bc78e35be")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 242.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5ddd01a-1db5-5065-b0d6-d7b8ee1fce15")
+	)
+	(text "GPIO46 is a strap with a weak pull-down: with GPIO0 it"
+		(exclude_from_sim no)
+		(at 236.22 242.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fe919303-2fec-58fd-9440-2accae687c69")
+	)
+	(text "picks the boot mode, low for download boot."
+		(exclude_from_sim no)
+		(at 236.22 245.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "44e6487d-1332-56e4-b410-4d97702ea5d6")
+	)
+	(text "datasheet: ESP32-S3 datasheet v2.2, Tables 3-1,"
+		(exclude_from_sim no)
+		(at 300.99 242.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5449b20e-5bc4-5c13-abca-1e83b84e7cd1")
+	)
+	(text "3-3, pp. 32-33"
+		(exclude_from_sim no)
+		(at 300.99 245.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "888883bd-aaa1-51e5-881b-bba73236a863")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 247.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cc2992de-a187-5a08-84ed-57e2110d1b25")
+	)
+	(text "FLASH_VCC is 3.3 V, the FN8's VDD_SPI voltage, from"
+		(exclude_from_sim no)
+		(at 236.22 247.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a4cc74dc-94ed-5c35-b700-10eacc926ed4")
+	)
+	(text "VDD3P3_RTC through RSPI."
+		(exclude_from_sim no)
+		(at 236.22 250.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f55f1709-4cf7-5565-a953-622f242c204e")
+	)
+	(text "datasheet: ESP32-S3 datasheet v2.2, Table 1-1,"
+		(exclude_from_sim no)
+		(at 300.99 247.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8a8a3005-41f8-5291-93df-85548e1db6d3")
+	)
+	(text "p. 13, Table 3-4, p. 34"
+		(exclude_from_sim no)
+		(at 300.99 250.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "af107b77-c5d0-57ca-86fe-9d90a50dcadd")
+	)
+	(text "correction"
+		(exclude_from_sim no)
+		(at 222.25 252.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d976904-735d-5465-9032-cfb6effd7243")
+	)
+	(text "C114 is 12pF, X101's second load capacitor beside C109."
+		(exclude_from_sim no)
+		(at 236.22 252.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bfc9a0eb-245a-53c9-b657-a86c0eec4c20")
+	)
+	(text "The vendor's print: the value printed twice, 12pF 12pF"
+		(exclude_from_sim no)
+		(at 236.22 255.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "341886d1-b66a-5919-82a2-f1bfe1134e23")
+	)
+	(text "vendor-doc: Stamp-S3 schematic v0.3.3, p. 1:"
+		(exclude_from_sim no)
+		(at 300.99 252.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d84372e3-d4e2-5573-8eb3-5948da4da0b0")
+	)
+	(text "both printed fields read 12pF, as C109 on X101's"
+		(exclude_from_sim no)
+		(at 300.99 255.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ce7e8abb-4201-5196-b267-624d962dff02")
+	)
+	(text "other pin does"
+		(exclude_from_sim no)
+		(at 300.99 257.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d64020ef-3265-5d1e-9e82-3dcee17c7b6e")
+	)
+	(text "K1"
+		(exclude_from_sim no)
+		(at 215.9 179.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "f7824ca2-61b5-5513-8aed-fb4139dd2479")
+	)
+	(text "K2"
+		(exclude_from_sim no)
+		(at 215.9 186.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "5c667421-315d-5b37-a9e7-eb34e59138c2")
+	)
+	(text "K3"
+		(exclude_from_sim no)
+		(at 215.9 191.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#2")
+		)
+		(uuid "e8f0ac9e-bf1a-5baf-bdc3-de963d818947")
+	)
+	(text "K4"
+		(exclude_from_sim no)
+		(at 215.9 196.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#5")
+		)
+		(uuid "00e63b63-855f-586f-aa5a-d5a6d92ce23a")
+	)
+	(text "K5"
+		(exclude_from_sim no)
+		(at 215.9 204.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#6")
+		)
+		(uuid "63310325-6905-59e7-9abe-ec714696611b")
+	)
+	(text "K6"
+		(exclude_from_sim no)
+		(at 215.9 209.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#5")
+		)
+		(uuid "c4c0d4af-0483-5429-be4d-802afa6bb568")
+	)
+	(text "K7"
+		(exclude_from_sim no)
+		(at 215.9 214.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "0b967130-3c3a-57cd-a3b2-c227c6a9f18e")
+	)
+	(text "K8"
+		(exclude_from_sim no)
+		(at 215.9 217.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "6e146a7f-5e54-559a-87db-075ae27b630c")
+	)
+	(text "K9"
+		(exclude_from_sim no)
+		(at 215.9 219.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "9e2fbe01-22be-51e4-9ef1-631af4e44eda")
+	)
+	(text "K10"
+		(exclude_from_sim no)
+		(at 215.9 227.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#6")
+		)
+		(uuid "f500234e-76ac-5454-9aa3-7e15f024b374")
+	)
+	(text "K11"
+		(exclude_from_sim no)
+		(at 215.9 232.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#6")
+		)
+		(uuid "e70f9156-b92c-51b8-898b-36d762802fb4")
+	)
+	(text "K12"
+		(exclude_from_sim no)
+		(at 215.9 237.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#6")
+		)
+		(uuid "6228d946-e202-5edb-8bf6-ea9efa8fe5d6")
+	)
+	(text "K13"
+		(exclude_from_sim no)
+		(at 215.9 242.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#6")
+		)
+		(uuid "850063f3-764b-5920-9402-2c6445ef64b7")
+	)
+	(text "K14"
+		(exclude_from_sim no)
+		(at 215.9 247.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#5")
+		)
+		(uuid "c169944b-2897-55a9-9299-7e038cf6afd8")
+	)
+	(text "K15"
+		(exclude_from_sim no)
+		(at 215.9 252.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+				(color 255 184 0 1)
+			)
+			(justify left)
+			(href "#4")
+		)
+		(uuid "50fbc6a1-1063-5dbc-a9c3-03b089a01280")
+	)
+	(text "Revision history"
+		(exclude_from_sim no)
+		(at 215.9 266.65 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "47c5a825-ebdf-5c79-8d0a-801ff5a64c5c")
+	)
+	(text "Rev"
+		(exclude_from_sim no)
+		(at 215.9 273 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "5f7362a2-fcd2-5d6b-821e-9b5b764ae5f1")
+	)
+	(text "Date"
+		(exclude_from_sim no)
+		(at 222.25 273 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "13df2af4-6bd1-519f-a01b-bae5ac7422d8")
+	)
+	(text "Change"
+		(exclude_from_sim no)
+		(at 236.22 273 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ffeb5d77-43c4-5d3e-b635-57ae135918fd")
+	)
+	(polyline
+		(pts
+			(xy 215.9 274.6)
+			(xy 314.96 274.6)
+		)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "53118ee0-1fe9-5adb-a1e5-de55bb45251d")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 215.9 276.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cb14a473-4393-5944-b459-b68b7da54533")
+	)
+	(text "2026-12-10"
+		(exclude_from_sim no)
+		(at 222.25 276.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "20c6ee69-297e-53fd-a982-f6aa8aefff01")
+	)
+	(text "First drawing, before the board reached the bench: every part, pin and"
+		(exclude_from_sim no)
+		(at 236.22 276.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "10585e2d-52eb-54bb-a43f-1678c597c824")
+	)
+	(text "net of the carrier's two sheets and the module's sheet, from the"
+		(exclude_from_sim no)
+		(at 236.22 278.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e4b68269-d52e-5366-a0c9-ce8fc1f466cb")
+	)
+	(text "vendor's public documentation, with Kleidos additions K1-K15 from the"
+		(exclude_from_sim no)
+		(at 236.22 281.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "00f7b155-5b23-5812-ac15-638b23355abe")
+	)
+	(text "datasheets and the vendor's pages."
+		(exclude_from_sim no)
+		(at 236.22 283.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6012d3fb-602b-5d15-9784-63496fc0a89c")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
