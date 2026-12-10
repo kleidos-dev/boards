@@ -28,7 +28,7 @@ on the models as committed:
 - the checks read a model as a glTF reader draws it, each mesh where its node
   and the nodes above it place it, so a legend moved by a node's translation
   is a legend moved;
-- in none of the nine models do two meshes of different materials cover one
+- in none of the ten models do two meshes of different materials cover one
   place at one depth, facing the same way less than a position step apart,
   where a depth test keeps either by rounding, and the check that holds this
   fails a model where it is planted;
@@ -86,7 +86,7 @@ if TYPE_CHECKING:
 pytestmark = pytest.mark.models
 
 SVG_NS = "http://www.w3.org/2000/svg"
-#: The nine boards, and the legends meshes each model carries as
+#: The ten boards, and the legends meshes each model carries as
 #: {mesh: (the drawing's plane, the mesh it is printed on, its inks)}. A plane
 #: of the front's drawing is its name; a plane of another face's drawing is
 #: ``<face>:<plane>`` (``back:label``).
@@ -354,6 +354,50 @@ BOARDS: dict[str, dict[str, tuple[str, str, set[str]]]] = {
                 "ee2f80",
                 "f8cf1d",
                 "fc659b",
+                "ff6633",
+                "ffffff",
+            },
+        ),
+        "top_legends": (
+            "top:strip",
+            "top_label",
+            {"111113", "2f97cc", "e22c34", "ea8f8d", "ee2f80", "ff6633", "ffffff"},
+        ),
+        "side_legends": (
+            "left:side",
+            "side_label",
+            {"111113", "d2390c", "dfdfdc", "f8cf1d", "ffffff"},
+        ),
+    },
+    "cardputer-v11": {
+        "key_legends": ("keys", "legend_strips", {"111113", "2e6db0", "ff6633", "ffffff"}),
+        "panel_legends": ("panel", "sticker", {"111113", "1a1a1c", "57abb4", "ff6633"}),
+        "stamp_legends": (
+            "stamp",
+            "stamp_label",
+            {
+                "06302d",
+                "111113",
+                "14c8ee",
+                "2176ae",
+                "2e6db0",
+                "2f97cc",
+                "44c294",
+                "6f706e",
+                "78a3f2",
+                "9a1a96",
+                "a8585c",
+                "bcbcb9",
+                "cbcb4a",
+                "d2390c",
+                "dfdfdc",
+                "e22c34",
+                "ea8f8d",
+                "ee2f80",
+                "f3a0ec",
+                "f6cbc6",
+                "f6e08a",
+                "f8cf1d",
                 "ff6633",
                 "ffffff",
             },

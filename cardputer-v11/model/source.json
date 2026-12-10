@@ -1,0 +1,585 @@
+{
+  "board": "cardputer-v11",
+  "model": "cardputer-v11/model/cardputer-v11.glb",
+  "model_sha256": "45b84a03985065d2c7159ac23e37c90e417e3e73496ed650ce27fbe7d267f419",
+  "model_bytes": 870576,
+  "model_gzip_bytes": 326586,
+  "triangles": 40892,
+  "meshes": 65,
+  "materials": 42,
+  "source": {
+    "vendor": "M5Stack",
+    "format": "stl",
+    "url": "https://raw.githubusercontent.com/m5stack/M5_Hardware/6a0aaee815af1010ae60c57ad4ee829f594d7040/Products/K132-V11_Cardputer_v1.1/Structures/Cardputer_v1.1.stl",
+    "repository": "https://github.com/m5stack/M5_Hardware",
+    "path": "Products/K132-V11_Cardputer_v1.1/Structures/Cardputer_v1.1.stl",
+    "commit": "6a0aaee815af1010ae60c57ad4ee829f594d7040",
+    "sha256": "723c44d415832bc77aa52376c5b8a549855d3fd316b073e4cfa1d8135e7a306d",
+    "bytes": 7212284,
+    "license": "MIT",
+    "copyright": "Copyright (c) 2021 M5Stack",
+    "license_note": "MIT (the repository's LICENSE). The STL is not redistributed: only its address and digest are recorded, and the model's asset.copyright names it."
+  },
+  "builder": {
+    "script": "_shared/build_board_glb.py",
+    "version": "1.7.0",
+    "spec": "cardputer-v11/model/spec.json",
+    "spec_sha256": "5de5e097838bdb34dc99f846e466435f1eb8b8ed073e11cbf5063e2f012a7be5",
+    "python": "3.15.2",
+    "packages": {
+      "numpy": "2.5.5",
+      "shapely": "2.2.0",
+      "trimesh": "5.2.2",
+      "mapbox_earcut": "2.1.0",
+      "scipy": "1.18.1",
+      "networkx": "3.7",
+      "rtree": "1.4.1",
+      "cascadio": "0.1.1",
+      "fast-simplification": "0.2.0",
+      "fonttools": "4.69.1"
+    }
+  },
+  "parameters": {
+    "quant_mm": 0.01,
+    "planar_min_area_mm2": 1.5,
+    "tessellation": null,
+    "transform": [
+      {
+        "rotate": {
+          "axis": "z",
+          "deg": -90
+        }
+      }
+    ],
+    "center_mm": [
+      0.0,
+      0.0,
+      0.8
+    ],
+    "front_frame": {
+      "left_x": -42.0,
+      "top_y": 27.0
+    },
+    "face_frames": {
+      "top": {
+        "left_x": -42.0,
+        "back_z": -9.0
+      },
+      "left": {
+        "back_z": -9.0,
+        "top_y": 27.0
+      }
+    },
+    "screen": {
+      "x0": -21.25,
+      "x1": 3.66,
+      "y_top": 24.05,
+      "y_bot": 9.19,
+      "w": 24.91,
+      "h": 14.86,
+      "resolution": [
+        240,
+        135
+      ]
+    }
+  },
+  "legends": [
+    {
+      "mesh": "key_legends",
+      "plane": "keys",
+      "on": "legend_strips",
+      "front": "cardputer-v11/svg/front.svg",
+      "legends_sha256": "b558c16d30b00b4dfadb7db5d5509fc1cf426cff037de4ea21be92bd3779c1e0",
+      "z_mm": 6.95,
+      "flatness_mm": 0.004,
+      "groups": 56,
+      "keys": 56,
+      "shapes": 89,
+      "fonts": {
+        "fonts/inter/Inter-Bold.ttf": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f"
+      },
+      "sheets": [
+        {
+          "fill": "#111113",
+          "vertices": 2188,
+          "triangles": 2100,
+          "area_mm2": 66.431,
+          "stroke_mm": 0.305,
+          "mesh": "key_legends_111113"
+        },
+        {
+          "fill": "#2e6db0",
+          "vertices": 826,
+          "triangles": 788,
+          "area_mm2": 9.171,
+          "stroke_mm": 0.188,
+          "mesh": "key_legends_2e6db0"
+        },
+        {
+          "fill": "#ff6633",
+          "vertices": 98,
+          "triangles": 92,
+          "area_mm2": 10.399,
+          "stroke_mm": 0.478,
+          "mesh": "key_legends_ff6633"
+        },
+        {
+          "fill": "#ffffff",
+          "vertices": 508,
+          "triangles": 492,
+          "area_mm2": 10.031,
+          "stroke_mm": 0.269,
+          "mesh": "key_legends_ffffff"
+        }
+      ],
+      "clearance": {
+        "under_mm": 0.03,
+        "under_mesh": "legend_orange",
+        "least_mm": 0.02
+      }
+    },
+    {
+      "mesh": "panel_legends",
+      "plane": "panel",
+      "on": "sticker",
+      "front": "cardputer-v11/svg/front.svg",
+      "legends_sha256": "9f140d7784778760b1de8f9ef865b14837d3dbffd6a1113dc79b35e2d1f1aea4",
+      "z_mm": 10.55,
+      "flatness_mm": 0.004,
+      "groups": 1,
+      "keys": 0,
+      "shapes": 15,
+      "fonts": {
+        "fonts/inter/Inter-Bold.ttf": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+        "fonts/inter/Inter-Regular.ttf": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82"
+      },
+      "sheets": [
+        {
+          "fill": "#111113",
+          "vertices": 46,
+          "triangles": 44,
+          "area_mm2": 1.888,
+          "stroke_mm": 0.364,
+          "mesh": "panel_legends_111113"
+        },
+        {
+          "fill": "#1a1a1c",
+          "vertices": 1175,
+          "triangles": 1141,
+          "area_mm2": 37.948,
+          "stroke_mm": 0.329,
+          "mesh": "panel_legends_1a1a1c"
+        },
+        {
+          "fill": "#57abb4",
+          "vertices": 30,
+          "triangles": 28,
+          "area_mm2": 2.198,
+          "stroke_mm": 0.761,
+          "mesh": "panel_legends_57abb4"
+        },
+        {
+          "fill": "#ff6633",
+          "vertices": 24,
+          "triangles": 16,
+          "area_mm2": 2.33,
+          "stroke_mm": 0.272,
+          "mesh": "panel_legends_ff6633"
+        }
+      ],
+      "clearance": {
+        "under_mm": 0.03,
+        "under_mesh": "sticker",
+        "least_mm": 0.02
+      }
+    },
+    {
+      "mesh": "stamp_legends",
+      "plane": "stamp",
+      "on": "stamp_label",
+      "front": "cardputer-v11/svg/front.svg",
+      "legends_sha256": "1be87b32de09028a85d7f687d525e3f80b3387a7e9e0844c9638796c4ad7f693",
+      "z_mm": 10.73,
+      "flatness_mm": 0.004,
+      "groups": 1,
+      "keys": 0,
+      "shapes": 385,
+      "fonts": {
+        "fonts/inter/Inter-Bold.ttf": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+        "fonts/inter/Inter-Medium.ttf": "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872",
+        "fonts/inter/Inter-Regular.ttf": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82"
+      },
+      "sheets": [
+        {
+          "fill": "#06302d",
+          "vertices": 473,
+          "triangles": 485,
+          "area_mm2": 12.356,
+          "stroke_mm": 0.402,
+          "mesh": "stamp_legends_06302d"
+        },
+        {
+          "fill": "#111113",
+          "vertices": 7309,
+          "triangles": 6947,
+          "area_mm2": 41.587,
+          "stroke_mm": 0.118,
+          "mesh": "stamp_legends_111113"
+        },
+        {
+          "fill": "#14c8ee",
+          "vertices": 754,
+          "triangles": 744,
+          "area_mm2": 12.831,
+          "stroke_mm": 0.3,
+          "mesh": "stamp_legends_14c8ee"
+        },
+        {
+          "fill": "#2176ae",
+          "vertices": 261,
+          "triangles": 249,
+          "area_mm2": 2.156,
+          "stroke_mm": 0.134,
+          "mesh": "stamp_legends_2176ae"
+        },
+        {
+          "fill": "#2e6db0",
+          "vertices": 1402,
+          "triangles": 1332,
+          "area_mm2": 3.192,
+          "stroke_mm": 0.076,
+          "mesh": "stamp_legends_2e6db0"
+        },
+        {
+          "fill": "#2f97cc",
+          "vertices": 323,
+          "triangles": 319,
+          "area_mm2": 2.26,
+          "stroke_mm": 0.154,
+          "mesh": "stamp_legends_2f97cc"
+        },
+        {
+          "fill": "#44c294",
+          "vertices": 747,
+          "triangles": 725,
+          "area_mm2": 6.164,
+          "stroke_mm": 0.184,
+          "mesh": "stamp_legends_44c294"
+        },
+        {
+          "fill": "#6f706e",
+          "vertices": 8,
+          "triangles": 8,
+          "area_mm2": 0.595,
+          "stroke_mm": 0.13,
+          "mesh": "stamp_legends_6f706e"
+        },
+        {
+          "fill": "#78a3f2",
+          "vertices": 165,
+          "triangles": 163,
+          "area_mm2": 2.46,
+          "stroke_mm": 0.232,
+          "mesh": "stamp_legends_78a3f2"
+        },
+        {
+          "fill": "#9a1a96",
+          "vertices": 65,
+          "triangles": 67,
+          "area_mm2": 1.22,
+          "stroke_mm": 0.212,
+          "mesh": "stamp_legends_9a1a96"
+        },
+        {
+          "fill": "#a8585c",
+          "vertices": 216,
+          "triangles": 208,
+          "area_mm2": 0.986,
+          "stroke_mm": 0.096,
+          "mesh": "stamp_legends_a8585c"
+        },
+        {
+          "fill": "#bcbcb9",
+          "vertices": 871,
+          "triangles": 483,
+          "area_mm2": 2.242,
+          "stroke_mm": 0.065,
+          "mesh": "stamp_legends_bcbcb9"
+        },
+        {
+          "fill": "#cbcb4a",
+          "vertices": 689,
+          "triangles": 677,
+          "area_mm2": 5.68,
+          "stroke_mm": 0.177,
+          "mesh": "stamp_legends_cbcb4a"
+        },
+        {
+          "fill": "#d2390c",
+          "vertices": 640,
+          "triangles": 634,
+          "area_mm2": 9.478,
+          "stroke_mm": 0.262,
+          "mesh": "stamp_legends_d2390c"
+        },
+        {
+          "fill": "#dfdfdc",
+          "vertices": 623,
+          "triangles": 623,
+          "area_mm2": 7.902,
+          "stroke_mm": 0.224,
+          "mesh": "stamp_legends_dfdfdc"
+        },
+        {
+          "fill": "#e22c34",
+          "vertices": 229,
+          "triangles": 225,
+          "area_mm2": 6.075,
+          "stroke_mm": 0.357,
+          "mesh": "stamp_legends_e22c34"
+        },
+        {
+          "fill": "#ea8f8d",
+          "vertices": 350,
+          "triangles": 358,
+          "area_mm2": 7.38,
+          "stroke_mm": 0.329,
+          "mesh": "stamp_legends_ea8f8d"
+        },
+        {
+          "fill": "#ee2f80",
+          "vertices": 526,
+          "triangles": 530,
+          "area_mm2": 4.255,
+          "stroke_mm": 0.174,
+          "mesh": "stamp_legends_ee2f80"
+        },
+        {
+          "fill": "#f3a0ec",
+          "vertices": 115,
+          "triangles": 117,
+          "area_mm2": 1.806,
+          "stroke_mm": 0.298,
+          "mesh": "stamp_legends_f3a0ec"
+        },
+        {
+          "fill": "#f6cbc6",
+          "vertices": 91,
+          "triangles": 97,
+          "area_mm2": 2.505,
+          "stroke_mm": 0.363,
+          "mesh": "stamp_legends_f6cbc6"
+        },
+        {
+          "fill": "#f6e08a",
+          "vertices": 254,
+          "triangles": 252,
+          "area_mm2": 3.182,
+          "stroke_mm": 0.245,
+          "mesh": "stamp_legends_f6e08a"
+        },
+        {
+          "fill": "#f8cf1d",
+          "vertices": 101,
+          "triangles": 103,
+          "area_mm2": 1.257,
+          "stroke_mm": 0.251,
+          "mesh": "stamp_legends_f8cf1d"
+        },
+        {
+          "fill": "#ff6633",
+          "vertices": 198,
+          "triangles": 194,
+          "area_mm2": 3.68,
+          "stroke_mm": 0.352,
+          "mesh": "stamp_legends_ff6633"
+        },
+        {
+          "fill": "#ffffff",
+          "vertices": 1107,
+          "triangles": 1057,
+          "area_mm2": 8.178,
+          "stroke_mm": 0.129,
+          "mesh": "stamp_legends_ffffff"
+        }
+      ],
+      "clearance": {
+        "under_mm": 0.03,
+        "under_mesh": "stamp_label",
+        "least_mm": 0.02
+      }
+    },
+    {
+      "mesh": "top_legends",
+      "plane": "strip",
+      "on": "top_label",
+      "face": "top",
+      "drawing": "cardputer-v11/svg/top.svg",
+      "legends_sha256": "c1d78ce5c26d4a06eabba363226283fabb96d555563a912a9ba8106ac2b41167",
+      "y_mm": 26.95,
+      "flatness_mm": 0.004,
+      "groups": 5,
+      "keys": 0,
+      "shapes": 32,
+      "fonts": {
+        "fonts/inter/Inter-Bold.ttf": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+        "fonts/inter/Inter-Medium.ttf": "97ad806f526e41546d46365bb3a393145f75b7b1568913db74549ad8b8dba872",
+        "fonts/inter/Inter-Regular.ttf": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82"
+      },
+      "sheets": [
+        {
+          "fill": "#111113",
+          "vertices": 2550,
+          "triangles": 2474,
+          "area_mm2": 52.119,
+          "stroke_mm": 0.258,
+          "mesh": "top_legends_111113"
+        },
+        {
+          "fill": "#2f97cc",
+          "vertices": 42,
+          "triangles": 40,
+          "area_mm2": 0.516,
+          "stroke_mm": 0.185,
+          "mesh": "top_legends_2f97cc"
+        },
+        {
+          "fill": "#e22c34",
+          "vertices": 269,
+          "triangles": 263,
+          "area_mm2": 15.813,
+          "stroke_mm": 0.582,
+          "mesh": "top_legends_e22c34"
+        },
+        {
+          "fill": "#ea8f8d",
+          "vertices": 20,
+          "triangles": 10,
+          "area_mm2": 0.268,
+          "stroke_mm": 0.094,
+          "mesh": "top_legends_ea8f8d"
+        },
+        {
+          "fill": "#ee2f80",
+          "vertices": 42,
+          "triangles": 40,
+          "area_mm2": 0.516,
+          "stroke_mm": 0.185,
+          "mesh": "top_legends_ee2f80"
+        },
+        {
+          "fill": "#ff6633",
+          "vertices": 6,
+          "triangles": 2,
+          "area_mm2": 3.14,
+          "stroke_mm": 0.513,
+          "mesh": "top_legends_ff6633"
+        },
+        {
+          "fill": "#ffffff",
+          "vertices": 300,
+          "triangles": 292,
+          "area_mm2": 4.09,
+          "stroke_mm": 0.227,
+          "mesh": "top_legends_ffffff"
+        }
+      ],
+      "clearance": {
+        "under_mm": 0.03,
+        "under_mesh": "top_label",
+        "least_mm": 0.02
+      }
+    },
+    {
+      "mesh": "side_legends",
+      "plane": "side",
+      "on": "side_label",
+      "face": "left",
+      "drawing": "cardputer-v11/svg/left.svg",
+      "legends_sha256": "4d77a7c1a83ddae43f54dbc5d711b0f593295de78f68a892bfd4ff456001a112",
+      "x_mm": -41.95,
+      "flatness_mm": 0.004,
+      "groups": 2,
+      "keys": 0,
+      "shapes": 13,
+      "fonts": {
+        "fonts/inter/Inter-Bold.ttf": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+        "fonts/inter/Inter-Regular.ttf": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82"
+      },
+      "sheets": [
+        {
+          "fill": "#111113",
+          "vertices": 524,
+          "triangles": 496,
+          "area_mm2": 9.394,
+          "stroke_mm": 0.215,
+          "mesh": "side_legends_111113"
+        },
+        {
+          "fill": "#d2390c",
+          "vertices": 224,
+          "triangles": 222,
+          "area_mm2": 7.035,
+          "stroke_mm": 0.319,
+          "mesh": "side_legends_d2390c"
+        },
+        {
+          "fill": "#dfdfdc",
+          "vertices": 78,
+          "triangles": 80,
+          "area_mm2": 4.253,
+          "stroke_mm": 0.419,
+          "mesh": "side_legends_dfdfdc"
+        },
+        {
+          "fill": "#f8cf1d",
+          "vertices": 120,
+          "triangles": 122,
+          "area_mm2": 4.684,
+          "stroke_mm": 0.422,
+          "mesh": "side_legends_f8cf1d"
+        },
+        {
+          "fill": "#ffffff",
+          "vertices": 139,
+          "triangles": 133,
+          "area_mm2": 2.386,
+          "stroke_mm": 0.23,
+          "mesh": "side_legends_ffffff"
+        }
+      ],
+      "clearance": {
+        "under_mm": 0.03,
+        "under_mesh": "side_label",
+        "least_mm": 0.02
+      }
+    }
+  ],
+  "without_legends": {
+    "bytes": 359288,
+    "gzip_bytes": 139520,
+    "sha256": "f6ec37f9a917ca42f4e66382fde1d954e9a47672ef9f41e48116865a2966bf3e",
+    "meshes": 21,
+    "materials": 16
+  },
+  "obj": {
+    "exporter": {
+      "script": "_shared/export_obj.py",
+      "version": "1.2.0"
+    },
+    "units": "mm",
+    "up": "+Y",
+    "obj": "cardputer-v11/model/cardputer-v11.obj",
+    "obj_sha256": "6ea6947bdea8cae5a8480c76e9c22c757ee0075bb9da010870070a1f3c100d81",
+    "obj_bytes": 2380966,
+    "obj_gzip_bytes": 458458,
+    "mtl": "cardputer-v11/model/cardputer-v11.mtl",
+    "mtl_sha256": "18002ea63cf1593d5058bdaff006925e00a391e4210534c6692d5b6072882c1f",
+    "mtl_bytes": 4660,
+    "objects": 65,
+    "vertices": 47217,
+    "normals": 3831,
+    "triangles": 40892,
+    "materials": 42
+  }
+}

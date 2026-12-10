@@ -448,13 +448,13 @@ def record(path: str | Path) -> MediaMeta:
         return _check(
             MediaMeta(
                 path=rel,
-                title="The nine Kleidos board front drawings at one scale",
+                title="The ten Kleidos board front drawings at one scale",
                 description=(
-                    "The front drawings of the nine boards Kleidos runs on, side by side "
+                    "The front drawings of the ten boards Kleidos runs on, side by side "
                     "at one scale. Part of Kleidos boards. "
                     f"{TRADEMARK_NOTE_M5} {TRADEMARK_NOTE_LILYGO}"
                 ),
-                alt="The front drawings of the nine boards Kleidos runs on, side by side.",
+                alt="The front drawings of the ten boards Kleidos runs on, side by side.",
                 keywords=(
                     *BASE_KEYWORDS,
                     "M5Stack",
@@ -474,21 +474,21 @@ def record(path: str | Path) -> MediaMeta:
         return _check(
             MediaMeta(
                 path=rel,
-                title="The nine Kleidos board 3D models at one scale",
+                title="The ten Kleidos board 3D models at one scale",
                 description=(
-                    "The 3D models of the nine boards Kleidos runs on, rendered side by "
+                    "The 3D models of the ten boards Kleidos runs on, rendered side by "
                     "side at one scale, a three-quarter view above a front view, with a "
                     "UV test card on each glass. Part of Kleidos boards."
                 ),
                 alt=(
-                    "Nine board models side by side at one scale, each in a three-quarter view "
+                    "Ten board models side by side at one scale, each in a three-quarter view "
                     "above a front view."
                 ),
                 keywords=(*BASE_KEYWORDS, "M5Stack", "LILYGO", "3D models", "contact sheet"),
                 digital_source_type="digitalCreation",
                 media_type="image/png",
                 credits=(
-                    "Case geometry of the eight M5Stack boards: M5Stack M5_Hardware, MIT, "
+                    "Case geometry of the nine M5Stack boards: M5Stack M5_Hardware, MIT, "
                     f"{COPYRIGHT_SIGN} 2021 M5Stack.",
                 ),
                 trademarks=(TRADEMARK_NOTE_M5, TRADEMARK_NOTE_LILYGO),

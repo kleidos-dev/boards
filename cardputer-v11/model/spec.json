@@ -1,0 +1,526 @@
+{
+  "schema": 1,
+  "board": "cardputer-v11",
+  "node_name": "CardputerV11",
+  "output": "cardputer-v11/model/cardputer-v11.glb",
+  "copyright": "Case geometry (top and bottom shells, keyboard, StampS3A module, top-edge part): M5Stack M5_Hardware Products/K132-V11_Cardputer_v1.1/Structures/Cardputer_v1.1.stl @6a0aaee8, MIT, © 2021 M5Stack. Display, interior, stickers, legend strips and screws, and materials: Kleidos. Printed legends (the keys', the brand panel's, the StampS3A label's and the top-edge and left-side stickers'): from Kleidos's own front, top and left-side drawings, glyphs outlined from Inter 4.1, © 2016 The Inter Project Authors, SIL Open Font License 1.1.",
+  "notes": "Built as the Cardputer-Adv's model is (cardputer/model/spec.json), from the vendor's own v1.1 file: the same assembly selection, part rules, volumes and frames. The v1.1 STL is byte for byte the original Cardputer's (Products/K132_Cardputer/Structures/Cardputer.stl, one git blob); against the Adv's it holds the same top shell, key mat, StampS3A and top-edge part (same envelopes and volumes) and another bottom shell, with no EXT header slot, and one more interior body, which no part rule keeps. The STL holds the device twice over plus extra copies of some parts, laid along its +Y; only the assembly at STL y -42..42 is kept. Turned -90 deg about Z, the STL's frame becomes the build frame (+Y up the screen, +Z out of the screen, +X to the right). The origin is the center of the 84 x 54 mm body (shells x -42..42, y -27..27, z -9..10.6; the vendor's page says 19.7 mm deep). The shells are hollow and open, so an opaque interior fills them. The legend strips and the CARD COMPUTER sticker sit in the shells' own 0.2 mm pockets. The bottom shell takes the case's light gray, as the v1.1 photos show it (the Adv's is dark). The back prints nothing yet: the v1.1's back label has not been drawn (README.md), so its pocket shows the bottom shell.",
+  "source": {
+    "vendor": "M5Stack",
+    "format": "stl",
+    "file": "Cardputer_v1.1.stl",
+    "repository": "https://github.com/m5stack/M5_Hardware",
+    "path": "Products/K132-V11_Cardputer_v1.1/Structures/Cardputer_v1.1.stl",
+    "commit": "6a0aaee815af1010ae60c57ad4ee829f594d7040",
+    "url": "https://raw.githubusercontent.com/m5stack/M5_Hardware/6a0aaee815af1010ae60c57ad4ee829f594d7040/Products/K132-V11_Cardputer_v1.1/Structures/Cardputer_v1.1.stl",
+    "sha256": "723c44d415832bc77aa52376c5b8a549855d3fd316b073e4cfa1d8135e7a306d",
+    "bytes": 7212284,
+    "license": "MIT",
+    "copyright": "Copyright (c) 2021 M5Stack",
+    "license_note": "MIT (the repository's LICENSE). The STL is not redistributed: only its address and digest are recorded, and the model's asset.copyright names it."
+  },
+  "transform": [{"rotate": {"axis": "z", "deg": -90}}],
+  "split": true,
+  "select": {"max_le": [43, null, null]},
+  "parts": [
+    {
+      "name": "keys",
+      "match": {"faces_gt": 30000},
+      "ops": [
+        {"slice": {"normal": [0, 0, 1], "origin": [0, 0, 5.55], "cap": false}},
+        {"decimate": {"face_count": 3360}}
+      ],
+      "note": "The key mat: only the 56 caps above the deck's underside (z 5.5) are ever seen, 60 triangles a key; the membrane below is cut away."
+    },
+    {
+      "name": "front",
+      "match": {"extent_gt": [83.5, 53.5, 11.0]},
+      "ops": [{"decimate": {"face_count": 9000}}],
+      "note": "Halved for the web; 7000 starts to crease the faces beside the M5 deboss."
+    },
+    {
+      "name": "back",
+      "match": {"extent_gt": [83.5, 53.5, 8.5]},
+      "ops": [{"decimate": {"face_count": 3600}}],
+      "note": "As the Cardputer-Adv's back part; the v1.1's bottom shell is another part, so its decimation is checked on this model's views."
+    },
+    {"name": "stamp", "match": {"min_ge": [15.0, 7.0, 5.0], "extent_gt": [23, 17, 4]}},
+    {
+      "name": "top_part",
+      "match": {"min_ge": [5.0, 17.0, 0.5], "max_le": [15.0, 27.5, 6.0]},
+      "ops": [{"decimate": {"face_count": 200}}]
+    }
+  ],
+  "volumes": {
+    "fill": [
+      [-40.35, 40.35, -25.35, 19.6, -7.45, 5.6],
+      [-38.2, 38.2, 19.6, 25.3, -7.45, 5.6],
+      [-40.1, 15.5, 8.45, 25.3, 5.6, 8.55]
+    ],
+    "lcd": [[-22.0, 4.6, 8.45, 24.75, 8.55, 9.04]],
+    "under_label": [[16.6, 39.0, 8.3, 24.7, 5.0, 10.8]],
+    "note": "fill: the opaque interior every opening shows, inside both shells' inner faces (lower body up into the deck plate, narrowed at the bottom shell's cut top corners; the upper block left of the StampS3A, under the screw counterbores' floor at z 8.6). lcd: the LCD module under the window, from the filler's top (z 8.55) up: below that it lay inside the filler, its side on the filler's side at y 8.45, two faces a depth test could not tell apart (the cull loses nothing, the filler's box holding every corner the lower part held). under_label: what the StampS3A label hides, 0.3 mm in from its edges (culling only)."
+  },
+  "cull": {"parts": ["front", "back", "stamp"], "volumes": ["fill", "lcd", "under_label"], "margin": 0.06},
+  "center_mm": [0.0, 0.0, 0.8],
+  "front_frame": {"left_x": -42.0, "top_y": 27.0},
+  "face_frames": {"top": {"left_x": -42.0, "back_z": -9.0}, "left": {"back_z": -9.0, "top_y": 27.0}},
+  "measurements": "../measurements.json",
+  "quant_mm": 0.01,
+  "planar_min_area": 1.5,
+  "materials": [
+    {"name": "case", "rgb": [244, 244, 246], "rough": 0.6},
+    {"name": "base", "rgb": [244, 244, 246], "rough": 0.6},
+    {"name": "key", "rgb": [27, 27, 29], "rough": 0.5},
+    {"name": "legend", "rgb": [246, 246, 244], "rough": 0.55},
+    {"name": "tile_orange", "rgb": [255, 102, 51], "rough": 0.55},
+    {"name": "tile_blue", "rgb": [58, 110, 165], "rough": 0.55},
+    {"name": "tile_green", "rgb": [51, 201, 149], "rough": 0.55},
+    {"name": "tile_gray", "rgb": [217, 217, 220], "rough": 0.55},
+    {"name": "tile_black", "rgb": [17, 17, 19], "rough": 0.5},
+    {"name": "sticker", "rgb": [252, 252, 250], "rough": 0.55},
+    {"name": "stamp", "rgb": [40, 42, 42], "rough": 0.45},
+    {"name": "lcd_black", "rgb": [10, 10, 12], "rough": 0.14},
+    {"name": "screen", "rgb": [8, 8, 10], "rough": 1.0, "unlit": true},
+    {"name": "glass", "rgb": [0, 0, 0], "rough": 0.04, "alpha": 0.06},
+    {"name": "screw", "rgb": [150, 150, 154], "rough": 0.4, "metal": 0.85},
+    {"name": "hole", "rgb": [3, 3, 4], "rough": 1.0}
+  ],
+  "meshes": [
+    {"name": "case_front", "part": "front", "material": "case", "smooth_deg": 40.0},
+    {"name": "case_back", "part": "back", "material": "base", "smooth_deg": 40.0},
+    {"name": "keys", "part": "keys", "material": "key", "smooth_deg": 50},
+    {
+      "name": "legend_strips",
+      "note": "The four white legend stickers, each in its 0.2 mm pocket above a key row (pockets x -40.76..40.80, z 6.8). The colored blocks printed on them (legend_orange, legend_black, legend_blue, legend_green, legend_gray) stand on their face (z 6.90) and rise two position steps: a block that reached a strip's edge from inside the strip shared the strip's side there, two faces a depth test could not tell apart.",
+      "material": "legend",
+      "shapes": [
+        {
+          "prism": {
+            "axis": "z",
+            "range": [6.79, 6.9],
+            "profile": {"rounded_rect": [-40.72, 40.76, 1.8, 5.44], "r": 0.3}
+          }
+        },
+        {
+          "prism": {
+            "axis": "z",
+            "range": [6.79, 6.9],
+            "profile": {"rounded_rect": [-40.72, 40.76, -5.7, -1.8], "r": 0.3}
+          }
+        },
+        {
+          "prism": {
+            "axis": "z",
+            "range": [6.79, 6.9],
+            "profile": {"rounded_rect": [-40.72, 40.76, -13.2, -9.3], "r": 0.3}
+          }
+        },
+        {
+          "prism": {
+            "axis": "z",
+            "range": [6.79, 6.9],
+            "profile": {"rounded_rect": [-40.72, 40.76, -20.7, -16.8], "r": 0.3}
+          }
+        }
+      ]
+    },
+    {
+      "name": "legend_orange",
+      "note": "esc's flag with its slanted lower edge, the upper half of del above its diagonal, and fn, with the corners front.svg draws them with (append_cardputer_esc, append_cardputer_del): the flag's four corners are the drawing's, and del's diagonal runs from (76.98, 22.27) to (81.70, 24.14) as the drawing's does. del's block ends at the model's strip (y 21.60 and 25.20), which is the vendor pocket's and shorter than the drawing's.",
+      "material": "tile_orange",
+      "shapes": [
+        {
+          "frame": "front",
+          "prism": {
+            "axis": "z",
+            "range": [6.9, 6.92],
+            "profile": {"polygon": [[2.42, 21.66], [7.07, 21.66], [7.0, 22.78], [2.37, 23.58]]}
+          }
+        },
+        {
+          "frame": "front",
+          "prism": {
+            "axis": "z",
+            "range": [6.9, 6.92],
+            "profile": {"polygon": [[76.98, 21.6], [81.7, 21.6], [81.7, 24.14], [76.98, 22.27]]}
+          }
+        },
+        {
+          "frame": "front",
+          "prism": {"axis": "z", "range": [6.9, 6.92], "profile": {"rect": [2.37, 7.02, 36.3, 40.2]}}
+        }
+      ]
+    },
+    {
+      "name": "legend_black",
+      "note": "The lower half of del under its diagonal, and ok.",
+      "material": "tile_black",
+      "shapes": [
+        {
+          "frame": "front",
+          "prism": {
+            "axis": "z",
+            "range": [6.9, 6.92],
+            "profile": {"polygon": [[76.98, 22.27], [81.7, 24.14], [81.7, 25.2], [76.98, 25.2]]}
+          }
+        },
+        {
+          "frame": "front",
+          "prism": {"axis": "z", "range": [6.9, 6.92], "profile": {"rect": [76.98, 81.65, 36.3, 40.2]}}
+        }
+      ]
+    },
+    {
+      "name": "legend_blue",
+      "material": "tile_blue",
+      "shapes": [
+        {
+          "frame": "front",
+          "prism": {"axis": "z", "range": [6.9, 6.92], "profile": {"rect": [8.1, 12.85, 36.3, 40.2]}}
+        }
+      ]
+    },
+    {
+      "name": "legend_green",
+      "material": "tile_green",
+      "shapes": [
+        {
+          "frame": "front",
+          "prism": {"axis": "z", "range": [6.9, 6.92], "profile": {"rect": [7.91, 12.65, 43.8, 47.7]}}
+        }
+      ]
+    },
+    {
+      "name": "legend_gray",
+      "note": "tab, ctrl and alt.",
+      "material": "tile_gray",
+      "shapes": [
+        {
+          "frame": "front",
+          "prism": {"axis": "z", "range": [6.9, 6.92], "profile": {"rect": [2.37, 7.07, 28.8, 32.7]}}
+        },
+        {
+          "frame": "front",
+          "prism": {"axis": "z", "range": [6.9, 6.92], "profile": {"rect": [2.17, 6.82, 43.8, 47.7]}}
+        },
+        {
+          "frame": "front",
+          "prism": {"axis": "z", "range": [6.9, 6.92], "profile": {"rect": [13.64, 18.38, 43.8, 47.7]}}
+        }
+      ]
+    },
+    {
+      "name": "key_legends",
+      "note": "What front.svg prints on the four strips and their colored blocks, as geometry (legend_mesh.py): the 56 keys' legends, the shifted legends in blue, the orange arrows behind four of them. One mesh an ink color, in one plane 0.03 mm over the blocks (z 6.92) and 0.05 mm over the strips (z 6.90), three and five position steps: one step more than the blocks stand over the strips, so a depth buffer loses the blocks before it loses a legend. The keys themselves are plain black buttons: this board prints every legend on the case, on the strips, so a pressed key takes no legend with it.",
+      "legends": {
+        "front": "../svg/front.svg",
+        "plane": "keys",
+        "on": "legend_strips",
+        "z": 6.95,
+        "flatness": 0.004,
+        "rough": 0.55
+      }
+    },
+    {
+      "name": "sticker",
+      "note": "The CARD COMPUTER sticker in its 0.2 mm pocket (x -40.5..-22.75, y 10.1..25.55, z 10.4); the pocket's arc around the left screw (center (-29, 8.68), r 3.3) is drawn as three steps.",
+      "material": "sticker",
+      "shapes": [
+        {
+          "prism": {
+            "axis": "z",
+            "range": [10.39, 10.52],
+            "profile": {"rounded_rect": [-40.46, -22.79, 11.8, 25.51], "r": 0.8}
+          }
+        },
+        {
+          "prism": {
+            "axis": "z",
+            "range": [10.39, 10.52],
+            "profile": {"rounded_rect": [-40.46, -31.95, 10.14, 12.6], "r": 0.8}
+          }
+        },
+        {
+          "prism": {
+            "axis": "z",
+            "range": [10.39, 10.52],
+            "profile": {"rounded_rect": [-26.05, -22.79, 10.14, 12.6], "r": 0.8}
+          }
+        },
+        {
+          "prism": {
+            "axis": "z",
+            "range": [10.39, 10.52],
+            "profile": {"rect": ["-29.0 - 2.95", "-29.0 - 2.35", 10.6, 12.0]}
+          }
+        },
+        {
+          "prism": {
+            "axis": "z",
+            "range": [10.39, 10.52],
+            "profile": {"rect": ["-29.0 + 2.35", "-29.0 + 2.95", 10.6, 12.0]}
+          }
+        },
+        {
+          "prism": {
+            "axis": "z",
+            "range": [10.39, 10.52],
+            "profile": {"rect": ["-29.0 - 2.35", "-29.0 - 1.87", 11.0, 12.0]}
+          }
+        },
+        {
+          "prism": {
+            "axis": "z",
+            "range": [10.39, 10.52],
+            "profile": {"rect": ["-29.0 + 1.87", "-29.0 + 2.35", 11.0, 12.0]}
+          }
+        },
+        {
+          "prism": {
+            "axis": "z",
+            "range": [10.39, 10.52],
+            "profile": {"rect": ["-29.0 - 1.87", "-29.0 - 1.33", 11.4, 12.0]}
+          }
+        },
+        {
+          "prism": {
+            "axis": "z",
+            "range": [10.39, 10.52],
+            "profile": {"rect": ["-29.0 + 1.33", "-29.0 + 1.87", 11.4, 12.0]}
+          }
+        }
+      ]
+    },
+    {
+      "name": "panel_legends",
+      "note": "What front.svg prints on the CARD COMPUTER sticker (its brand-panel group): the four orange corner marks, CARD, COMPUTER, Mic, DataG46 and ClkG43, and the microphone (blue capsule, black cradle, stand and foot), 0.03 mm over the sticker's face (z 10.52) and under the shell's own face around the pocket (z 10.60).",
+      "legends": {
+        "front": "../svg/front.svg",
+        "plane": "panel",
+        "on": "sticker",
+        "z": 10.55,
+        "flatness": 0.004,
+        "rough": 0.55
+      }
+    },
+    {"name": "stamp", "part": "stamp", "material": "stamp", "smooth_deg": 40},
+    {
+      "name": "stamp_label",
+      "note": "The StampS3A's label paper over the module's top face (x 16.3..39.3, y 8.0..25.0, its face z 10.70, over the vendor's label face at z 10.68), its corners chamfered 0.7 mm like the module's, the front's label outline; what is printed on it is stamp_legends. Its material is the brand panel's sticker: one paper.",
+      "material": "sticker",
+      "shapes": [
+        {
+          "prism": {
+            "axis": "z",
+            "range": [10.62, 10.7],
+            "profile": {
+              "polygon": [
+                [17.0, 8.0],
+                [38.6, 8.0],
+                [39.3, 8.7],
+                [39.3, 24.3],
+                [38.6, 25.0],
+                [17.0, 25.0],
+                [16.3, 24.3],
+                [16.3, 8.7]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "stamp_legends",
+      "note": "What front.svg prints on the StampS3A's label (its stamp-label group): the name block, the Espressif, M5, FCC, CE, WEEE and Japan radio marks, the boot button, USB, the LCD port's pin list and the pins' dots, pills and names, 0.03 mm over the label's face (z 10.70), nothing above it.",
+      "legends": {
+        "front": "../svg/front.svg",
+        "plane": "stamp",
+        "on": "stamp_label",
+        "z": 10.73,
+        "flatness": 0.004,
+        "rough": 0.55
+      }
+    },
+    {
+      "name": "lcd",
+      "material": "lcd_black",
+      "shapes": [{"prism": {"axis": "z", "volume": "lcd", "profile": {"rounded": 0.6}}}]
+    },
+    {"name": "screen", "material": "screen", "screen": {"z": 9.06}},
+    {"name": "glass", "material": "glass", "glass": {"rect": [-21.2, 3.8, 9.05, 24.0], "z": 9.08}},
+    {
+      "name": "internal",
+      "note": "The inside seen through the openings, in the holes' black, as on the Cardputer-Adv's model.",
+      "material": "hole",
+      "shapes": [{"volume": "fill"}]
+    },
+    {
+      "name": "screws",
+      "note": "The two screw heads in the counterbores beside the window (holes at (-29.0, 9.03) and (12.5, 9.03), floor z 8.6).",
+      "material": "screw",
+      "smooth_deg": 40,
+      "shapes": [
+        {"cylinder": {"axis": "z", "c": [-29.0, 9.03], "r": 1.8, "range": [8.6, 9.5], "sections": 24}},
+        {"cylinder": {"axis": "z", "c": [12.5, 9.03], "r": 1.8, "range": [8.6, 9.5], "sections": 24}}
+      ]
+    },
+    {
+      "name": "screw_sockets",
+      "material": "hole",
+      "shapes": [
+        {"cylinder": {"axis": "z", "c": [-29.0, 9.03], "r": 0.76, "range": [9.49, 9.51], "sections": 6}},
+        {"cylinder": {"axis": "z", "c": [12.5, 9.03], "r": 0.76, "range": [9.49, 9.51], "sections": 6}}
+      ]
+    },
+    {"name": "top_part", "part": "top_part", "material": "key", "smooth_deg": 40},
+    {
+      "name": "top_label",
+      "note": "The sticker along the top edge, in the top shell's 0.2 mm pocket (its face y 26.8, x -39.5..39.14, z 0..9.5; the shell's face round it y 27.0), its outline the pocket's 0.05 mm in. It covers the pocket's one closed recess (x -13.9..-1.7, z 6.1..7.3), which the product's sticker hides. What is printed on it is top_legends.",
+      "material": "sticker",
+      "shapes": [
+        {
+          "prism": {
+            "axis": "y",
+            "range": [26.79, 26.92],
+            "profile": {
+              "polygon": [
+                [-39.45, 0.05],
+                [-33.459, 0.05],
+                [-33.405, 1.702],
+                [-33.075, 2.123],
+                [-32.625, 2.368],
+                [-32.231, 2.38],
+                [-31.757, 2.207],
+                [-31.46, 1.89],
+                [-31.334, 1.609],
+                [-31.29, 1.302],
+                [-31.29, 0.05],
+                [-30.55, 0.05],
+                [-30.55, 5.402],
+                [-30.458, 6.063],
+                [-30.212, 6.677],
+                [-29.807, 7.204],
+                [-29.28, 7.61],
+                [-28.534, 7.898],
+                [-25.56, 7.92],
+                [-24.728, 7.615],
+                [-24.196, 7.207],
+                [-23.785, 6.672],
+                [-23.502, 5.934],
+                [-23.45, 0.05],
+                [-19.549, 0.05],
+                [-19.53, 1.975],
+                [-19.243, 2.314],
+                [-16.166, 2.35],
+                [-14.969, 3.176],
+                [-13.299, 3.68],
+                [-11.979, 3.629],
+                [-10.534, 3.177],
+                [-9.334, 2.35],
+                [-6.378, 2.335],
+                [-6.103, 2.194],
+                [-5.961, 1.909],
+                [-5.95, 0.05],
+                [4.85, 0.05],
+                [4.85, 3.501],
+                [5.005, 4.452],
+                [5.431, 5.292],
+                [6.108, 5.969],
+                [6.957, 6.398],
+                [7.899, 6.55],
+                [21.631, 6.51],
+                [22.409, 6.216],
+                [22.949, 5.801],
+                [23.354, 5.273],
+                [23.609, 4.66],
+                [23.69, 4.001],
+                [23.69, 0.05],
+                [39.09, 0.05],
+                [39.09, 8.494],
+                [38.965, 9.011],
+                [38.479, 9.393],
+                [38.136, 9.45],
+                [-38.494, 9.45],
+                [-38.954, 9.345],
+                [-39.364, 8.906],
+                [-39.45, 8.495]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "top_legends",
+      "note": "What top.svg prints on the top sticker: STAMP S3A, BtnG0, OFF/ON, the microSD card's pins, BtnRst and IR G44, 0.03 mm out of the paper's face (y 26.92), under the shell's face (y 27.0).",
+      "legends": {
+        "drawing": "../svg/top.svg",
+        "face": "top",
+        "plane": "strip",
+        "on": "top_label",
+        "y": 26.95,
+        "flatness": 0.004,
+        "rough": 0.55
+      }
+    },
+    {
+      "name": "side_label",
+      "note": "The sticker on the left side round the Grove port, in the top shell's 0.2 mm pocket (its face x -41.8; the shell's face round it x -42.0), its outline the pocket's 0.05 mm in.",
+      "material": "sticker",
+      "shapes": [
+        {
+          "prism": {
+            "axis": "x",
+            "range": [-41.92, -41.79],
+            "profile": {
+              "polygon": [
+                [4.101, 0.05],
+                [5.65, 0.05],
+                [5.65, 2.299],
+                [5.665, 2.335],
+                [5.701, 2.35],
+                [10.313, 2.348],
+                [10.35, 2.299],
+                [10.35, 0.05],
+                [12.761, 0.05],
+                [12.821, 3.209],
+                [12.839, 3.239],
+                [12.871, 3.25],
+                [13.821, 3.25],
+                [13.85, 5.2],
+                [13.862, 5.231],
+                [13.892, 5.249],
+                [24.108, 5.249],
+                [24.138, 5.231],
+                [24.15, 5.2],
+                [24.179, 3.25],
+                [25.0, 3.25],
+                [24.96, 7.503],
+                [24.628, 7.929],
+                [24.28, 8.08],
+                [9.915, 8.1],
+                [9.495, 8.014],
+                [4.369, 2.928],
+                [4.13, 2.565]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "side_legends",
+      "note": "What left.svg prints on the left sticker: PORT.A's pins and name and the 5 V switch's two settings, 0.03 mm out of the paper's face (x -41.92), under the shell's face (x -42.0).",
+      "legends": {
+        "drawing": "../svg/left.svg",
+        "face": "left",
+        "plane": "side",
+        "on": "side_label",
+        "x": -41.95,
+        "flatness": 0.004,
+        "rough": 0.55
+      }
+    }
+  ]
+}
