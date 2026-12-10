@@ -137,6 +137,10 @@ BACK_CONTROLS: dict[str, set[str]] = {
 FACE_DRAWINGS: dict[tuple[str, str], dict[str, set[str]]] = {
     ("cardputer", "left"): {"side": {"five-volt-switch", "grove-pins"}},
     ("cardputer", "top"): {"strip": {"btn-rst", "ir-led", "micro-sd", "stamp-name", "switch-g0"}},
+    ("cardputer-v11", "left"): {"side": {"five-volt-switch", "grove-pins"}},
+    ("cardputer-v11", "top"): {
+        "strip": {"btn-rst", "ir-led", "micro-sd", "stamp-name", "switch-g0"}
+    },
     ("coreink", "left"): {"side": {"side-label"}},
     ("m5stack-core2-v13", "top"): {"rating": {"rating-label"}},
     ("sticks3", "left"): {"strip": {"stick-s3"}},

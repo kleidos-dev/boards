@@ -48,6 +48,7 @@ EXPECTED: dict[str, tuple[set[str], int]] = {
     "cores3-se": ({"TouchA", "TouchB", "TouchC"}, 0),
     "coreink": ({"DialUp", "DialMid", "DialDown", "Power", "BtnEXT"}, 0),
     "cardputer": (set(), 56),
+    "cardputer-v11": (set(), 56),
     "tdeck-plus": ({"Trackball"}, 35),
 }
 
@@ -56,6 +57,7 @@ EXPECTED: dict[str, tuple[set[str], int]] = {
 #: "Legends"). No other front prints anything: every front is held to this.
 LEGEND_GROUPS: dict[str, tuple[int, dict[str, set[str]]]] = {
     "cardputer": (56, {"panel": {"brand-panel"}, "stamp": {"stamp-label"}}),
+    "cardputer-v11": (56, {"panel": {"brand-panel"}, "stamp": {"stamp-label"}}),
     "tdeck-plus": (
         35,
         {
@@ -187,7 +189,7 @@ def test_each_front_names_the_controls_it_has(devices: list[str]) -> None:
 
 
 def test_no_front_repeats_an_id(devices: list[str]) -> None:
-    """Ids have to be unique: the contact sheet merges all nine into one file."""
+    """Ids have to be unique: the contact sheet merges all ten into one file."""
     for device_id in devices:
         ids = [element.get("id") for element in front(device_id).iter() if element.get("id")]
         assert len(ids) == len(set(ids)), device_id
@@ -195,7 +197,7 @@ def test_no_front_repeats_an_id(devices: list[str]) -> None:
 
 def test_a_key_id_is_addressable(devices: list[str]) -> None:
     """A keycap's id is a slug; its printed legend rides along in a label."""
-    for device_id in ("cardputer", "tdeck-plus"):
+    for device_id in ("cardputer", "cardputer-v11", "tdeck-plus"):
         for spot in group(front(device_id), "hotspots"):
             name = spot.get("id", "")
             assert name.replace("-", "").replace("_", "").isalnum(), f"{device_id} {name}"

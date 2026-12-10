@@ -1,0 +1,1487 @@
+{
+  "$schema": "../_shared/board.schema.json",
+  "id": "cardputer-v11",
+  "identity": {
+    "name": "Cardputer v1.1",
+    "aka": [
+      "Cardputer V1.1",
+      "M5Stack Cardputer with M5StampS3 v1.1"
+    ],
+    "vendor": "M5Stack",
+    "sku": "K132-V11",
+    "links": {
+      "docs": "https://docs.m5stack.com/en/core/Cardputer_v1.1",
+      "shop": "https://shop.m5stack.com/products/m5stack-cardputer-with-m5stamps3-v1-1",
+      "repository": "https://github.com/m5stack/M5Cardputer-UserDemo"
+    },
+    "src": [
+      "v11-docs",
+      "v11-docs-print",
+      "shop"
+    ]
+  },
+  "physical": {
+    "width_mm": 84.0,
+    "height_mm": 54.0,
+    "depth_mm": 19.7,
+    "weight_g": 90.0,
+    "notes": "Product size and product weight as the vendor's specification table states them; the model-size drawing gives 84 x 54 x 19.7 mm, R3 corners and two M2 screws on the front. Package: 145.7 x 95.0 x 20.7 mm, 106.8 g gross. The v1.1 page states no operating temperature (the original Cardputer's: 0 to 40 degC). Includes a 1.5 mm L-shaped hex key for the M2 screws.",
+    "src": [
+      "v11-docs",
+      "v11-docs-print",
+      "model-size"
+    ]
+  },
+  "components": [
+    {
+      "id": "stamp-s3a",
+      "role": "other",
+      "part": "Stamp-S3A",
+      "manufacturer": "M5Stack",
+      "designator": "M1",
+      "quantity": 1,
+      "specs": {
+        "kind": "core module (minimum-system board around the ESP32-S3FN8)",
+        "footprint_on_carrier": "STAMP-S3-DIP-1.27",
+        "io_pitch_mm": [
+          1.27,
+          2.54
+        ],
+        "gpio_broken_out": [
+          "G0",
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5",
+          "G6",
+          "G7",
+          "G8",
+          "G9",
+          "G10",
+          "G11",
+          "G12",
+          "G13",
+          "G14",
+          "G15",
+          "G39",
+          "G40",
+          "G41",
+          "G42",
+          "G43",
+          "G44",
+          "G46"
+        ],
+        "input_voltage": "DC 5 V",
+        "lcd_fpc": "0.5 mm pitch, 12 P or 8 P, on the back of the module",
+        "size_mm": [
+          26.0,
+          18.0,
+          4.7
+        ],
+        "weight_g": 2.9
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "notes": "The module carries the SoC, its crystal, antenna, 3.3 V regulator, the RGB LED and its supply switch, a G0 button, the USB-C connector and the LCD FPC connectors; the Cardputer v1.1 carrier reaches it only through M1's 28 pins."
+        }
+      ],
+      "notes": "The Cardputer v1.1 documentation names its core module Stamp-S3A, against the StampS3 of the original Cardputer (the page's comparison table); the same module is the Cardputer-Adv's. The carrier sheet draws it as M1, footprint STAMP-S3-DIP-1.27, with Header 17 (P1) and Header 11 (P2) beside it. The module's sheet titles its pin block STAMP-S3M. The module's own documentation page (Stamp-S3A, SKU S007-V033) is the source of the module-level specs; which SKU variant is fitted inside a Cardputer v1.1 is not stated. The product photo's module sticker reads STAMPS3A ESP32 S3FN8 3D-ANT, Model Name M5Cardputer.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "stamp-s3a-docs",
+        "stamp-schematic",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "esp32-s3fn8",
+      "role": "soc",
+      "part": "ESP32-S3FN8",
+      "manufacturer": "Espressif Systems",
+      "designator": "U1 (on the Stamp-S3A)",
+      "quantity": 1,
+      "specs": {
+        "cpu": "Xtensa 32-bit LX7 dual-core, up to 240 MHz",
+        "in_package_flash": "8 MB, Quad SPI",
+        "in_package_psram": null,
+        "rom_kb": 384,
+        "sram_kb": 512,
+        "wifi": "2.4 GHz",
+        "bluetooth": "Bluetooth LE (Bluetooth 5, Bluetooth Mesh)",
+        "ambient_temperature_c": [
+          -40,
+          85
+        ],
+        "vdd_spi_v": 3.3,
+        "chip_revisions_listed": [
+          "v0.1",
+          "v0.2"
+        ],
+        "native_usb": {
+          "USB_D-": "GPIO19 (pin 25)",
+          "USB_D+": "GPIO20 (pin 26)"
+        },
+        "strapping_note": "Strapping pins (datasheet Table 3-1): GPIO0 weak pull-up, GPIO3 floating, GPIO45 and GPIO46 weak pull-downs. GPIO0 and GPIO46 pick the boot mode (GPIO0 low and GPIO46 low: download boot), GPIO45 the VDD_SPI voltage (low: 3.3 V, unless an eFuse forces it; Table 3-4). On the v1.1 carrier G3 is a key line of the keyboard matrix and G46 the microphone's data output (through R16 33 ohm); what the ROM latches with them attached is not measured yet."
+      },
+      "connects_to": [
+        {
+          "to": "usb-c",
+          "bus": "USB (native USB Serial/JTAG and OTG pins)",
+          "pins": {
+            "GPIO19 (pin 25)": "USB_DU_N",
+            "GPIO20 (pin 26)": "USB_DU_P"
+          },
+          "notes": "Through the common-mode choke L5 to USB_D_N / USB_D_P, each with a PESDNC2FD3V3B to GND, then to the USB-C connector J2 (A6/B6 D+, A7/B7 D-).",
+          "src": [
+            "v11-docs-print",
+            "stamp-schematic"
+          ]
+        },
+        {
+          "to": "external",
+          "bus": "UART0",
+          "pins": {
+            "U0TXD (pin 49)": "TX net through R5 510 ohm 1 % = G43/Tx on the module pin 26",
+            "U0RXD (pin 50)": "RX net = G44/Rx on the module pin 24"
+          },
+          "notes": "G44 also drives the IR emitter on the carrier, and G43 also clocks the microphone and the amplifier's LRCLK.",
+          "src": [
+            "v11-docs-print",
+            "stamp-schematic"
+          ]
+        },
+        {
+          "to": "external",
+          "bus": "GPIO",
+          "pins": {
+            "CHIP_PU (pin 4)": "ESP_EN = EN, through L7 0 ohm, C24 3 pF to GND",
+            "ESP_EN": "R7 10 kohm 1 % to VDD_3V3 and C23 1 uF/10 V to GND (module); BTN1 to GND on the carrier"
+          },
+          "pulls": [
+            {
+              "signal": "ESP_EN / EN",
+              "direction": "up",
+              "ohms": 10000,
+              "to": "VDD_3V3",
+              "designator": "R7 (module)"
+            },
+            {
+              "signal": "EN",
+              "direction": "up",
+              "ohms": 10000,
+              "to": "+3.3V",
+              "designator": "R15 (carrier)"
+            }
+          ],
+          "src": [
+            "v11-docs-print",
+            "stamp-schematic"
+          ]
+        }
+      ],
+      "notes": "Power pins on the module sheet: VDD3P3 (pins 2, 3) through L2 2 nH from VDD_3V3 with C5 10 uF, C6 1 uF, C7 100 nF, C8 3 pF; VDD3P3_RTC (pin 20) and VDD3P3_CPU (pin 46) on VDD_3V3; VDDA1/VDDA2 (pins 55, 56) on VDD_3V3 with C12 1 uF and C13 1 nF; VDD_SPI (pin 29) is FLASH_VCC with C26 100 nF and C4 1 uF. SPIHD..SPID (pins 30-35), SPICS1 (28), SPICLK_N/P (36, 37) and GPIO45 (51) carry no net. XTAL_32K_P/N carry the GPIO15/GPIO16 nets, not a 32 kHz crystal.",
+      "src": [
+        "esp32-s3-datasheet",
+        "v11-docs",
+        "stamp-s3a-docs",
+        "v11-docs-print",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "id": "flash",
+      "role": "flash",
+      "quantity": 1,
+      "specs": {
+        "capacity_mb": 8,
+        "interface": "Quad SPI",
+        "location": "inside the ESP32-S3FN8 package"
+      },
+      "notes": "In-package flash of the ESP32-S3FN8 (the F N8 in the part number); no separate flash chip is drawn on either sheet.",
+      "src": [
+        "esp32-s3-datasheet",
+        "v11-docs"
+      ]
+    },
+    {
+      "id": "crystal-40mhz",
+      "role": "crystal",
+      "designator": "X1 (on the Stamp-S3A)",
+      "quantity": 1,
+      "specs": {
+        "frequency_mhz": 40,
+        "load_capacitors": "C9 12 pF (XTAL_P side), C14 12 pF (XTAL_N side)"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "pins": {
+            "pin 1": "XTAL_40M_P = XTAL_P (pin 54), through L3 10 nH",
+            "pin 3": "XTAL_40M_N = XTAL_N (pin 53)",
+            "pins 2, 4": "GND"
+          }
+        }
+      ],
+      "src": [
+        "v11-docs-print",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "id": "antenna",
+      "role": "antenna",
+      "designator": "ANT1 (on the Stamp-S3A)",
+      "quantity": 1,
+      "specs": {
+        "type": "2.4 GHz 3D antenna",
+        "band": "2.4 GHz"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "pins": {
+            "ANT1": "LNA_IN (pin 1) through the matching network"
+          },
+          "notes": "From the antenna: shunt C19 (printed 4.3nH) to GND, series L6 0 ohm, shunt C20 (NC), shunt C2 2.2 pF, series L1 2.7 nH, shunt C1 1.8 pF, then ESP_LNA to LNA_IN."
+        }
+      ],
+      "notes": "The Cardputer v1.1 page's comparison table: an optimized antenna design with better reception on the v1.1, against the standard antenna of the original Cardputer.",
+      "src": [
+        "stamp-s3a-docs",
+        "v11-docs",
+        "v11-docs-print",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "id": "jw5712",
+      "role": "regulator",
+      "part": "JW5712",
+      "designator": "U4 (on the Stamp-S3A)",
+      "quantity": 1,
+      "specs": {
+        "topology": "buck (DC-DC)",
+        "input": "VIN_5V",
+        "output_rail": "VDD_3V3",
+        "output_current_a": "0 to 0.6 (as printed on the sheet: IOUT 0~0.6A)",
+        "inductor": "L4 MWTC201608S2R2"
+      },
+      "connects_to": [
+        {
+          "to": "usb-c",
+          "pins": {
+            "VIN (A2)": "VIN_5V",
+            "EN (B1)": "VIN_5V through R16 100 kohm 1 %",
+            "VSEL1, VSEL2, VSEL3 (C1, D1, D2)": "VIN_5V",
+            "VOS (C2)": "VDD_3V3",
+            "SW (A1)": "L4 to VDD_3V3"
+          },
+          "notes": "Input capacitors C16 10 uF/10 V and C18 100 nF/25 V; output C15 1 nF/25 V at SW, C21, C22, C25 10 uF/10 V on VDD_3V3."
+        }
+      ],
+      "notes": "The Stamp-S3A documentation lists the module's DC-DC as MUN3CAD01-SC; the Stamp sheet the Cardputer v1.1 page links draws JW5712. The part on a given unit is not confirmed here. On battery, with no USB, VIN_5V carries no supply and the module's VDD_3V3 comes from the carrier's SY8089 through M1 pin 28 (both sheets).",
+      "src": [
+        "v11-docs-print",
+        "stamp-s3a-docs",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "id": "aw35122fdr",
+      "role": "other",
+      "part": "AW35122FDR",
+      "designator": "U2 (on the Stamp-S3A)",
+      "quantity": 1,
+      "specs": {
+        "function": "load switch for the LCD backlight and RGB LED supply",
+        "input": "VDD_3V3",
+        "output_rail": "BL_3V3"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "pins": {
+            "EN (B2)": "DISP_BL = GPIO38 (pin 43)",
+            "VIN (A2)": "VDD_3V3 with C3 100 nF/25 V",
+            "VOUT (A1)": "BL_3V3",
+            "GND (B1)": "GND"
+          }
+        },
+        {
+          "to": "display-panel",
+          "pins": {
+            "VOUT (A1)": "BL_3V3 = LCD connector J3 pin 8"
+          }
+        },
+        {
+          "to": "rgb-led",
+          "pins": {
+            "VOUT (A1)": "BL_3V3 = WS2812 VDD (pin 4), C17 10 uF/10 V"
+          }
+        }
+      ],
+      "notes": "The vendor: since the RGB LED and the LCD backlight share this supply, the RGB LED is not powered properly while the backlight is below 100 %; set GPIO38 high before driving the RGB LED. The v1.1 page's comparison table: the RGB LED shares power with the screen backlight on the v1.1, against powered at power-on on the original Cardputer.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "id": "rgb-led",
+      "role": "led",
+      "part": "WS2812B-2020",
+      "designator": "U3 (on the Stamp-S3A)",
+      "quantity": 1,
+      "specs": {
+        "type": "programmable RGB LED",
+        "supply": "BL_3V3 (switched by GPIO38)"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "bus": "single-wire LED data",
+          "pins": {
+            "DI (pin 3)": "SK_DIN = GPIO21 (pin 27)",
+            "DO (pin 1)": "SK_DOUT (no other connection drawn)",
+            "VDD (pin 4)": "BL_3V3",
+            "GND (pin 2)": "GND"
+          },
+          "src": [
+            "v11-docs-print",
+            "m5unified",
+            "stamp-schematic"
+          ]
+        }
+      ],
+      "notes": "The Stamp-S3A documentation names the part WS2812B-2020; the module sheet's symbol reads WS2812.",
+      "src": [
+        "stamp-s3a-docs",
+        "v11-docs-print",
+        "v11-docs",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "id": "button-stamp-g0",
+      "role": "button",
+      "part": "SMT_SW_1TS026A",
+      "designator": "S1 (on the Stamp-S3A)",
+      "quantity": 1,
+      "specs": {
+        "function": "user / boot button on the module"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "pins": {
+            "S1": "GPIO0 to GND when pressed"
+          },
+          "pulls": [
+            {
+              "signal": "GPIO0",
+              "direction": "up",
+              "ohms": 10000,
+              "to": "VDD_3V3",
+              "designator": "R4 (10K/1%)"
+            }
+          ],
+          "notes": "ESD diode D1 PESDNC2FD3V3B on GPIO0."
+        }
+      ],
+      "src": [
+        "v11-docs-print",
+        "stamp-s3a-docs",
+        "stamp-schematic"
+      ],
+      "notes": "The v1.1 page's comparison table: the module's boot key is 4.0 x 3.0 x 2.0 mm on the v1.1, against 2.6 x 1.6 x 0.55 mm on the original Cardputer's StampS3."
+    },
+    {
+      "id": "usb-c",
+      "role": "connector",
+      "designator": "J2 (on the Stamp-S3A)",
+      "quantity": 1,
+      "specs": {
+        "type": "USB Type-C receptacle",
+        "data": "USB 2.0 D+/D- to the ESP32-S3 native USB",
+        "cc_termination": "5.1 kohm 1 % to GND on CC1 (R1) and CC2 (R2)",
+        "fuse": "F1 6V/1A PPTC between VBUS and VIN_5V"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "bus": "USB",
+          "pins": {
+            "A6, B6 (DP1, DP2)": "USB_D_P -> L5 -> USB_DU_P = GPIO20",
+            "A7, B7 (DN1, DN2)": "USB_D_N -> L5 -> USB_DU_N = GPIO19",
+            "VCC": "F1 -> VIN_5V",
+            "A5 CC1": "R1 5.1 kohm to GND",
+            "B5 CC2": "R2 5.1 kohm to GND",
+            "GND, SHELL": "GND"
+          },
+          "pulls": [
+            {
+              "signal": "CC1",
+              "direction": "down",
+              "ohms": 5100,
+              "designator": "R1"
+            },
+            {
+              "signal": "CC2",
+              "direction": "down",
+              "ohms": 5100,
+              "designator": "R2"
+            }
+          ],
+          "notes": "ESD: D3, D4 PESDNC2FD3V3B on the data lines, D14 PESDNC2FD5VB on VIN_5V. The module sheet labels this block Type-A USB while the part is USB-TYPEC."
+        },
+        {
+          "to": "tp4057",
+          "pins": {
+            "VCC": "VIN_5V = module pin 13 (5V) = carrier net +5VIN"
+          },
+          "notes": "The carrier takes +5VIN from M1 pin 13; it feeds the charger (through R1), the CN809J, D1 to VBAT_OUT and SW2 for the Grove port."
+        }
+      ],
+      "notes": "The vendor: to enter download mode, set the power switch to OFF, hold G0 while connecting USB-C, then release. The product's back label prints USB D-:G19 D+:G20 OTG/SERIAL.",
+      "src": [
+        "v11-docs-print",
+        "v11-docs",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "id": "lcd-fpc-connectors",
+      "role": "connector",
+      "part": "HDGC/0.5K-HX-8PWB/NC and HDGC/0.5K-HX-12PWB/NC",
+      "designator": "J3 (8 P), J1 (12 P) (on the Stamp-S3A)",
+      "quantity": 2,
+      "specs": {
+        "pitch_mm": 0.5,
+        "positions": [
+          8,
+          12
+        ]
+      },
+      "connects_to": [
+        {
+          "to": "display-panel",
+          "pins": {
+            "J3 pin 1": "DISP_CS (GPIO37)",
+            "J3 pin 2": "VDD_3V3",
+            "J3 pin 3": "DISP_SCK (GPIO36)",
+            "J3 pin 4": "DISP_MOSI (GPIO35)",
+            "J3 pin 5": "DISP_RS (GPIO34)",
+            "J3 pin 6": "DISP_RST (GPIO33)",
+            "J3 pin 7": "GND",
+            "J3 pin 8": "BL_3V3"
+          },
+          "notes": "J1 repeats pins 1-8 and adds pin 9 GPIO16, 10 GPIO17, 11 GPIO18, 12 VIN_5V. Both part names end in /NC as printed; which connector a Cardputer v1.1 uses for its panel is not stated (the product photo labels the module StampS3A FPC8)."
+        }
+      ],
+      "src": [
+        "v11-docs-print",
+        "stamp-s3a-docs",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "id": "display-panel",
+      "role": "display_panel",
+      "quantity": 1,
+      "specs": {
+        "technology": "LCD (IPS, as the product's labels say)",
+        "diagonal_in": 1.14,
+        "resolution_px": [
+          240,
+          135
+        ],
+        "backlight_supply": "BL_3V3, switched by GPIO38 (DISP_BL) through the AW35122FDR"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "bus": "SPI (write-only, with D/C line)",
+          "pins": {
+            "DISP_BL": "G38",
+            "RST": "G33",
+            "RS (D/C)": "G34",
+            "DAT (MOSI)": "G35",
+            "SCK": "G36",
+            "CS": "G37"
+          }
+        }
+      ],
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "stamp-schematic",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "display-controller",
+      "role": "display_controller",
+      "part": "ST7789V2",
+      "quantity": 1,
+      "specs": {
+        "resolution_px": [
+          240,
+          135
+        ]
+      },
+      "notes": "The vendor's specification table: Display ST7789V2@1.14 Inch, 240 x 135px.",
+      "src": [
+        "v11-docs"
+      ]
+    },
+    {
+      "id": "tp4057",
+      "role": "charger",
+      "part": "TP4057",
+      "designator": "U1",
+      "quantity": 1,
+      "specs": {
+        "function": "battery charger",
+        "input": "+5VIN through R1 0.8 ohm",
+        "prog_resistor_ohms": 3300,
+        "output_net": "VBAT_IN",
+        "charge_current_a": "about 0.30 (RPROG = 1000 / IBAT with R5 3.3 kohm)",
+        "float_voltage_v": 4.2
+      },
+      "connects_to": [
+        {
+          "to": "usb-c",
+          "pins": {
+            "VCC (pin 4)": "+5VIN through R1 0.8 ohm, C1 10 uF to GND",
+            "BAT (pin 3)": "VBAT_IN, C6 10 uF to GND",
+            "PROG (pin 6)": "R5 3.3 kohm to GND",
+            "GND (pin 2)": "GND"
+          },
+          "notes": "CHRG (pin 1) and STDBY (pin 5) carry no net on the sheet."
+        },
+        {
+          "to": "battery",
+          "pins": {
+            "BAT (pin 3)": "VBAT_IN, which reaches the cell through Q3 and Q2 (power switch path)"
+          }
+        }
+      ],
+      "src": [
+        "v11-docs-print",
+        "v11-schematic",
+        "tp4057-datasheet"
+      ],
+      "notes": "Charge current and float voltage from the TP4057 datasheet (p. 7 and the electrical table), worked with the schematic's R5; computed, not measured. Kleidos schematic addition K5. The pads JP1 (VBAT_IN) and JP2 (GND) sit beside it. No charge-status line reaches the ESP32-S3."
+    },
+    {
+      "id": "cn809j",
+      "role": "other",
+      "part": "CN809J",
+      "designator": "U3",
+      "quantity": 1,
+      "specs": {
+        "function": "supervisor on +5VIN whose RESET output drives the gate of Q1",
+        "threshold_v": "4.00 (3.89 to 4.11)",
+        "output": "active-low, push-pull (CMOS)",
+        "reset_timeout_ms": "140 minimum, 240 typical, 400 maximum"
+      },
+      "connects_to": [
+        {
+          "to": "power-mosfets",
+          "pins": {
+            "VCC (pin 3)": "+5VIN",
+            "RESET (pin 2)": "gate of Q1, R7 100 kohm to GND",
+            "GND (pin 1)": "GND"
+          }
+        }
+      ],
+      "notes": "Q1 sits between VBAT_IN and VBAT_OUT; D1 (SS34) feeds VBAT_OUT from +5VIN. RESET stays low while +5VIN is below 4.00 V, so Q1 joins the cell to VBAT_OUT only without USB; with USB present RESET goes high, Q1 turns off and VBAT_OUT comes through D1. Threshold, output type and timeout from the CN803/809/810 datasheet (pp. 2, 4); Kleidos schematic addition K4.",
+      "src": [
+        "v11-docs-print",
+        "v11-schematic",
+        "cn809-datasheet"
+      ]
+    },
+    {
+      "id": "power-mosfets",
+      "role": "other",
+      "part": "LP3218DT1G",
+      "designator": "Q1, Q2, Q3",
+      "quantity": 3,
+      "specs": {
+        "type": "12 V P-channel MOSFET",
+        "package": "DFN2020-6S: 1, 2, 5, 6 drain, 3 gate, 4 source; the vendor's 8-pin symbol adds 8 (drain pad) and 7 (source pad)"
+      },
+      "connects_to": [
+        {
+          "to": "battery",
+          "notes": "Q2 (drain on BAT, gate on GND) and Q3 (drain on VBAT_IN) meet source to source on BAT_SW, back to back, between BAT and VBAT_IN; the power switch SW1 sets only Q3's gate, through R9 100 kohm, shorting it to its source to turn it off. With Q3 off, the charger's path to the cell crosses Q3's body diode (drain to source), a diode drop below the TP4057's regulated output; the vendor asks for the switch on while charging. Q1 sits between VBAT_IN (drain) and VBAT_OUT (source) with its gate on the CN809J's RESET output."
+        }
+      ],
+      "src": [
+        "v11-docs-print",
+        "v11-schematic",
+        "lp3218-datasheet"
+      ],
+      "notes": "Pin roles from the LP3218DT1G datasheet (p. 1, pin configuration); pins 8 and 7 are taken as the drain and source pads because the schematic joins 8 to 1, 2, 5, 6 and 7 to 4 on all three parts. Kleidos schematic additions K1-K3."
+    },
+    {
+      "id": "schottky-ss34",
+      "role": "other",
+      "part": "SS34",
+      "designator": "D1, D2",
+      "quantity": 2,
+      "notes": "D1 from +5VIN to VBAT_OUT; D2 from the SY7088 boost output to +5VOUT. A greyed LED (D3) with R3 1 kohm on VBAT_OUT is drawn as not fitted and is not in the sheet's netlist.",
+      "src": [
+        "v11-docs-print",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "sy7088",
+      "role": "regulator",
+      "part": "SY7088",
+      "designator": "U2",
+      "quantity": 1,
+      "specs": {
+        "topology": "boost (DC-DC)",
+        "input": "VBAT_OUT through R2 0 ohm and L1 3015 1.5 uH",
+        "output_rail": "+5VOUT (through D2 SS34)",
+        "feedback_resistors": {
+          "upper_ohms": 150000,
+          "upper": "R4",
+          "lower_ohms": 47000,
+          "lower": "R6"
+        },
+        "formula_as_printed": "Vout=1.2V*(R1/R2+1)",
+        "vout_by_printed_formula_v": 5.03
+      },
+      "connects_to": [
+        {
+          "to": "battery",
+          "pins": {
+            "IN (pin 6), EN (pin 3)": "VBAT_OUT (through R2 0 ohm), C4 22 uF and C5 1 uF",
+            "LX (pins 1, 2)": "L1 1.5 uH",
+            "OUT (pins 7, 8)": "C3 22 uF, D2 to +5VOUT",
+            "FB (pin 5)": "R4 150 kohm / R6 47 kohm",
+            "GND, PGND (pins 4, 9)": "GND"
+          }
+        }
+      ],
+      "notes": "The 5.03 V is the printed formula worked with R4 150 kohm and R6 47 kohm, before D2's drop; it is arithmetic on sourced values, not a measurement (the Cardputer-Adv's 75 kohm / 22 kohm give 5.29 V, cardputer/board.json). +5VOUT feeds only the Grove port, through SW2.",
+      "src": [
+        "v11-docs-print",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "sy8089",
+      "role": "regulator",
+      "part": "SY8089",
+      "designator": "U4",
+      "quantity": 1,
+      "specs": {
+        "topology": "buck (DC-DC)",
+        "input": "VBAT_OUT",
+        "output_rail": "+3.3V",
+        "inductor": "L2 3015 4.7 uH",
+        "feedback_resistors": {
+          "upper_ohms": 68000,
+          "upper": "R11",
+          "lower_ohms": 15000,
+          "lower": "R13"
+        },
+        "vref_v": 0.6,
+        "vout_v": 3.32
+      },
+      "connects_to": [
+        {
+          "to": "stamp-s3a",
+          "pins": {
+            "IN (pin 4), EN (pin 1)": "VBAT_OUT, C11 100 nF and C12 22 uF",
+            "LX (pin 3)": "L2 4.7 uH to +3.3V",
+            "FB (pin 5)": "R11 68 kohm / R13 15 kohm",
+            "GND (pin 2)": "GND",
+            "+3.3V": "M1 pin 28 (3V3), C8 22 uF and C9 100 nF"
+          },
+          "notes": "The carrier's +3.3V is the module's VDD_3V3 net (M1 pin 28), which the module's JW5712 also drives from VIN_5V."
+        }
+      ],
+      "src": [
+        "v11-docs-print",
+        "v11-schematic",
+        "sy8089-datasheet"
+      ],
+      "notes": "0.6 V x (1 + 68K / 15K) = 3.32 V, from the SY8089 application note's formula (pin table, p. 2) and VREF (p. 4) with R11 and R13; computed, not measured. EN tied to IN turns it on whenever VBAT_OUT is up. Kleidos schematic addition K6."
+    },
+    {
+      "id": "battery",
+      "role": "battery",
+      "designator": "J1 (Header 2)",
+      "quantity": 1,
+      "specs": {
+        "capacity_mah": 120,
+        "cell_label": "401525 @120mAh *INSIDE (back label)",
+        "location": "inside the case, on a two-pin connector",
+        "connector": "J1 Header 2: pin 2 BAT+ (net BAT), pin 1 BAT- (GND); pads JP3 (BAT) and JP4 (GND)"
+      },
+      "connects_to": [
+        {
+          "to": "power-mosfets",
+          "pins": {
+            "J1 pin 2": "BAT, to Q2's drain"
+          },
+          "notes": "C7 100 nF across the cell."
+        },
+        {
+          "to": "battery-sense",
+          "pins": {
+            "VBAT_IN": "R8 100 kohm / R12 100 kohm divider to G10 (after SW1's MOSFETs)"
+          }
+        }
+      ],
+      "notes": "The vendor's specification table: 120 mAh built in plus 1400 mAh in the base. The internal cell's 401525 code is the back label's. Vendor currents, all at DC 4.2 V, conditions unstated: sleep 0.15 uA, IR transmission mode 148.07 mA, key mode 138.93 mA (the original Cardputer's page: 0.26 uA, 255.6 mA, 165.7 mA).",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "battery-base",
+      "role": "battery",
+      "designator": "P1 (on the base's own sheet)",
+      "quantity": 1,
+      "specs": {
+        "capacity_mah": 1400,
+        "cell_label": "BACKPACK 602870 @1400mAh (back label)",
+        "connector": "P1 2P@1.25: pin 1 through F1 (fuse 0805 6V 2A) to VBAT, pin 2 GND",
+        "pads": "JP1 and JP3 on VBAT, JP2 and JP4 on GND",
+        "other": "two magnets and LEGO-compatible holes (vendor page)"
+      },
+      "notes": "A separate board in the base, with a sheet of its own (M5Cardputer_Base.pdf). The cell the product photo shows in the base is printed RS 602866 1400mAh 3.7V 5.18Wh, against the label's 602870. Which carrier pads the base's two pogo pins reach (J1's JP3/JP4 behind the power switch, or JP1/JP2 on VBAT_IN) no document states: open until the unit is on the bench.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "base-schematic"
+      ]
+    },
+    {
+      "id": "battery-sense",
+      "role": "other",
+      "designator": "R8, R12, C10",
+      "quantity": 1,
+      "specs": {
+        "function": "battery voltage divider for the ADC",
+        "ratio": "1/2 (100 kohm over 100 kohm)",
+        "filter_capacitor": "C10 100 nF"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "bus": "ADC",
+          "pins": {
+            "divider midpoint": "G10"
+          }
+        }
+      ],
+      "notes": "Divider from VBAT_IN (R8 100 kohm) to GND (R12 100 kohm), midpoint on G10 with C10 100 nF; the vendor pin map lists G10 as Battery ADC.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "power-switch",
+      "role": "other",
+      "designator": "SW1",
+      "quantity": 1,
+      "specs": {
+        "type": "SPDT slide switch (SW-SPDT)",
+        "function": "side power switch (independent power switch)"
+      },
+      "connects_to": [
+        {
+          "to": "power-mosfets",
+          "notes": "Common (pin 2) through R9 100 kohm to the gate of Q3; pin 1 on the Q2/Q3 source node; pin 3 on BAT-/GND."
+        }
+      ],
+      "notes": "Printed OFF/ON on the case's top edge. The vendor: switch it on while charging; set it to OFF, hold G0 and plug USB-C to enter download mode.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "button-reset",
+      "role": "button",
+      "designator": "BTN1",
+      "quantity": 1,
+      "specs": {
+        "function": "reset (pulls EN low)"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "pins": {
+            "BTN1": "EN (M1 pin 22) to GND when pressed"
+          },
+          "pulls": [
+            {
+              "signal": "EN",
+              "direction": "up",
+              "ohms": 10000,
+              "to": "+3.3V",
+              "designator": "R15"
+            }
+          ],
+          "notes": "ESD diode D4 PESDNC2FD3V3B on EN."
+        }
+      ],
+      "src": [
+        "v11-docs-print",
+        "v11-schematic"
+      ],
+      "notes": "Printed BtnRst on the case's top edge."
+    },
+    {
+      "id": "button-g0",
+      "role": "button",
+      "designator": "BTN2",
+      "quantity": 1,
+      "specs": {
+        "function": "G0 / boot button on the case side"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "pins": {
+            "BTN2": "G0 (M1 pin 20) to GND when pressed"
+          },
+          "pulls": [
+            {
+              "signal": "G0",
+              "direction": "up",
+              "ohms": 10000,
+              "to": "+3.3V",
+              "designator": "R18"
+            }
+          ],
+          "notes": "ESD diode D5 PESDNC2FD3V3B on G0. In parallel with the module's own G0 button S1 and its R4 10 kohm pull-up. Printed BtnG0 on the case's top edge."
+        }
+      ],
+      "src": [
+        "v11-docs-print",
+        "v11-docs",
+        "stamp-schematic",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "key-decoder",
+      "role": "other",
+      "part": "74HC138",
+      "designator": "U7",
+      "quantity": 1,
+      "specs": {
+        "function": "3-to-8 line decoder that drives the keyboard matrix's eight lines",
+        "supply": "+3.3V, C21 100 nF",
+        "enables": "~E1 and ~E2 on GND, E3 on +3.3V (always enabled)"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "bus": "GPIO (3-bit address)",
+          "pins": {
+            "A0 (pin 1)": "G8",
+            "A1 (pin 2)": "G9",
+            "A2 (pin 3)": "G11"
+          }
+        },
+        {
+          "to": "keys",
+          "bus": "key matrix",
+          "pins": {
+            "~Y0-~Y7 (pins 15-9, 7)": "R34-R27 22 ohm 1 % to the key lines Y0-Y7"
+          }
+        }
+      ],
+      "notes": "No key controller and no I2C on this keyboard: the ESP32-S3 sets the decoder's address and reads seven GPIO key lines. The vendor's driver (M5Cardputer, IOMatrix) sets G8, G9, G11 as outputs and reads G13, G15, G3, G4, G5, G6, G7 with internal pull-ups, a key reading low when pressed.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "m5cardputer-lib"
+      ]
+    },
+    {
+      "id": "keys",
+      "role": "button",
+      "designator": "S1-S56 (carrier page 2)",
+      "quantity": 56,
+      "specs": {
+        "layout": "4 rows x 14 keys",
+        "electrical_matrix": "8 decoder lines (Y0-Y7) x 7 GPIO key lines (G13, G15, G3, G4, G5, G6, G7)",
+        "diodes": null,
+        "actuation_force_gf": {
+          "before 2025-08-02": 260,
+          "from 2025-08-02": 160
+        },
+        "type": "SW-PB push buttons"
+      },
+      "connects_to": [
+        {
+          "to": "key-decoder",
+          "bus": "key matrix"
+        },
+        {
+          "to": "esp32-s3fn8",
+          "bus": "GPIO key lines",
+          "pins": {
+            "S1/S2, S15/S16, S29/S30, S43/S44": "G13",
+            "S3/S4 ...": "G15",
+            "S5/S6 ...": "G3",
+            "S7/S8 ...": "G4",
+            "S9/S10 ...": "G5",
+            "S11/S12 ...": "G6",
+            "S13/S14, S27/S28, S41/S42, S55/S56": "G7"
+          },
+          "notes": "Top row: the odd key of each pair on Y7, the even on Y3; second row Y6 / Y2; third row Y5 / Y1; bottom row Y4 / Y0. No pull-up is drawn on the key lines."
+        }
+      ],
+      "notes": "The version-change table: on 2025-08-02 the key operating force changed from 260 gf to 160 gf, so a unit's force depends on when it was built. The same 56 switches and R27-R34 sit in the Cardputer-Adv, scanned there by a TCA8418.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "microphone",
+      "role": "microphone",
+      "part": "SPM1423HM4H-B",
+      "designator": "U5",
+      "quantity": 1,
+      "specs": {
+        "type": "PDM MEMS microphone",
+        "supply": "+3.3V, C13 100nF/25V",
+        "select": "SELECT (pin 2) on GND"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "bus": "PDM",
+          "pins": {
+            "CLK (pin 4)": "G43 through R17 33 ohm",
+            "DAT (pin 5)": "G46 through R16 33 ohm"
+          },
+          "notes": "G43 also drives the amplifier's LRCLK (through R23): one clock line for both, so the microphone and the speaker cannot run at once with these pins as wired."
+        }
+      ],
+      "notes": "The case prints Mic and DataG46 ClkG43 on the panel left of the screen.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "ns4168",
+      "role": "audio_amp",
+      "part": "NS4168",
+      "designator": "U6",
+      "quantity": 1,
+      "specs": {
+        "type": "I2S class-D amplifier",
+        "supply": "AMP_VDD: +3.3V through FB1 120 ohm, C15 100 uF, C16 100 nF, C17 10 uF to DGND",
+        "ctrl": "CTRL (pin 1) on its own VDD: no GPIO enables or shuts it down"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "bus": "I2S",
+          "pins": {
+            "LRCLK (pin 2)": "G43 through R23 33 ohm",
+            "BCLK (pin 3)": "G41 through R24 33 ohm",
+            "SDATA (pin 4)": "G42 through R25 33 ohm"
+          }
+        },
+        {
+          "to": "speaker",
+          "pins": {
+            "VOP (pin 8)": "FB3 1000 ohm to J4 pin 1",
+            "VON (pin 5)": "FB2 1000 ohm to J4 pin 2"
+          },
+          "notes": "C19, C20 1 nF from each speaker line to DGND."
+        }
+      ],
+      "notes": "Its ground DGND joins GND at one point through R26 0 ohm. The vendor's driver library drives it on I2S port 1 with BCK G41, WS G43, DOUT G42.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "m5unified"
+      ]
+    },
+    {
+      "id": "speaker",
+      "role": "speaker",
+      "designator": "J4 (Header 2)",
+      "quantity": 1,
+      "specs": {
+        "impedance_ohm": 8,
+        "power_w": 1,
+        "type": "cavity speaker"
+      },
+      "connects_to": [
+        {
+          "to": "ns4168",
+          "pins": {
+            "J4 pin 1": "VOP via FB3",
+            "J4 pin 2": "VON via FB2"
+          }
+        }
+      ],
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "ir-led",
+      "role": "ir_led",
+      "designator": "IR1",
+      "quantity": 1,
+      "specs": {
+        "function": "infrared emitter (transmit only)",
+        "drive": "direct from the GPIO, active high",
+        "series_resistor_ohms": 22,
+        "range_cm": {
+          "0 deg": 410,
+          "45 deg": 170,
+          "90 deg": 66
+        }
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "pins": {
+            "anode": "G44",
+            "cathode": "R14 22 ohm 1 % to GND"
+          }
+        }
+      ],
+      "notes": "G44 is also the module's U0RXD (RX) pin. The vendor's transmission distances: 410 cm straight on, 170 cm at 45 degrees, 66 cm at 90 degrees.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "microsd",
+      "role": "sd_slot",
+      "part": "TF-015",
+      "designator": "J3 (carrier)",
+      "quantity": 1,
+      "specs": {
+        "card": "microSD",
+        "interface": "SPI",
+        "series_resistors": "R19-R22, 33 ohm",
+        "decoupling": "C18 100 nF 0402 10 % 16 V"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "bus": "SPI",
+          "pins": {
+            "CS (pin 2)": "G12 via R19",
+            "MOSI (pin 3)": "G14 via R20",
+            "CLK (pin 5)": "G40 via R21",
+            "MISO (pin 7)": "G39 via R22",
+            "VCC (pin 4)": "+3.3V",
+            "GND (pin 6), GPAD (pin 0)": "GND"
+          },
+          "notes": "No pull-up is drawn on any card line. ESD: D9-D12 PESDNC2FD3V3B on the four signals, D13 PESDNC2FD5VB on +3.3V."
+        }
+      ],
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "grove",
+      "role": "connector",
+      "part": "HY2.0-4P",
+      "designator": "J2 (carrier, HY-2.0_IIC)",
+      "quantity": 1,
+      "specs": {
+        "type": "Grove HY2.0-4P",
+        "vendor_name": "PORT.A (printed on the case)",
+        "vcc_source": "+5VGrove, selected by SW2 between +5VOUT (boost) and +5VIN (USB)"
+      },
+      "connects_to": [
+        {
+          "to": "esp32-s3fn8",
+          "bus": "I2C (as the sheet names the pins) or GPIO",
+          "pins": {
+            "pin 1 IIC_SCL": "G1",
+            "pin 2 IIC_SDA": "G2",
+            "pin 3 VCC": "+5VGrove",
+            "pin 4 GND": "GND"
+          },
+          "pulls": [
+            {
+              "signal": "G1 (SCL)",
+              "direction": "up",
+              "ohms": 10000,
+              "to": "+3.3V",
+              "designator": "R10"
+            },
+            {
+              "signal": "G2 (SDA)",
+              "direction": "up",
+              "ohms": 10000,
+              "to": "+3.3V",
+              "designator": "R3"
+            }
+          ],
+          "notes": "ESD D6, D7 PESDNC2FD3V3B on the signals, D8 PESDNC2FD5VB on VCC, C14 100 nF. The vendor's driver library uses G1 as the external SCL and G2 as SDA. The sheet's net names are GI and GO. The vendor's pin map gives the wire colors: black GND, red 5V, yellow G2, white G1; the case prints G 5V G2 G1 PORT.A."
+        },
+        {
+          "to": "grove-power-select",
+          "pins": {
+            "pin 3 VCC": "+5VGrove = SW2 common"
+          }
+        }
+      ],
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "m5unified",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "grove-power-select",
+      "role": "other",
+      "designator": "SW2",
+      "quantity": 1,
+      "specs": {
+        "type": "SPDT switch (SW-SPDT)",
+        "positions": {
+          "pin 1": "+5VOUT",
+          "pin 3": "+5VIN"
+        },
+        "common": "+5VGrove (pin 2)"
+      },
+      "connects_to": [
+        {
+          "to": "sy7088",
+          "pins": {
+            "pin 1": "+5VOUT"
+          }
+        },
+        {
+          "to": "usb-c",
+          "pins": {
+            "pin 3": "+5VIN"
+          }
+        }
+      ],
+      "src": [
+        "v11-docs-print",
+        "v11-schematic"
+      ],
+      "notes": "The case prints 5VIN and 5VOUT beside it."
+    },
+    {
+      "id": "esd-3v3",
+      "role": "esd",
+      "part": "PESDNC2FD3V3B",
+      "designator": "carrier D4-D7, D9-D12; module D1-D4",
+      "quantity": 12,
+      "specs": {
+        "function": "bidirectional ESD protection on signal lines"
+      },
+      "notes": "Carrier: D4 (EN), D5 (G0), D6, D7 (Grove signals), D9-D12 (microSD signals). Module: D1 (GPIO0), D2 (VDD_3V3), D3, D4 (USB data).",
+      "src": [
+        "v11-docs-print",
+        "stamp-schematic",
+        "v11-schematic"
+      ]
+    },
+    {
+      "id": "esd-5v",
+      "role": "esd",
+      "part": "PESDNC2FD5VB",
+      "designator": "carrier D8, D13; module D14",
+      "quantity": 3,
+      "specs": {
+        "function": "ESD protection on supply lines"
+      },
+      "notes": "Carrier: D8 (Grove VCC), D13 (+3.3V at the microSD). Module: D14 (VIN_5V).",
+      "src": [
+        "v11-docs-print",
+        "stamp-schematic",
+        "v11-schematic"
+      ]
+    }
+  ],
+  "absent": [
+    {
+      "role": "psram",
+      "notes": "The ESP32-S3FN8 has no in-package PSRAM, and no PSRAM part is drawn on either sheet; the vendor's specification table lists flash only.",
+      "src": [
+        "esp32-s3-datasheet",
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "role": "imu",
+      "notes": "No motion sensor is drawn or listed (the Cardputer-Adv adds a BMI270).",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "role": "audio_codec",
+      "notes": "The ESP32-S3's I2S drives the NS4168 amplifier directly and the microphone is a PDM part; no codec is drawn.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "role": "rtc",
+      "notes": "No RTC part on any of the three sheets; the ESP32-S3's 32 kHz crystal pins carry the GPIO15/GPIO16 nets.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "role": "pmic",
+      "notes": "Power is a TP4057 charger, discrete MOSFET switching and three separate DC-DC converters; no PMIC is drawn.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "role": "fuel_gauge",
+      "notes": "The battery is read only through the G10 divider.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "role": "touch_controller",
+      "notes": "No touch part is drawn or listed.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "role": "usb_uart_bridge",
+      "notes": "The USB-C connector goes straight to the ESP32-S3's native USB pins (GPIO19, GPIO20).",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "role": "buzzer",
+      "notes": "Sound is the NS4168 and its 8 ohm speaker; no buzzer is drawn or listed.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "role": "gps",
+      "notes": "No GNSS part is drawn or listed.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "role": "lora",
+      "notes": "No radio besides the ESP32-S3's is drawn or listed.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "stamp-schematic"
+      ]
+    },
+    {
+      "role": "magnetometer",
+      "notes": "No magnetometer is drawn or listed.",
+      "src": [
+        "v11-docs",
+        "v11-docs-print",
+        "v11-schematic",
+        "stamp-schematic"
+      ]
+    }
+  ],
+  "notes": "Two boards make the product, and a third sits in its base: the Stamp-S3A core module (SoC, crystal, antenna, 3.3 V buck, LCD and RGB LED supply switch, USB-C), the original Cardputer's carrier (charger, power path, boost and buck converters, the 74HC138 keyboard matrix, PDM microphone, I2S amplifier, IR, microSD, Grove), and the battery base (a 1400 mAh cell on a fuse, pogo pins, magnets, LEGO-compatible holes). Designators repeat between the module and the carrier (U1-U4, D1-D4, J1-J3, R1-R7, C1-C25...), so each module-side designator here carries '(on the Stamp-S3A)'. Rails: +5VIN (USB 5 V via the module's fuse), BAT (the internal cell), VBAT_IN (charger output and switched cell), VBAT_OUT (after Q1, or +5VIN through D1), +5VOUT (SY7088 boost, for the Grove port), +3.3V / VDD_3V3 (SY8089 on the carrier and JW5712 on the module, one net), BL_3V3 (switched by GPIO38), AMP_VDD (the amplifier's, through FB1) and DGND (the amplifier's ground). Against the Cardputer-Adv, which shares the module and the case: a GPIO key matrix instead of the TCA8418, an NS4168 amplifier and an SPM1423 microphone instead of the ES8311 codec, NS4150B and analog microphone, no IMU, no headphone jack, no EXT header, and 120 mAh inside plus 1400 mAh in the base. The board had not reached the bench when this file was written: nothing here is measured. Open until it is, and so left out: which carrier pads the base's pogo pins reach and whether the base cell joins the internal one behind the power switch; the CN809J threshold the unit carries (4.00 V by the datasheet, not printed); the key operating force of this unit (260 or 160 gf, by build date); the straps the ROM latches with the microphone on G46 and a key line on G3; whether a key can wake the chip from deep sleep; the backlight level below which the RGB LED loses its supply; the display panel's offsets and color order as the firmware will drive it; the chip revision and eFuses; the places of the top edge's buttons, switch and IR LED (measurements.json); the case material; the back label's drawing (schematic/README.md and sources.md list the rest).",
+  "sources": {
+    "v11-docs": {
+      "url": "https://docs.m5stack.com/en/core/Cardputer_v1.1",
+      "title": "Cardputer v1.1 (K132-V11), M5Stack documentation",
+      "kind": "vendor_docs",
+      "checked": "2026-12-10",
+      "notes": "The vendor's host timed out from the machine that wrote this file on 2026-12-10; its text was read through a search service's extract of this address and agrees with v11-docs-print. The page carries the description, the specification table, the pin map, the comparison with the original Cardputer, the version-change table (2025-08-02: key operating force 260 gf to 160 gf) and the links to the schematics, the 3D model and the datasheets."
+    },
+    "v11-docs-print": {
+      "url": "https://web.archive.org/web/20261207172717id_/https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Cardputer_v1.1.pdf",
+      "mirror_of": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Cardputer_v1.1.pdf",
+      "title": "Cardputer v1.1 documentation page printed to PDF by the vendor (update time 2026-12-04)",
+      "kind": "vendor_docs",
+      "checked": "2026-12-10",
+      "notes": "12 pages, SHA-256 5462d97b047b5b6397241f2c7ba4ebf479e3a53d901c5ebf7a70edd08232e3c9, read at the Internet Archive's capture of 2026-12-07. Pages 1-2 embed the product photos the front and labels were read on (sources.md), page 10 the model-size drawing, page 11 the comparison table, page 12 the version changes."
+    },
+    "v11-schematic": {
+      "url": "https://web.archive.org/web/20260609082600id_/https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1127/Sch_M5Cardputer.pdf",
+      "mirror_of": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1127/Sch_M5Cardputer.pdf",
+      "found_via": "v11-docs",
+      "title": "Cardputer carrier schematic, Sch_M5Cardputer.pdf (Altium output created 2023-09-18), as the Cardputer v1.1 page links it",
+      "kind": "schematic",
+      "checked": "2026-12-10",
+      "notes": "Two sheets: 1 power, the module's sockets, buttons, microSD, Grove, IR, microphone and amplifier; 2 the 74HC138 and the 56 keys. SHA-256 6016c1fe6099b9e3f0d0c88f07a3fba1aa44a3da8a7a91dd7040ad0fffa2041e, 717,743 bytes: byte for byte the file the original Cardputer's page links (https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/481/Sch_M5Cardputer.pdf). Read at the Internet Archive's capture of 2026-06-09, with the netlist Altium wrote into its bookmarks."
+    },
+    "base-schematic": {
+      "url": "https://web.archive.org/web/20260609082601id_/https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1127/M5Cardputer_Base.pdf",
+      "mirror_of": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1127/M5Cardputer_Base.pdf",
+      "found_via": "v11-docs",
+      "title": "Cardputer battery base schematic, M5Cardputer_Base.pdf (Altium output created 2023-09-18)",
+      "kind": "schematic",
+      "checked": "2026-12-10",
+      "notes": "One sheet: P1 2P@1.25, F1 fuse 0805 6V 2A, pads JP1-JP4 on VBAT and GND. SHA-256 29542fe18b8687e4bd5fe7c533decd6a21e434cac8ac4b3f4cb1a6dd407be2cc, read at the Internet Archive's capture of 2026-06-09."
+    },
+    "stamp-schematic": {
+      "url": "https://web.archive.org/web/20261030120518id_/https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1150/Sch_StampS3_v0.3.3.pdf",
+      "title": "Stamp-S3 / Stamp-S3A schematic, v0.3.3 (the module inside the Cardputer v1.1 and the Cardputer-Adv)",
+      "kind": "schematic",
+      "checked": "2026-12-10",
+      "found_via": "v11-docs",
+      "notes": "One sheet, Altium output created 2024-09-11: ESP32, DCDC, LCD, RGB LED, BTN-USER, Type-A USB blocks. SHA-256 2f9610aecc5a5d2ee51b33c75df31cf90c7639d2997e7a2bb147ba8d46b46966. Read at the Internet Archive's capture of 2026-10-30 because the vendor's host timed out from this machine; the Cardputer v1.1 and Cardputer-Adv pages both link this address.",
+      "mirror_of": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1150/Sch_StampS3_v0.3.3.pdf"
+    },
+    "stamp-s3a-docs": {
+      "url": "https://docs.m5stack.switch-science.com/en/core/Stamp-S3A",
+      "mirror_of": "https://docs.m5stack.com/en/core/Stamp-S3A",
+      "title": "Stamp-S3A (S007-V033), M5Stack documentation",
+      "kind": "vendor_docs",
+      "checked": "2026-11-16",
+      "notes": "Read at Switch Science's mirror. The module page lists DC-DC MUN3CAD01-SC, the WS2812B-2020 RGB LED, the 2.4 GHz 3D antenna, 1.27 mm / 2.54 mm IO pitch, a 0.5 mm 12 P or 8 P LCD FPC, 26.0 x 18.0 x 4.7 mm and 2.9 g. The page links the same Sch_StampS3_v0.3.3.pdf as the Cardputer-Adv page."
+    },
+    "esp32-s3-datasheet": {
+      "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf",
+      "title": "ESP32-S3 Series Datasheet v2.2 (Espressif Systems)",
+      "kind": "datasheet",
+      "checked": "2026-11-17",
+      "notes": "Table 1-1 (series comparison): ESP32-S3FN8 = 8 MB Quad SPI in-package flash, no in-package PSRAM, -40 to 85 degC, VDD_SPI 3.3 V, chip revision v0.1/v0.2. Features: Bluetooth 5, Bluetooth Mesh; 384 KB ROM, 512 KB SRAM. Read again on 2026-11-17: Table 3-1 (strapping pins, p. 32), Table 3-3 (boot modes, p. 33), Table 3-4 (VDD_SPI, p. 34)."
+    },
+    "lp3218-datasheet": {
+      "url": "https://static.chipdip.ru/lib/495/DOC013495055.pdf",
+      "title": "LP3218DT1G datasheet, Rev.B, May 2017 (Leshan Radio), a distributor's copy",
+      "kind": "datasheet",
+      "checked": "2026-11-17",
+      "notes": "p. 1: 12 V P-channel MOSFET, DFN2020-6S, pins 1, 2, 5, 6 drain, 3 gate, 4 source."
+    },
+    "cn809-datasheet": {
+      "url": "https://static.chipdip.ru/lib/180/DOC014180357.pdf",
+      "title": "CN803/809/810 datasheet, Rev 0 (Consonance), a distributor's copy",
+      "kind": "datasheet",
+      "checked": "2026-11-17",
+      "notes": "p. 1 pinout (1 GND, 2 RESET, 3 VCC); p. 2 device table (CN809J: 4.00 V, active low, CMOS output); p. 4 thresholds and reset timeout (140/240/400 ms)."
+    },
+    "tp4057-datasheet": {
+      "url": "https://atta.szlcsc.com/upload/public/pdf/source/20140228/1457706997013.pdf",
+      "title": "TP4057 datasheet (NanJing Top Power), a distributor's copy",
+      "kind": "datasheet",
+      "checked": "2026-11-17",
+      "notes": "p. 7: RPROG = 1000 / IBAT up to 0.3 A (3 kohm for 300 mA); electrical table: VFLOAT 4.2 V."
+    },
+    "sy8089-datasheet": {
+      "url": "https://static.chipdip.ru/lib/930/DOC012930027.pdf",
+      "title": "AN_SY8089/SY8089A, Rev 0.9A (Silergy), a distributor's copy",
+      "kind": "datasheet",
+      "checked": "2026-11-17",
+      "notes": "p. 4: VREF 0.588/0.6/0.612 V; pin table (p. 2): EN pull high to turn on, do not float; Vout = 0.6 x (1 + R1/R2)."
+    },
+    "v10-docs": {
+      "url": "https://docs.m5stack.com/en/core/Cardputer",
+      "title": "Cardputer (K132, the original), M5Stack documentation",
+      "kind": "vendor_docs",
+      "checked": "2026-12-10",
+      "notes": "Read through a search service's extract on 2026-12-10, for what changed between the original and the v1.1: weight 92.3 g, sleep 0.26 uA, IR mode 255.6 mA, key mode 165.7 mA, a 2.0 mm hex key, operating temperature 0 to 40 degC; it links the same carrier schematic file."
+    },
+    "model-size": {
+      "url": "https://static-cdn.m5stack.com/resource/docs/products/core/Cardputer/img-401ac270-d997-4164-ae79-d28be7a3dfaf.png",
+      "found_via": "v10-docs",
+      "title": "Cardputer model size (dimension drawing), as the original Cardputer's page serves it",
+      "kind": "vendor_docs",
+      "checked": "2026-12-10",
+      "notes": "SHA-256 b73ebd73579db9322954609ec6b9db64dc2f8430a5ee6c8583a2c7c6e4894622. The v1.1 print's page 10 shows the same drawing: 84 x 54, depth 19.7, R3 corners, two M2 screws on the front."
+    },
+    "shop": {
+      "url": "https://shop.m5stack.com/products/m5stack-cardputer-with-m5stamps3-v1-1",
+      "title": "[EOL] M5Stack Cardputer with M5StampS3 v1.1, M5Stack store",
+      "kind": "product_page",
+      "checked": "2026-12-10",
+      "notes": "Read through a search service on 2026-12-10. Marked end of life, pointing buyers to the Cardputer-Adv; the title still says M5StampS3, the description the Stamp-S3A."
+    },
+    "m5unified": {
+      "url": "https://github.com/m5stack/M5Unified/blob/fb20bf98cf73416bf15e004cd4b2237972900f7d/src/M5Unified.inl",
+      "title": "M5Unified (M5Stack's driver library), src/M5Unified.inl at commit fb20bf9",
+      "kind": "vendor_docs",
+      "checked": "2026-12-10",
+      "notes": "The vendor's board-support code for board_M5Cardputer: speaker on BCK G41, WS G43, DOUT G42 (I2S port 1), microphone on DIN G46 with WS G43, the RGB LED on GPIO21, Port A SCL G1 / SDA G2, no internal I2C pins."
+    },
+    "m5cardputer-lib": {
+      "url": "https://github.com/m5stack/M5Cardputer/blob/bf64d3178ab43928fa02365fbe3937cec99716ad/src/utility/Keyboard/KeyboardReader/IOMatrix.cpp",
+      "title": "M5Cardputer library, the IOMatrix keyboard reader at commit bf64d31",
+      "kind": "vendor_docs",
+      "checked": "2026-12-10",
+      "notes": "The vendor's keyboard reader for the original Cardputer and the v1.1: outputs G8, G9, G11, inputs G13, G15, G3, G4, G5, G6, G7 with INPUT_PULLUP, eight address steps a scan, a key reading low when pressed."
+    }
+  }
+}

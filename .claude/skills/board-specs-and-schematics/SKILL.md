@@ -25,7 +25,7 @@ This repository holds, for every board Kleidos runs on, its drawings, measuremen
 
 ## Non-negotiables
 
-1. **One folder per board, named by its board id**: the lowercase, hyphenated product name, with the vendor prefix only where the name alone is ambiguous (`sticks3`, `cardputer`, `coreink`, `tdeck-plus`, `cores3-se`, `m5stack-core2-v13`, `m5stickc-plus1`, `m5stickc-plus2`, `m5stickc-plus-se`). It is the name the Kleidos site uses, not the firmware variant (`tdeck`, `cores3_se`, `core2_v13`); the map from firmware variant to board id lives in the site's data, never here.
+1. **One folder per board, named by its board id**: the lowercase, hyphenated product name, with the vendor prefix only where the name alone is ambiguous (`sticks3`, `cardputer`, `cardputer-v11`, `coreink`, `tdeck-plus`, `cores3-se`, `m5stack-core2-v13`, `m5stickc-plus1`, `m5stickc-plus2`, `m5stickc-plus-se`). It is the name the Kleidos site uses, not the firmware variant (`tdeck`, `cores3_se`, `core2_v13`); the map from firmware variant to board id lives in the site's data, never here.
 2. **Every value is sourced.** `board.json` follows `_shared/board.schema.json`: sources are a keyed `sources` object (`url` over https, `title`, `kind`, `checked` date, and `mirror_of` or `found_via` when the address read was not the vendor's own), and every block cites them by id in `src`. A fact with no source is left out, never guessed; a role the board lacks goes in `absent` with the source that says so. In `measurements.json` an unmeasured coordinate is `null` with a note, never an invented number. The board's `README.md` is written from `board.json`: change the file first, then the page.
 3. **Generated files have one writer.** Edit the input and run the writer, never the output:
 
@@ -40,7 +40,7 @@ This repository holds, for every board Kleidos runs on, its drawings, measuremen
    | `<board>/model/<board>.glb`, `model/source.json` | `_shared/build_board_glb.py <board>/model/spec.json` | `model/spec.json`, the legend groups of the board's drawings |
    | `<board>/model/<board>.obj`, `<board>/model/<board>.mtl` (and `obj` in `source.json`) | `_shared/export_obj.py`, run by the builder whenever it writes the master, or on its own (`--check` reports a stale file) | the master GLB |
    | `<board>/model/<board>-web.glb`, `model/web.json` | the same builder with `--web-px-per-mm` | the master and the scale the site draws the board at |
-   | `models-contact-sheet.png`, `models-contact-sheet.json` | `_shared/models_contact_sheet.py` | the nine models |
+   | `models-contact-sheet.png`, `models-contact-sheet.json` | `_shared/models_contact_sheet.py` | the ten models |
    | the metadata block of each `<board>/icon.svg` | `_shared/stamp_icon_meta.py` (`--check`) | `board.json` `identity`, `REUSE.toml` |
 
    `measurements.json`, `board.json`, `icon.svg`, `netlist.yaml`, `layout.yaml`, `spec.json` and the Markdown pages are kept by hand.

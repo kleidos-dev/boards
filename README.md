@@ -15,7 +15,7 @@ SPDX-License-Identifier: MIT
 
 # boards
 
-Drawings, measurements, specifications, schematics and 3D models of the nine boards [Kleidos](https://kleidos.dev) runs on: true-scale SVG drawings, hand-kept measurements, a sourced component-level specification, a KiCad schematic of each board's connectivity and a 3D model at two levels of detail, in glTF and in Wavefront OBJ, with the builders and checks that keep them consistent.
+Drawings, measurements, specifications, schematics and 3D models of the ten boards [Kleidos](https://kleidos.dev) runs on: true-scale SVG drawings, hand-kept measurements, a sourced component-level specification, a KiCad schematic of each board's connectivity and a 3D model at two levels of detail, in glTF and in Wavefront OBJ, with the builders and checks that keep them consistent.
 
 | | Board | Vendor | SKU | Drawing | Schematic | Model |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -27,11 +27,12 @@ Drawings, measurements, specifications, schematics and 3D models of the nine boa
 | <img src="cores3-se/icon.svg" width="40" height="40" alt=""> | [M5Stack CoreS3 SE](cores3-se/) | M5Stack | K128-SE | [front](cores3-se/svg/front.svg) | [PDF](cores3-se/schematic/cores3-se.pdf), [notes](cores3-se/schematic/README.md) | [glb](cores3-se/model/cores3-se.glb), [obj](cores3-se/model/cores3-se.obj) |
 | <img src="m5stack-core2-v13/icon.svg" width="40" height="40" alt=""> | [M5Stack Core2 v1.3](m5stack-core2-v13/) | M5Stack | K010-V13 | [front](m5stack-core2-v13/svg/front.svg) | [PDF](m5stack-core2-v13/schematic/m5stack-core2-v13.pdf), [notes](m5stack-core2-v13/schematic/README.md) | [glb](m5stack-core2-v13/model/m5stack-core2-v13.glb), [obj](m5stack-core2-v13/model/m5stack-core2-v13.obj) |
 | <img src="cardputer/icon.svg" width="40" height="40" alt=""> | [M5Stack Cardputer ADV](cardputer/) | M5Stack | K132-Adv | [front](cardputer/svg/front.svg) | [PDF](cardputer/schematic/cardputer.pdf), [notes](cardputer/schematic/README.md) | [glb](cardputer/model/cardputer.glb), [obj](cardputer/model/cardputer.obj) |
+| <img src="cardputer-v11/icon.svg" width="40" height="40" alt=""> | [M5Stack Cardputer v1.1](cardputer-v11/) | M5Stack | K132-V11 | [front](cardputer-v11/svg/front.svg) | [PDF](cardputer-v11/schematic/cardputer-v11.pdf), [notes](cardputer-v11/schematic/README.md) | [glb](cardputer-v11/model/cardputer-v11.glb), [obj](cardputer-v11/model/cardputer-v11.obj) |
 | <img src="tdeck-plus/icon.svg" width="40" height="40" alt=""> | [LILYGO T-Deck Plus](tdeck-plus/) | LILYGO | T-Deck-Plus | [front](tdeck-plus/svg/front.svg) | [PDF](tdeck-plus/schematic/tdeck-plus.pdf), [notes](tdeck-plus/schematic/README.md) | [glb](tdeck-plus/model/tdeck-plus.glb), [obj](tdeck-plus/model/tdeck-plus.obj) |
 
 Each board folder holds:
 
-- `README.md`: the board's page, written from `board.json` by [`_shared/emit_board_readme.py`](_shared/emit_board_readme.py) (one layout for all nine; a test fails when a page differs from what its `board.json` writes): its dimensions, its parts, its wiring and their sources.
+- `README.md`: the board's page, written from `board.json` by [`_shared/emit_board_readme.py`](_shared/emit_board_readme.py) (one layout for all ten; a test fails when a page differs from what its `board.json` writes): its dimensions, its parts, its wiring and their sources.
 - `board.json`: every part on the board, each value with its source ([`_shared/board.schema.json`](_shared/board.schema.json)).
 - `measurements.json`: the case, display, button and keyboard geometry the front is drawn against ([`_shared/schema.md`](_shared/schema.md)).
 - `svg/`: the board's faces at 1 SVG unit = 1 mm. `front.svg` has the screen's active area, a press target for every control and each printed legend as a group of its own; `back.svg` is the back seen from behind with what it prints; a side that prints anything has its own drawing (`left.svg`, `top.svg`).
@@ -43,7 +44,7 @@ Every board but the CoreInk also has a `sources.md`: the vendor drawings, photos
 
 Which model file to use: the GLB for the web and most viewers (browser engines such as three.js, Blender, online glTF viewers); the OBJ with its MTL for most other 3D tools (FreeCAD, Fusion, MeshLab, slicers, and Blender too), which import OBJ where they may not import glTF. Both hold the same geometry; the GLB is the one the others are made from.
 
-How the drawings, models and schematics are made, and which script writes each file: [`docs/models-and-drawings.md`](docs/models-and-drawings.md). All nine fronts side by side: [`fronts-contact-sheet.svg`](fronts-contact-sheet.svg); all nine models: [`models-contact-sheet.png`](models-contact-sheet.png).
+How the drawings, models and schematics are made, and which script writes each file: [`docs/models-and-drawings.md`](docs/models-and-drawings.md). All ten fronts side by side: [`fronts-contact-sheet.svg`](fronts-contact-sheet.svg); all ten models: [`models-contact-sheet.png`](models-contact-sheet.png).
 
 ## How Kleidos uses it
 
@@ -53,7 +54,7 @@ This repository is the one place the boards' drawings, facts and models are kept
 - The site's web models are cut from each board's web level of detail (`<board>-web.glb`, tied to its master by `web.json`); the videos draw the masters, close up.
 - Every path recorded here is relative to this repository's root, so a reader that copies a file elsewhere keeps its path below its own folder and nothing here changes.
 
-Nothing mounts this repository as a submodule. The site holds a byte copy of the nine `svg/front.svg`, the nine `measurements.json` and `_shared/graphite.json` under its `vendor/boards/`, with a `SOURCE.json` naming the commit of this repository it was taken from and each file's SHA-256, and it reads the `.glb` masters only from a checkout of this repository when its web models are cut again. The firmware itself reads nothing here. The digests a reader pins the models by are in [`docs/models-and-drawings.md`](docs/models-and-drawings.md#model-digests).
+Nothing mounts this repository as a submodule. The site holds a byte copy of the `svg/front.svg` and `measurements.json` of the boards it shows and `_shared/graphite.json` under its `vendor/boards/`, with a `SOURCE.json` naming the commit of this repository it was taken from and each file's SHA-256, and it reads the `.glb` masters only from a checkout of this repository when its web models are cut again. The firmware itself reads nothing here. The digests a reader pins the models by are in [`docs/models-and-drawings.md`](docs/models-and-drawings.md#model-digests).
 
 ## Build and check
 
@@ -86,7 +87,7 @@ Agents working here read [`AGENTS.md`](AGENTS.md) and the two skills under [`.cl
 Everything this project wrote is under the [MIT License](LICENSE), free for anyone to use: the code, the drawings, data and documents, the schematics and their PDF, the board models and the pictures of them, and the agent skills. The boards are M5Stack's and LILYGO's designs; the permissive license keeps this project from appearing to claim them. Every license in the tree is OSI-approved:
 
 - This project's work: [MIT](LICENSES/MIT.txt).
-- The M5Stack cases inside eight of the board models (`<board>/model/*.glb` and `<board>/model/<board>.obj`) and their picture (`models-contact-sheet.png`): M5Stack's, under the MIT License too, "Copyright (c) 2021 M5Stack". The T-Deck Plus's model is this project's own throughout, built from no vendor file.
+- The M5Stack cases inside nine of the board models (`<board>/model/*.glb` and `<board>/model/<board>.obj`) and their picture (`models-contact-sheet.png`): M5Stack's, under the MIT License too, "Copyright (c) 2021 M5Stack". The T-Deck Plus's model is this project's own throughout, built from no vendor file.
 - One function of `_shared/model_raster.py`, the Khronos PBR Neutral tone mapper: Khronos's, under the [Apache License 2.0](LICENSES/Apache-2.0.txt).
 - Inter (`fonts/inter/`): [SIL Open Font License 1.1](LICENSES/OFL-1.1.txt).
 - The banner at the top of this page is not in this repository: the page reads it from the social pack of the [`brand`](https://github.com/kleidos-dev/brand) repository (`social/svg/readme/boards/`; the pack was the `kleidos-dev/social` repository until it moved into brand on 2026-11-24), where it is artwork of the same author under the GNU General Public License, version 3 or later, the license of everything the pack draws. It shows this repository's fronts with the Kleidos firmware's own unlock screens.

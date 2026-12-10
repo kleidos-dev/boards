@@ -12,7 +12,7 @@ Usage::
 
     python -I _shared/stamp_icon_meta.py [BOARD ...] [--check]
 
-With no board, all nine. ``--check`` writes nothing and exits 1 when an icon
+With no board, all ten. ``--check`` writes nothing and exits 1 when an icon
 is not what its record gives.
 """
 
@@ -36,7 +36,7 @@ def stamped(board: str) -> tuple[Path, str, str]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    parser.add_argument("boards", nargs="*", help="board ids (default: all nine)")
+    parser.add_argument("boards", nargs="*", help="board ids (default: all ten)")
     parser.add_argument(
         "--check",
         action="store_true",

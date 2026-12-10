@@ -44,6 +44,7 @@ BOARDS = (
     "cores3-se",
     "m5stack-core2-v13",
     "cardputer",
+    "cardputer-v11",
     "tdeck-plus",
 )
 

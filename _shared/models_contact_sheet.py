@@ -67,6 +67,7 @@ BOARDS = (
     "cores3-se",
     "m5stack-core2-v13",
     "cardputer",
+    "cardputer-v11",
     "tdeck-plus",
 )
 #: Model-to-viewer directions (glTF frame: +Y up the screen, +Z out of it).

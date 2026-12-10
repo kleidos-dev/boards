@@ -1,0 +1,26 @@
+<!--
+SPDX-FileCopyrightText: 2026 José M. Requena Plens
+SPDX-License-Identifier: MIT
+-->
+
+# M5Stack Cardputer v1.1 — sources
+
+What `measurements.json`, `svg/front.svg`, `svg/top.svg`, `svg/left.svg` and `model/` were taken on. The vendor files themselves are not kept here: product photos, drawings and CAD files stay the property of M5Stack and are cited by address only (`NOTICE.md`). The numbers taken from them are in `measurements.json` and in the Cardputer block of `_shared/emit_front_svg.py` (`append_cardputer_v11_brand_panel`), whose docstring says which figure came from which view.
+
+The board had not reached the bench when this folder was written (2026-12-10): nothing here is measured on a unit.
+
+| Source | Address | Used for |
+| --- | --- | --- |
+| M5Stack's print of the Cardputer v1.1 page, `Cardputer_v1.1.pdf` (update time 2026-12-04, 12 pages, SHA-256 `5462d97b047b5b6397241f2c7ba4ebf479e3a53d901c5ebf7a70edd08232e3c9`; read at <https://web.archive.org/web/20261207172717id_/https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Cardputer_v1.1.pdf>) | <https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/static/pdf/static/en/core/Cardputer_v1.1.pdf> | The product photos it embeds (pages 1-2, 800 px each, extracted in order; the numbers below are that order) and the model-size drawing (page 10) |
+| Its image 1, the straight-on front photo | (in the print above) | The CARD COMPUTER panel, registered on the case's 84 x 54 mm at 7.47 px/mm (case at x 87-714, y 197-599 px): the corner marks, the CARD and COMPUTER lines, Mic, DataG46 and ClkG43, the microphone mark and its colors (the photo's ink medians: marks #d66b48, as the esc key's #da6843, so the keys' #ff6633; capsule #57abb4; cradle #181d1b). The screen window, the M5 deboss, the screws, the four legend strips, the 56 keys and their colored blocks, and the StampS3A label sit where the Cardputer-Adv's front draws them: the v1.1 front was drawn with the Adv's code and only the panel changed |
+| Its image 6, the left side | (in the print above) | The left sticker: G 5V G2 G1 PORT.A and 5VIN / 5VOUT, the texts and places of the Adv's left drawing (`cardputer/svg/left.svg`), checked by eye, not measured |
+| Its image 13, the top edge (the photo shows it at the bottom) | (in the print above) | The top sticker: STAMP S3A, BtnG0, OFF/ON, SCK:G40 MISO:G39 MOSI:G14 CS:G12, MICRO SD, BtnRst, IRG44, the texts and places of the Adv's top drawing (`cardputer/svg/top.svg`), checked by eye, not measured; the v1.1 model shows the sticker's openings on the same buttons, switch and slot |
+| Its images 11, 15 and 16, the back label, the base and the carrier | (in the print above) | Read only: the back label's texts (listed in `board.json` and `schematic/README.md`), the cells' labels, the light-gray bottom shell. The back label is not drawn yet, so `svg/back.svg` is the outline alone |
+| M5Stack's Cardputer model-size drawing (SHA-256 `b73ebd73579db9322954609ec6b9db64dc2f8430a5ee6c8583a2c7c6e4894622`), as the original Cardputer's page serves it; page 10 of the v1.1 print shows the same drawing | <https://static-cdn.m5stack.com/resource/docs/products/core/Cardputer/img-401ac270-d997-4164-ae79-d28be7a3dfaf.png> | The size, 84 x 54 x 19.7 mm, R3 corners, two M2 screws on the front (`board.json` `model-size`) |
+| M5Stack's Cardputer v1.1 documentation page | <https://docs.m5stack.com/en/core/Cardputer_v1.1> | Product size and weight, specifications (`board.json` `v11-docs`) |
+| M5Stack's Cardputer v1.1 model, `Cardputer_v1.1.stl` (M5_Hardware at `6a0aaee8`, SHA-256 `723c44d415832bc77aa52376c5b8a549855d3fd316b073e4cfa1d8135e7a306d`, 7,212,284 bytes; the same git blob as the original Cardputer's `Products/K132_Cardputer/Structures/Cardputer.stl`) | <https://raw.githubusercontent.com/m5stack/M5_Hardware/6a0aaee815af1010ae60c57ad4ee829f594d7040/Products/K132-V11_Cardputer_v1.1/Structures/Cardputer_v1.1.stl> | The 3D model (`model/spec.json`). Compared with the Adv's `Cardputer-Adv.stl` (trimesh, the kept assembly): the same 84 x 54 mm envelope and z -9 to 10.68; the top shell (17,958 against 17,928 triangles), the key mat, the StampS3A and the top-edge part with the Adv's envelopes and volumes; another bottom shell (7,976 triangles, 10,894 mm³ against 5,600 and 9,131 mm³) with no EXT header slot; and one more interior body, which no part rule of the spec keeps |
+| The Cardputer-Adv's folder of this repository | [`../cardputer/`](../cardputer/) | What is inherited, because the vendor's sources show it shared: the front's case, plate, screen, keyboard and StampS3A label code (`emit_front_svg.py`), the top and left prints (`cardputer_faces.py`), the model's part rules, volumes, frames and materials (`model/spec.json`), the case's corner radius and color (`measurements.json`), and the module page of the schematic, the Stamp-S3 v0.3.3 file both pages link |
+
+The owner (2026-12-10): the 3D model is almost the same as the Adv's, only the labels change. The vendor's files agree for the top shell and the front; the bottom shell differs (above).
+
+Not established: a straight-on photo or drawing of the back label, of the top edge and of the left side, to measure their prints on; the case material.

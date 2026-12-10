@@ -4,7 +4,7 @@
 ``board.json``.
 
 The page is a reading of the specification and nothing else, one layout for
-all nine boards: a page edited by hand, or a ``board.json`` changed without
+all ten boards: a page edited by hand, or a ``board.json`` changed without
 the page being written again, fails here.
 """
 
@@ -25,7 +25,7 @@ BOARDS = emit_board_readme.boards()
 
 
 def test_every_board_folder_has_a_page() -> None:
-    assert len(BOARDS) == 9
+    assert len(BOARDS) == 10
     for board in BOARDS:
         assert (ROOT / board / "README.md").is_file(), f"{board}: no README.md"
 

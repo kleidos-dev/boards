@@ -1,0 +1,135 @@
+{
+  "device_id": "cardputer-v11",
+  "display_name": "M5Stack Cardputer v1.1",
+  "vendor": "M5Stack",
+  "sku": "K132-V11",
+  "theme": "cardputer_v11",
+  "case": {
+    "width": 84.0,
+    "height": 54.0,
+    "depth": 19.7,
+    "corner_radius": 4.0,
+    "color": "#F4F4F6",
+    "material": null,
+    "note": "Width, height and depth: M5Stack's Cardputer v1.1 page, product size 84.0 x 54.0 x 19.7 mm, and its Model Size drawing (84, 54, 19.7, R3 corners), which is the drawing of the original Cardputer's page. The vendor's v1.1 model (Cardputer_v1.1.stl, sources.md) spans 84 x 54 x 19.68 mm, as the ADV's does. corner_radius and color are the ADV drawing's: the top shell of the v1.1 model is the ADV model's part (same envelope, same volume, 17,958 against 17,928 triangles), and the v1.1 photos show the same light gray, which a photo's lighting cannot pin closer. The v1.1 page names no case material (the ADV's says PC+ABS), so material is null."
+  },
+  "display": {
+    "tech": "TFT-IPS",
+    "controller": "ST7789v2",
+    "active_w_mm": 24.91,
+    "active_h_mm": 14.86,
+    "resolution_w_px": 240,
+    "resolution_h_px": 135,
+    "origin_x_mm": 20.75,
+    "origin_y_mm": 2.95,
+    "native_orientation": "landscape",
+    "firmware_rotation_deg": null,
+    "note": "Controller and resolution: the v1.1 page (ST7789V2, 1.14 inch, 240 x 135). The active area is the 1.14 inch glass's, as on the ADV (board.json). The origin is the ADV front's: the v1.1 front photo shows the window at the same place in the same top shell: its dark area spans x 20.95 to 45.84 and y 3.35 to 17.80 mm on the 7.47 px/mm registration of sources.md, within 0.2 mm of the ADV's 20.75, 45.66 and 17.79 (1.5 px of that photo); its top edge reads 0.4 mm low because the vendor's demo screen lights a bar there. firmware_rotation_deg is null: the Kleidos firmware has no v1.1 variant yet, so there is no DISPLAY_ROTATION to repeat."
+  },
+  "buttons": [
+    {
+      "id": "G0",
+      "logical": "boot",
+      "gpio": 0,
+      "active": "low",
+      "face": "top",
+      "shape": "rect",
+      "width_mm": null,
+      "height_mm": null,
+      "center_x_mm": null,
+      "center_y_mm": 0.0,
+      "label_on_case": "BtnG0",
+      "note": "The carrier's BTN2 from G0 to GND with R18 10 k to +3.3V (v1.1 schematic, page 1); its cap is on the top edge under the sticker's BtnG0 (vendor photo of the edge). Its place along the edge and its size are not measured: a straight-on photo of the edge or the unit settles them."
+    },
+    {
+      "id": "Reset",
+      "logical": "reset",
+      "gpio": -1,
+      "active": "low",
+      "face": "top",
+      "shape": "rect",
+      "width_mm": null,
+      "height_mm": null,
+      "center_x_mm": null,
+      "center_y_mm": 0.0,
+      "label_on_case": "BtnRst",
+      "note": "The carrier's BTN1 from EN to GND with R15 10 k to +3.3V (v1.1 schematic, page 1), on the top edge under the sticker's BtnRst. Not measured, as G0."
+    },
+    {
+      "id": "PowerSwitch",
+      "logical": "power",
+      "gpio": -1,
+      "active": "slide",
+      "face": "top",
+      "shape": "rect",
+      "width_mm": null,
+      "height_mm": null,
+      "center_x_mm": null,
+      "center_y_mm": 0.0,
+      "label_on_case": "OFF/ON",
+      "note": "SW1, the slide switch in the battery path (v1.1 schematic, page 1), on the top edge under the sticker's OFF/ON. Not measured, as G0."
+    }
+  ],
+  "keyboard": {
+    "rows": 4,
+    "cols": 14,
+    "origin_x_mm": 2.37,
+    "origin_y_mm": 25.77,
+    "key_w_mm": 3.95,
+    "key_h_mm": 2.42,
+    "gap_mm": 1.82,
+    "controller": "74HC138",
+    "i2c_addr": null,
+    "notes": "Geometry only, the ADV front's: the v1.1 front photo shows the same four strips and 56 black buttons in the same places (the keyboard mat of the vendor's v1.1 model has the ADV's envelope and volume), and the v1.1 page gives the same 4 x 14 layout. The columns are 5.773 mm apart (gap_mm is the horizontal gap); row centers at y 26.98 / 34.44 / 41.93 / 49.41. The keys are scanned with no key controller: U7, a 74HC138 3-to-8 decoder (A0 G8, A1 G9, A2 G11), drives one of eight lines low and seven GPIOs (G13, G15, G3, G4, G5, G6, G7) read the 56 switches, with no diodes (v1.1 schematic, page 2), so there is no I2C address. What is printed for each key is the front's, in svg/front.svg."
+  },
+  "extras": [
+    {
+      "type": "stamp",
+      "face": "front",
+      "center_x_mm": 69.8,
+      "center_y_mm": 10.5,
+      "size_mm": 23.0,
+      "note": "The Stamp-S3A module's label, x 58.3 to 81.3, y 2.0 to 19.0, as on the ADV's front (the v1.1 page names the Stamp-S3A, and the v1.1 photo shows the same label)."
+    },
+    {
+      "type": "label",
+      "text": "CARD COMPUTER",
+      "center_x_mm": 10.18,
+      "center_y_mm": 6.23,
+      "size_mm": 3.21,
+      "color": "#1a1a1c",
+      "anchor": "middle",
+      "weight": "700",
+      "note": "The brand panel's wordmark, measured on the v1.1 front photo: CARD x 2.68 to 17.40 with cap height 3.21 mm, COMPUTER under it; the four orange corner marks span x 2.01 to 18.34, y 2.28 to 10.17."
+    },
+    {
+      "type": "microphone",
+      "face": "front",
+      "center_x_mm": 8.4,
+      "center_y_mm": 18.2,
+      "note": "The two slots under the panel's microphone mark (x 7.81 to 9.59, y 17.2 to 19.27), as on the ADV front; the panel prints Mic and DataG46 ClkG43, the SPM1423's pins (v1.1 schematic, page 1). That the capsule sits behind the slots is the print's statement, not a measurement."
+    },
+    {
+      "type": "usb-c",
+      "face": "right",
+      "center_x_mm": 84.0,
+      "center_y_mm": 10.2,
+      "note": "The Stamp-S3A's USB-C in its notch on the right edge (y 6.95 to 13.45 on the front drawing), as on the ADV."
+    },
+    {
+      "type": "ir",
+      "face": "top",
+      "center_x_mm": null,
+      "center_y_mm": 0.0,
+      "note": "The IR LED IR1 on G44 (v1.1 schematic, page 1), on the top edge beside the sticker's IRG44. Not measured along the edge."
+    }
+  ],
+  "notes": "Cardputer v1.1 (K132-V11): the Stamp-S3A on the original Cardputer's carrier (74HC138 keyboard matrix, NS4168 amplifier, SPM1423 microphone, 120 mAh cell inside and 1400 mAh in the base), in the case the ADV shares. The front differs from the ADV's only in the panel left of the LCD (CARD COMPUTER, Mic, DataG46 ClkG43, orange corner marks, a blue microphone), measured on the v1.1 front photo; everything else is the ADV front's, checked on that photo.",
+  "sources": [
+    {
+      "kind": "see",
+      "url": "sources.md",
+      "local": "sources.md"
+    }
+  ]
+}

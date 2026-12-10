@@ -79,7 +79,7 @@ by hand (``_shared/schema.md``).
 Usage: ``emit_front_svg.py`` regenerates every board; ``emit_front_svg.py
 <board_id> ...`` regenerates only the named ones. ``--contact-sheet`` then
 also rebuilds ``fronts-contact-sheet.svg`` from every ``front.svg`` on disk:
-all nine fronts on a grid of tiles, each scaled to its tile, with every id
+all ten fronts on a grid of tiles, each scaled to its tile, with every id
 and every ``url(#...)`` / ``href`` reference prefixed with ``<board_id>--``
 so no two fronts share an id.
 """
@@ -2669,6 +2669,88 @@ def append_cardputer_brand_panel(out: list[str]) -> None:
     out.append(LEGEND_CLOSE)
 
 
+#: The v1.1's microphone capsule, sampled on M5Stack's v1.1 front photo
+#: (median of the capsule's pixels; the photo's orange #d66b48 is the keys'
+#: #ff6633, so this blue is the photo's own, not lifted).
+CARDPUTER_V11_MIC_BLUE = "#57abb4"
+
+
+def append_cardputer_v11_brand_panel(out: list[str]) -> None:
+    """CARD COMPUTER panel of the Cardputer v1.1, on the same plate as the ADV's.
+
+    Measured on M5Stack's straight-on v1.1 front photo (page 1 of the v1.1
+    documentation print, ``sources.md``), registered on the case's 84 x 54 mm
+    at 7.47 px/mm: the four orange corner marks (outer corners x 2.01 and
+    18.34, y 2.28 and 10.17, arms 1.07 mm), CARD in bold capitals and
+    COMPUTER in regular ones across x 2.68 to 17.40 (cap heights 3.21 and
+    1.74 mm, baselines y 6.69 and 8.97), Mic (x 2.17 to 6.59, baseline
+    13.92), a blue microphone on a dark cradle and stand (capsule x 7.76 to
+    8.84, y 12.32 to 14.59; stand to y 15.93), and DataG46 over ClkG43 in
+    small type with the pin names bold. The plate itself is the ADV's: the
+    top shell is the same part in both vendor models.
+    """
+    out.append(
+        '<path d="M 2.3 1.45 H 18.4 A 0.8 0.8 0 0 1 19.2 2.25 V 15.75 '
+        "A 0.8 0.8 0 0 1 18.4 16.55 H 15.63 A 2.9 2.9 0 0 0 10.37 16.55 "
+        'H 2.3 A 0.8 0.8 0 0 1 1.5 15.75 V 2.25 A 0.8 0.8 0 0 1 2.3 1.45 Z" '
+        'fill="#fafafb" stroke="#bdbdc1" stroke-width="0.15"/>\n'
+    )
+    out.append(print_open("brand-panel", "panel"))
+    arm = 1.07
+    for corner_x, corner_y, dx, dy in (
+        (2.01, 2.28, 1, 1),
+        (18.34, 2.28, -1, 1),
+        (2.01, 10.17, 1, -1),
+        (18.34, 10.17, -1, -1),
+    ):
+        x = corner_x + 0.16 * dx
+        y = corner_y + 0.16 * dy
+        out.append(
+            f'<path d="M {f(x)} {f(corner_y + arm * dy)} V {f(y)} '
+            f'H {f(corner_x + arm * dx)}" fill="none" stroke="{CARDPUTER_ORANGE}" '
+            'stroke-width="0.32"/>\n'
+        )
+    ink = "#1a1a1c"
+    out.append(
+        text(2.68, 6.69, "CARD", size=4.42, fill=ink, weight="700", anchor="start", length=14.72)
+    )
+    out.append(
+        text(
+            2.68, 8.97, "COMPUTER", size=2.39, fill=ink, weight="400", anchor="start", length=14.72
+        )
+    )
+    out.append(
+        text(2.17, 13.92, "Mic", size=2.57, fill=ink, weight="400", anchor="start", length=4.42)
+    )
+    out.append(
+        text(9.63, 12.45, "Data", size=1.3, fill=ink, weight="400", anchor="start", length=3.35)
+    )
+    out.append(
+        text(13.25, 12.45, "G46", size=1.3, fill=ink, weight="700", anchor="start", length=3.08)
+    )
+    out.append(
+        text(13.11, 13.92, "Clk", size=1.3, fill=ink, weight="400", anchor="start", length=1.55)
+    )
+    out.append(
+        text(14.85, 13.92, "G43", size=1.3, fill=ink, weight="700", anchor="start", length=3.6)
+    )
+    # Microphone: blue capsule in a dark cradle on a stand, the ADV's icon
+    # moved 0.365 mm left and 0.08 mm up, where the v1.1 photo shows it.
+    out.append(rounded_rect(7.76, 12.32, 1.08, 2.27, r=0.54, fill=CARDPUTER_V11_MIC_BLUE))
+    out.append(
+        '<path d="M 7.255 14.05 A 1.075 1.075 0 0 0 9.405 14.05" '
+        f'fill="none" stroke="{CARDPUTER_INK}" '
+        'stroke-width="0.42"/>\n'
+    )
+    out.append(f'<rect x="8.165" y="15.07" width="0.34" height="0.5" fill="{CARDPUTER_INK}"/>\n')
+    out.append(
+        cardputer_polygon(
+            [(7.635, 15.93), (9.035, 15.93), (8.555, 15.47), (8.115, 15.47)], CARDPUTER_INK
+        )
+    )
+    out.append(LEGEND_CLOSE)
+
+
 def append_cardputer_debossed_m5(out: list[str], device_id: str) -> None:
     """The M5 debossed into the top plate: a recessed channel, shaded on
     its upper / left walls and lit on its lower / right walls."""
@@ -3486,7 +3568,16 @@ def cardputer_hotspots() -> list[Hotspot]:
     ]
 
 
-def gen_cardputer(device_id: str, name: str, body_w: float = 84.0, body_h: float = 54.0) -> str:
+def gen_cardputer(
+    device_id: str,
+    name: str,
+    body_w: float = 84.0,
+    body_h: float = 54.0,
+    brand_panel: Callable[[list[str]], None] = append_cardputer_brand_panel,
+) -> str:
+    """One Cardputer front. The ADV and the v1.1 share the case, the LCD, the
+    StampS3A and the keyboard; what differs is the panel printed left of the
+    LCD, which ``brand_panel`` draws."""
     grad_case = f"case_{device_id}"
     grad_screen = f"screen_{device_id}"
     out = [
@@ -3541,7 +3632,7 @@ def gen_cardputer(device_id: str, name: str, body_w: float = 84.0, body_h: float
     )
     out.append(rounded_rect(lcd_x, lcd_y, lcd_w, lcd_h, r=0.2, fill=f"url(#{grad_screen})"))
     append_screen(out, ScreenRect(lcd_x, lcd_y, lcd_w, lcd_h, "240x135"))
-    append_cardputer_brand_panel(out)
+    brand_panel(out)
     # Two black slots under the microphone icon.
     out.extend(
         rounded_rect(slot_x, 17.2, 0.6, 2.07, r=0.3, fill=CARDPUTER_INK) for slot_x in (7.81, 8.99)
@@ -4557,6 +4648,15 @@ DEVICES: list[DeviceSpec] = [
     DeviceSpec("cores3-se", "M5Stack CoreS3 SE", 54.0, 54.0, gen_cores3_se),
     DeviceSpec("coreink", "M5Stack CoreInk", 40.0, 56.0, gen_coreink),
     DeviceSpec("cardputer", "M5Stack Cardputer ADV", 84.0, 54.0, gen_cardputer),
+    # The v1.1 (K132-V11) is the ADV's case with the CARD COMPUTER panel.
+    DeviceSpec(
+        "cardputer-v11",
+        "M5Stack Cardputer v1.1",
+        84.0,
+        54.0,
+        gen_cardputer,
+        {"brand_panel": append_cardputer_v11_brand_panel},
+    ),
     DeviceSpec("tdeck-plus", "LILYGO T-Deck Plus", 73.14, 114.98, gen_tdeck_plus),
 ]
 

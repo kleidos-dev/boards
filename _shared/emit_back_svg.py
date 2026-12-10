@@ -79,6 +79,7 @@ BOARDS = (
     "cores3-se",
     "m5stack-core2-v13",
     "cardputer",
+    "cardputer-v11",
     "tdeck-plus",
 )
 #: What each back prints: a function that appends its legend groups, in the
@@ -109,6 +110,10 @@ BACK_CALLOUTS: dict[str, Callable[[], list[str]]] = {
 FACE_PRINTS: dict[tuple[str, str], Callable[[list[str]], None]] = {
     ("cardputer", "left"): cardputer_faces.left,
     ("cardputer", "top"): cardputer_faces.top,
+    # The v1.1 wears the ADV's top and left stickers: the same texts at the same
+    # places on M5Stack's v1.1 photos, on the same top shell (cardputer-v11/sources.md).
+    ("cardputer-v11", "left"): cardputer_faces.left,
+    ("cardputer-v11", "top"): cardputer_faces.top,
     ("coreink", "left"): coreink_back.append_coreink_left,
     ("m5stack-core2-v13", "top"): core2_prints.append_top,
     ("sticks3", "left"): sticks3_back.append_left,

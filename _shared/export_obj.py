@@ -51,7 +51,7 @@ Usage::
 
     python -I _shared/export_obj.py [BOARD ...] [--check]
 
-With no board, all nine. ``--check`` writes nothing and exits 1 when a
+With no board, all ten. ``--check`` writes nothing and exits 1 when a
 board's OBJ, MTL or record differs from what its GLB gives.
 """
 
@@ -305,7 +305,7 @@ def problems(board: str) -> list[str]:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    parser.add_argument("boards", nargs="*", help="board ids (default: all nine)")
+    parser.add_argument("boards", nargs="*", help="board ids (default: all ten)")
     parser.add_argument(
         "--check", action="store_true", help="write nothing; exit 1 when a file or record differs"
     )
