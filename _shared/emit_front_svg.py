@@ -3574,10 +3574,13 @@ def gen_cardputer(
     body_w: float = 84.0,
     body_h: float = 54.0,
     brand_panel: Callable[[list[str]], None] = append_cardputer_brand_panel,
+    corner_r: float = 4.0,
 ) -> str:
     """One Cardputer front. The ADV and the v1.1 share the case, the LCD, the
     StampS3A and the keyboard; what differs is the panel printed left of the
-    LCD, which ``brand_panel`` draws."""
+    LCD, which ``brand_panel`` draws, and the case's corner radius as each
+    board's sources give it, ``corner_r``: the ADV's 4.0 mm, the v1.1's R3
+    (``measurements.json``)."""
     grad_case = f"case_{device_id}"
     grad_screen = f"screen_{device_id}"
     out = [
@@ -3601,7 +3604,7 @@ def gen_cardputer(
             0,
             body_w,
             body_h,
-            r=4.0,
+            r=corner_r,
             fill=f"url(#{grad_case})",
             stroke="#9d9da0",
             stroke_w=0.25,
@@ -4655,7 +4658,8 @@ DEVICES: list[DeviceSpec] = [
         84.0,
         54.0,
         gen_cardputer,
-        {"brand_panel": append_cardputer_v11_brand_panel},
+        # Its model-size drawing gives R3 corners (cardputer-v11/measurements.json).
+        {"brand_panel": append_cardputer_v11_brand_panel, "corner_r": 3.0},
     ),
     DeviceSpec("tdeck-plus", "LILYGO T-Deck Plus", 73.14, 114.98, gen_tdeck_plus),
 ]
