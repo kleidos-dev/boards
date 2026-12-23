@@ -72,7 +72,7 @@ RIGHTS_URL = f"{REPO_URL}/blob/main/NOTICE.md"
 GLB_GENERATOR = "Kleidos build_board_glb.py"
 PDF_PRODUCER = "kleidos-boards schematic_pdf.py"
 #: The KiCad the schematics are exported with (``.github/workflows/check.yml``).
-PDF_CREATOR = "KiCad 10.0.8 Eeschema"
+PDF_CREATOR = "KiCad 10.0.9 Eeschema"
 
 #: The vocabularies the metadata names, as XML declares them: a prefix bound to
 #: a namespace name. A namespace name is an identifier compared character by

@@ -96,7 +96,7 @@ There are 15: 13 additions and 2 corrections, each in `kleidos` in `netlist.yaml
 .venv/bin/python _shared/check_schematic_links.py cardputer-v11 --list
 ```
 
-The committed PDF is a fresh export in KiCad 10.0.8's container, as CI's schematic job makes it.
+The committed PDF is a fresh export in KiCad 10.0.9's container, as CI's schematic job makes it.
 
 ## What the schematic does not say
 

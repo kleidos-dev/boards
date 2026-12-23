@@ -19,7 +19,7 @@ python3 -m venv .venv
 .venv/bin/python -m pytest -m selftest tests                  # the checkers' planted defects (slow)
 .venv/bin/python _shared/emit_front_svg.py --contact-sheet    # regenerate every front; a second run changes nothing
 .venv/bin/python _shared/kicad_schematic.py <board>           # a schematic from its netlist.yaml and layout.yaml
-.venv/bin/python _shared/export_schematic.py <board>          # ERC, netlist, PDF, SVG pages (ignored by git) and links (needs kicad-cli 10.0.8)
+.venv/bin/python _shared/export_schematic.py <board>          # ERC, netlist, PDF, SVG pages (ignored by git) and links (needs kicad-cli 10.0.9)
 .venv/bin/python -I _shared/build_board_glb.py <board>/model/spec.json --fetch --check   # a model, byte for byte
 ```
 
@@ -44,7 +44,7 @@ python3 -m venv .venv
 - `check` (`🧪 Tree checks and tests`, Python 3.15, the pinned `requirements.txt`): `reuse lint`, `check_public_tree.py`, `check_board_specs.py` and `pytest -m "not models" tests`. It has no KiCad, so the schematic tests that need it skip there and run in the `schematic` job.
 - `models` (`🔨 Board models`), when a model's inputs changed (a board's `model/`, `svg/` or `measurements.json`, `_shared/`, `fonts/`, `requirements.txt`, the model tests): `pytest -m "models and not selftest" tests`.
 - `selftests` (`🧪 Checker selftests`), when a checker or its fixtures changed, every Monday and on demand: `pytest -m selftest tests`.
-- `schematic` (`🧫 Schematics`), unless the change touches only Markdown, the models' `model/` and `svg/` folders and the contact sheets, in the `kicad/kicad:10.0.8` container, which brings kicad-cli 10.0.8 (no KiCad library is read: every symbol is this project's): for every board with a `schematic/netlist.yaml`, the ERC and netlist check, the committed PDF's links, a fresh export to a temporary folder, and `tests/test_schematic.py`. The container's own Python is Debian's, older than the code's, so the job installs the Python `.python-version` names beside it with `uv`, and `pytest`, `pypdf` and `PyYAML` into it, each at the version `requirements.txt` pins.
+- `schematic` (`🧫 Schematics`), unless the change touches only Markdown, the models' `model/` and `svg/` folders and the contact sheets, in the `kicad/kicad:10.0.9` container, which brings kicad-cli 10.0.9 (no KiCad library is read: every symbol is this project's): for every board with a `schematic/netlist.yaml`, the ERC and netlist check, the committed PDF's links, a fresh export to a temporary folder, and `tests/test_schematic.py`. The container's own Python is Debian's, older than the code's, so the job installs the Python `.python-version` names beside it with `uv`, and `pytest`, `pypdf` and `PyYAML` into it, each at the version `requirements.txt` pins.
 
 Local only, never in CI:
 
