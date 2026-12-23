@@ -1,0 +1,11 @@
+# SPDX-FileCopyrightText: 2026 José M. Requena Plens
+# SPDX-License-Identifier: MIT
+#
+# Advisories OSV-Scanner reports against requirements.txt that no release
+# fixes yet and that no code of this repository reaches. Each entry ends on
+# its ignoreUntil date, so a fix that ships is taken up then.
+
+[[IgnoredVulns]]
+id = "GHSA-rr9w-vmjp-9cg9"
+ignoreUntil = 2027-02-22
+reason = "Pillow <= 13.0.0, no patched release yet: ImageMath's integer divide and modulo trap on INT32_MIN by -1. No code here calls ImageMath, the one path the advisory reaches: models_contact_sheet.py uses Image, ImageDraw and ImageFont only."
