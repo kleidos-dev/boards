@@ -109,7 +109,7 @@ def read_sheets(board: str) -> tuple[dict[int, dict[str, Any]], dict[str, Any]]:
     pages = {}
     for page, (name, title, index) in files.items():
         doc = parse((folder / name).read_text(encoding="utf-8"))
-        info = {
+        info: dict[str, Any] = {
             "name": title,
             "index": index,
             "texts": [],

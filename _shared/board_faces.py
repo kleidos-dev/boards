@@ -94,7 +94,7 @@ def to_face(points: npt.ArrayLike, face: str) -> npt.NDArray[np.float64]:
     The front's rotation is the identity and leaves the points as they are, so
     what is measured on a front is measured with the arithmetic it always had.
     """
-    pts = np.asarray(points, dtype=float)
+    pts = np.asarray(points, dtype=np.float64)
     if face == "front":
         return pts
     return pts @ basis(face).T

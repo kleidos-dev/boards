@@ -54,7 +54,7 @@ import numpy as np
 import numpy.typing as npt
 
 MM = 0.001
-_COMPONENTS = {
+_COMPONENTS: dict[int, type[np.integer[Any]] | type[np.floating[Any]]] = {
     5120: np.int8,
     5121: np.uint8,
     5122: np.int16,
@@ -106,29 +106,31 @@ def pbr_neutral(c: npt.ArrayLike) -> npt.NDArray[np.float64]:
     function of ``PBR_Neutral/pbrNeutral.glsl`` in KhronosGroup/ToneMapping
     (Apache License 2.0, Copyright 2024 The Khronos Group Inc.), operation for
     operation, on arrays; the film's lit shader runs the same."""
-    c = np.asarray(c, dtype=float)
+    rgb = np.asarray(c, dtype=np.float64)
     start, desaturation = 0.8 - 0.04, 0.15
-    x = c.min(axis=-1, keepdims=True)
-    c = c - np.where(x < 0.08, x - 6.25 * x * x, 0.04)
-    peak = c.max(axis=-1, keepdims=True)
+    x = rgb.min(axis=-1, keepdims=True)
+    rgb = rgb - np.where(x < 0.08, x - 6.25 * x * x, 0.04)
+    peak = rgb.max(axis=-1, keepdims=True)
     d = 1.0 - start
     new_peak = 1.0 - d * d / (peak + d - start)
     g = 1.0 - 1.0 / (desaturation * (peak - new_peak) + 1.0)
-    compressed = c * (new_peak / np.where(peak > 0, peak, 1.0)) * (1 - g) + new_peak * g
-    return np.where(peak < start, c, compressed)
+    compressed = rgb * (new_peak / np.where(peak > 0, peak, 1.0)) * (1 - g) + new_peak * g
+    return np.where(peak < start, rgb, compressed)
 
 
 def _accessor(js: dict[str, Any], bin_: bytes, index: int) -> npt.NDArray[Any]:
     acc = js["accessors"][index]
     bv = js["bufferViews"][acc["bufferView"]]
-    dt = np.dtype(_COMPONENTS[acc["componentType"]])
+    scalar = _COMPONENTS[acc["componentType"]]
+    dt = np.dtype(scalar)
     width = _WIDTH[acc["type"]]
     stride = bv.get("byteStride", width * dt.itemsize) // dt.itemsize
     off = bv.get("byteOffset", 0) + acc.get("byteOffset", 0)
     arr = np.frombuffer(bin_, dtype=dt, count=acc["count"] * stride, offset=off)
     arr = arr.reshape(acc["count"], stride)[:, :width].astype(float)
-    if acc.get("normalized"):
-        arr = np.clip(arr / float(np.iinfo(dt.type).max), -1.0, 1.0)
+    # glTF normalizes integer components only; a float is stored as it reads
+    if acc.get("normalized") and issubclass(scalar, np.integer):
+        arr = np.clip(arr / float(np.iinfo(scalar).max), -1.0, 1.0)
     return arr
 
 
@@ -824,7 +826,7 @@ def rasterize(
     screen_card: bool = False,
     supersample: int = 2,
     skip: Iterable[str] = (),
-) -> tuple[npt.NDArray[np.uint8], tuple[float, float, float, float]]:
+) -> tuple[npt.NDArray[np.float64], tuple[float, float, float, float]]:
     """Draw *meshes* through *project* at *ppm* pixels per mm.
 
     *project* maps (N, 3) glTF-frame mm to (h, v, depth); *towards* is the
