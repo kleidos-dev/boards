@@ -116,7 +116,7 @@ The committed PDF is a fresh export in KiCad 10.0.9's container, as CI's schemat
 Each names what would settle it; the ids are those of [`improvements.md`](improvements.md).
 
 - **Where the base lands (T10, P04).** The base's sheet puts its cell on two pads per pole, and no document says which carrier pads its pogo pins touch: JP3/JP4, on the internal cell behind the power switch, or JP1/JP2, on VBAT_IN. A continuity meter between the base's pins and the carrier's pads, base fitted, settles it.
-- **The straps with this carrier (T05, P02).** G46 carries the microphone's DAT and G3 a key line; the ROM's boot line on the unit (`boot:0x..`), or the latched GPIO_STRAP_REG, gives what they latch. K10, K11 and K13 rest on the datasheet alone until then; GPIO45 (K12) does not set the flash supply on the bench unit, whose eFuses do.
+- **The straps with this carrier (T05, P02).** G46 carries the microphone's DAT and G3 a key line; the ROM's boot line on the unit (`boot:0x..`), or the GPIO_STRAP_REG latched at a reset with nothing pressed, gives what they latch. K10, K11 and K13 rest on the datasheet alone until then; GPIO45 (K12) does not set the flash supply on the bench unit, whose eFuses do.
 - **The rails and the charge current on the bench (T06, P03).** K6 (3.32 V), BOOST_OUT's 5.03 V by the printed formula and K5's 0.30 A are computed, not measured.
 - **The NS4168's CTRL level (T03).** The datasheet the vendor links is in Chinese and was not read; until it is, nothing is added about what CTRL on VDD selects.
 - **The SPM1423's SELECT on GND (T04).** Which clock edge the data comes on with SELECT low is the microphone datasheet's, not read for this drawing.
