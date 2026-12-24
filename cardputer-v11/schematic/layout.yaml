@@ -35,6 +35,7 @@ title_block:
 
 revisions:
   - {rev: 1, date: "2026-12-10", change: "First drawing, before the board reached the bench: every part, pin and net of the carrier's two sheets and the module's sheet, from the vendor's public documentation, with Kleidos additions K1-K15 from the datasheets and the vendor's pages."}
+  - {rev: 2, date: "2026-12-24", change: "The first bench record, read-only reads of the chip, its flash and its eFuses: K12 and K14 cite it, and FLASH_VCC is 3.3 V by eFuse on the bench unit."}
 
 grounds:
   GND: kleidos:GND
@@ -262,7 +263,7 @@ root:
         Cardputer schematic of 2023-09-18, which the v1.1 page links, the
         Stamp-S3 schematic v0.3.3, the docs pages and the datasheets each entry
         cites; README.md and netlist.yaml beside this file). Drawn before the
-        board reached the bench: no entry rests on a probe yet.
+        board reached the bench; K12 and K14 also cite its first bench record.
         Layout and symbols are this project's. No footprints, no PCB, no part
         numbers beyond the documented ones. Values are as the vendor prints
         them (10KΩ, 10K/1%, 22uF), but where an entry below says otherwise.

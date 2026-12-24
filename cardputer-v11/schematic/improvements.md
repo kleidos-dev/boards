@@ -5,7 +5,7 @@ SPDX-License-Identifier: MIT
 
 # Cardputer v1.1 schematic: triage of candidate improvements
 
-Working triage under the owner's rule of 2026-11-17 (AGENTS.md, "Schematics"): a detail the vendor's print does not show goes in when a primary source makes it certain, a drawing error of the print is corrected when the evidence settles it, and each is a `kleidos` entry in `netlist.yaml`, marked on the drawing and listed on page 1. Written on 2026-12-10, before the board reached the bench. The settled items are entries K1-K15 (T01 as K1-K6, T07 as K7-K15). What is still open is listed in README.md, "Open questions". The datasheets cited are the ones the Cardputer-Adv's entries were read on (its `improvements.md`, 2026-11-17): the same parts on the same circuit.
+Working triage under the owner's rule of 2026-11-17 (AGENTS.md, "Schematics"): a detail the vendor's print does not show goes in when a primary source makes it certain, a drawing error of the print is corrected when the evidence settles it, and each is a `kleidos` entry in `netlist.yaml`, marked on the drawing and listed on page 1. Written on 2026-12-10, before the board reached the bench; T13 and probe P05 were added on 2026-12-24, with the first bench record. The settled items are entries K1-K15 (T01 as K1-K6, T07 as K7-K15). What is still open is listed in README.md, "Open questions". The datasheets cited are the ones the Cardputer-Adv's entries were read on (its `improvements.md`, 2026-11-17): the same parts on the same circuit.
 
 Status words: **settled** (a primary source makes it certain now; the element it takes is given), **needs bench** (a probe on the unit, listed at the end, settles it), **needs datasheet** (one document to read; not read in this pass), **open** (cannot be settled without opening the board; stays out), **no entry** (the print is right, or the fact is not for the drawing).
 
@@ -23,12 +23,14 @@ Status words: **settled** (a primary source makes it certain now; the element it
 | T10 | Where the base's pogo pins land on the carrier | The base sheet puts VBAT on JP1 and JP3, GND on JP2 and JP4; the carrier has JP1 on VBAT_IN, JP2 on GND, JP3 on BAT, JP4 on GND; no document says which pair the pins touch | needs bench (P04); the base stays off the drawing |
 | T11 | Part numbers the print leaves out (pads, keys, buttons, switches, connectors, ferrites, IR1) | No vendor document gives them | open |
 | T12 | The module's U104 (JW5712 on the sheet, MUN3CAD01-SC on the Stamp-S3A page as captured on 2026-08-16, no DC-DC part on it as read on 2026-12-10), J101 / J103's `/NC`, C119's `4.3nH` | As on the Cardputer-Adv (its T03, T05, T06) | open; drawn as printed |
+| T13 | U101's die and revision, the flash in its package, its PSRAM, the crystal and what sets VDD_SPI on the unit | The chip's own answers to esptool and its eFuses (P05): ESP32-S3 QFN56 revision v0.2, "Embedded Flash 8MB (GD)", JEDEC ID `0xc8 0x40 0x17`, PSRAM eFuses blank, crystal 40 MHz, `VDD_SPI_FORCE` and `VDD_SPI_TIEH` burned | settled: K12 and K14 cite the record (VDD_SPI 3.3 V by eFuse on the unit); the rest agrees with the print and goes in `board.json`, no entry |
 
-## Bench probes (when the unit arrives; none needs the case opened but P04)
+## Bench probes (none needs the case opened but P04)
 
 | Id | Settles | What to do |
 | --- | --- | --- |
 | P01 | that G8, G9, G11 drive the decoder and no I2C device answers there | The debug console's GPIO reads with the decoder addressed in turn; an I2C scan on G8/G9 should find nothing |
-| P02 | T05 | Read the ROM's boot line (`boot:0x..`) at a power-up with nothing pressed, and decode it with the ESP32-S3 TRM's GPIO_STRAP_REG bits |
+| P02 | T05 | Read the ROM's boot line (`boot:0x..`) at a power-up with nothing pressed, and decode it with the ESP32-S3 TRM's GPIO_STRAP_REG bits; the USB-Serial/JTAG port re-enumerates at a reset and can lose the ROM's lines, in which case `esptool read-mem 0x60004038` reads the latched register, as on the CoreS3 SE (`../../cores3-se/schematic/bench/2026-11-17-efuse-strap-flash-psram.md`) |
 | P03 | T06 | A multimeter on a microSD breakout's VDD (+3.3V) and on the Grove port's VCC with SW2 on 5VOUT, on battery and on USB; an inline USB-C meter at two charge states |
 | P04 | T10 | With the base off, continuity from each base pogo pin to its P1 pin; with the carrier's pads in sight, which pads the pins rest on |
+| P05 | T13 | `esptool chip-id`, `esptool flash-id` and `espefuse summary` over the module's USB-C, read only: done 2026-12-24, [`bench/2026-12-24-esptool-chip-flash-efuse.md`](bench/2026-12-24-esptool-chip-flash-efuse.md) |

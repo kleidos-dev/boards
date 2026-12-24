@@ -124,7 +124,9 @@
           "USB_D-": "GPIO19 (pin 25)",
           "USB_D+": "GPIO20 (pin 26)"
         },
-        "strapping_note": "Strapping pins (datasheet Table 3-1): GPIO0 weak pull-up, GPIO3 floating, GPIO45 and GPIO46 weak pull-downs. GPIO0 and GPIO46 pick the boot mode (GPIO0 low and GPIO46 low: download boot), GPIO45 the VDD_SPI voltage (low: 3.3 V, unless an eFuse forces it; Table 3-4). On the v1.1 carrier G3 is a key line of the keyboard matrix and G46 the microphone's data output (through R16 33 ohm); what the ROM latches with them attached is not measured yet."
+        "strapping_note": "Strapping pins (datasheet Table 3-1): GPIO0 weak pull-up, GPIO3 floating, GPIO45 and GPIO46 weak pull-downs. GPIO0 and GPIO46 pick the boot mode (GPIO0 low and GPIO46 low: download boot), GPIO45 the VDD_SPI voltage (low: 3.3 V, unless an eFuse forces it; Table 3-4), which on the bench unit an eFuse does. On the v1.1 carrier G3 is a key line of the keyboard matrix and G46 the microphone's data output (through R16 33 ohm); what the ROM latches with them attached is not measured yet.",
+        "bench_unit_identity": "ESP32-S3 (QFN56) revision v0.2: PKG_VERSION 0, WAFER_VERSION_MAJOR 0, WAFER_VERSION_MINOR 2; feature line 'Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded Flash 8MB (GD)'; USB mode USB-Serial/JTAG",
+        "vdd_spi_source_bench_unit": "eFuse: VDD_SPI_FORCE and VDD_SPI_TIEH burned (VDD_SPI on VDD3P3_RTC_IO, 3.3 V), so the GPIO45 strap does not set the flash supply on the bench unit"
       },
       "connects_to": [
         {
@@ -182,13 +184,14 @@
           ]
         }
       ],
-      "notes": "Power pins on the module sheet: VDD3P3 (pins 2, 3) through L2 2 nH from VDD_3V3 with C5 10 uF, C6 1 uF, C7 100 nF, C8 3 pF; VDD3P3_RTC (pin 20) and VDD3P3_CPU (pin 46) on VDD_3V3; VDDA1/VDDA2 (pins 55, 56) on VDD_3V3 with C12 1 uF and C13 1 nF; VDD_SPI (pin 29) is FLASH_VCC with C26 100 nF and C4 1 uF. SPIHD..SPID (pins 30-35), SPICS1 (28), SPICLK_N/P (36, 37) and GPIO45 (51) carry no net. XTAL_32K_P/N carry the GPIO15/GPIO16 nets, not a 32 kHz crystal.",
+      "notes": "Power pins on the module sheet: VDD3P3 (pins 2, 3) through L2 2 nH from VDD_3V3 with C5 10 uF, C6 1 uF, C7 100 nF, C8 3 pF; VDD3P3_RTC (pin 20) and VDD3P3_CPU (pin 46) on VDD_3V3; VDDA1/VDDA2 (pins 55, 56) on VDD_3V3 with C12 1 uF and C13 1 nF; VDD_SPI (pin 29) is FLASH_VCC with C26 100 nF and C4 1 uF. SPIHD..SPID (pins 30-35), SPICS1 (28), SPICLK_N/P (36, 37) and GPIO45 (51) carry no net. XTAL_32K_P/N carry the GPIO15/GPIO16 nets, not a 32 kHz crystal. On the bench unit (2026-12-24, read only): revision v0.2, no security, JTAG, USB or download-mode eFuse burned and every key block empty, so the chip is fully open (schematic/bench/2026-12-24-esptool-chip-flash-efuse.md).",
       "src": [
         "esp32-s3-datasheet",
         "v11-docs",
         "stamp-s3a-docs",
         "v11-docs-print",
-        "stamp-schematic"
+        "stamp-schematic",
+        "bench-identity"
       ]
     },
     {
@@ -198,13 +201,19 @@
       "specs": {
         "capacity_mb": 8,
         "interface": "Quad SPI",
-        "location": "inside the ESP32-S3FN8 package"
+        "location": "inside the ESP32-S3FN8 package",
+        "jedec_id": "0xC8 0x40 0x17 (manufacturer 0xC8, memory type 0x40, density 0x17 = 64 Mbit)",
+        "supply_v": 3.3,
+        "efuse_record": "FLASH_CAP 8M, FLASH_VENDOR GD, FLASH_TEMP 85C, FLASH_TYPE 4 data lines",
+        "stock_image": "M5Stack's factory image as found on the bench unit: header DIO, 80 MHz, 8 MB; partitions nvs 0x9000 (20 KB), phy_init 0xf000 (4 KB), factory app 0x10000 (4 MB), storage 0x410000 (1 MB, FAT), no OTA slot; app 'cardputer' built with ESP-IDF v4.4.6"
       },
-      "notes": "In-package flash of the ESP32-S3FN8 (the F N8 in the part number); no separate flash chip is drawn on either sheet.",
+      "notes": "In-package flash of the ESP32-S3FN8 (the F N8 in the part number); no separate flash chip is drawn on either sheet. The maker is the bench unit's: its JEDEC ID and eFuses name GigaDevice, which no vendor page or sheet does; the flash supply is 3.3 V, fixed by eFuse on that unit. The stock image's layout was read from a backup of the whole flash taken the same day, not from the running board.",
       "src": [
         "esp32-s3-datasheet",
-        "v11-docs"
-      ]
+        "v11-docs",
+        "bench-identity"
+      ],
+      "manufacturer": "GigaDevice"
     },
     {
       "id": "crystal-40mhz",
@@ -227,8 +236,10 @@
       ],
       "src": [
         "v11-docs-print",
-        "stamp-schematic"
-      ]
+        "stamp-schematic",
+        "bench-identity"
+      ],
+      "notes": "The bench unit's ROM measures the crystal at 40 MHz against its internal clock (esptool, 2026-12-24)."
     },
     {
       "id": "antenna",
@@ -446,11 +457,12 @@
           "notes": "The carrier takes +5VIN from M1 pin 13; it feeds the charger (through R1), the CN809J, D1 to VBAT_OUT and SW2 for the Grove port."
         }
       ],
-      "notes": "The vendor: to enter download mode, set the power switch to OFF, hold G0 while connecting USB-C, then release. The product's back label prints USB D-:G19 D+:G20 OTG/SERIAL.",
+      "notes": "The vendor: to enter download mode, set the power switch to OFF, hold G0 while connecting USB-C, then release. The product's back label prints USB D-:G19 D+:G20 OTG/SERIAL. On the bench unit it enumerates as Espressif's USB-Serial/JTAG (vendor 0x303A, 'USB JTAG/serial debug unit').",
       "src": [
         "v11-docs-print",
         "v11-docs",
-        "stamp-schematic"
+        "stamp-schematic",
+        "bench-identity"
       ]
     },
     {
@@ -1240,13 +1252,14 @@
   "absent": [
     {
       "role": "psram",
-      "notes": "The ESP32-S3FN8 has no in-package PSRAM, and no PSRAM part is drawn on either sheet; the vendor's specification table lists flash only.",
+      "notes": "The ESP32-S3FN8 has no in-package PSRAM, and no PSRAM part is drawn on either sheet; the vendor's specification table lists flash only. On the bench unit the PSRAM eFuses are blank (PSRAM_CAP None, PSRAM_VENDOR None) and the chip's feature line lists none.",
       "src": [
         "esp32-s3-datasheet",
         "v11-docs",
         "v11-docs-print",
         "v11-schematic",
-        "stamp-schematic"
+        "stamp-schematic",
+        "bench-identity"
       ]
     },
     {
@@ -1360,7 +1373,7 @@
       ]
     }
   ],
-  "notes": "Two boards make the product, and a third sits in its base: the Stamp-S3A core module (SoC, crystal, antenna, 3.3 V buck, LCD and RGB LED supply switch, USB-C), the original Cardputer's carrier (charger, power path, boost and buck converters, the 74HC138 keyboard matrix, PDM microphone, I2S amplifier, IR, microSD, Grove), and the battery base (a 1400 mAh cell on a fuse, pogo pins, magnets, LEGO-compatible holes). Designators repeat between the module and the carrier (U1-U4, D1-D4, J1-J3, R1-R7, C1-C25...), so each module-side designator here carries '(on the Stamp-S3A)'. Rails: +5VIN (USB 5 V via the module's fuse), BAT (the internal cell), VBAT_IN (charger output and switched cell), VBAT_OUT (after Q1, or +5VIN through D1), +5VOUT (SY7088 boost, for the Grove port), +3.3V / VDD_3V3 (SY8089 on the carrier and JW5712 on the module, one net), BL_3V3 (switched by GPIO38), AMP_VDD (the amplifier's, through FB1) and DGND (the amplifier's ground). Against the Cardputer-Adv, which shares the module and the case: a GPIO key matrix instead of the TCA8418, an NS4168 amplifier and an SPM1423 microphone instead of the ES8311 codec, NS4150B and analog microphone, no IMU, no headphone jack, no EXT header, and 120 mAh inside plus 1400 mAh in the base. The board had not reached the bench when this file was written: nothing here is measured. Open until it is, and so left out: which carrier pads the base's pogo pins reach and whether the base cell joins the internal one behind the power switch; the CN809J threshold the unit carries (4.00 V by the datasheet, not printed); the key operating force of this unit (260 or 160 gf, by build date); the straps the ROM latches with the microphone on G46 and a key line on G3; whether a key can wake the chip from deep sleep; the backlight level below which the RGB LED loses its supply; the display panel's offsets and color order as the firmware will drive it; the chip revision and eFuses; the places on a unit of the top edge's buttons, switch and IR LED, which measurements.json places first on a vendor photo of the edge; the case material (schematic/README.md and sources.md list the rest). The back label is not drawn yet, though M5Stack's v1.1 print holds a straight-on photo of it whose texts are read here (sources.md).",
+  "notes": "Two boards make the product, and a third sits in its base: the Stamp-S3A core module (SoC, crystal, antenna, 3.3 V buck, LCD and RGB LED supply switch, USB-C), the original Cardputer's carrier (charger, power path, boost and buck converters, the 74HC138 keyboard matrix, PDM microphone, I2S amplifier, IR, microSD, Grove), and the battery base (a 1400 mAh cell on a fuse, pogo pins, magnets, LEGO-compatible holes). Designators repeat between the module and the carrier (U1-U4, D1-D4, J1-J3, R1-R7, C1-C25...), so each module-side designator here carries '(on the Stamp-S3A)'. Rails: +5VIN (USB 5 V via the module's fuse), BAT (the internal cell), VBAT_IN (charger output and switched cell), VBAT_OUT (after Q1, or +5VIN through D1), +5VOUT (SY7088 boost, for the Grove port), +3.3V / VDD_3V3 (SY8089 on the carrier and JW5712 on the module, one net), BL_3V3 (switched by GPIO38), AMP_VDD (the amplifier's, through FB1) and DGND (the amplifier's ground). Against the Cardputer-Adv, which shares the module and the case: a GPIO key matrix instead of the TCA8418, an NS4168 amplifier and an SPM1423 microphone instead of the ES8311 codec, NS4150B and analog microphone, no IMU, no headphone jack, no EXT header, and 120 mAh inside plus 1400 mAh in the base. The board reached the bench on 2026-12-24: so far only read-only reads of the chip, its flash and its eFuses are in (schematic/bench/), and nothing else here is measured. Open until it is, and so left out: which carrier pads the base's pogo pins reach and whether the base cell joins the internal one behind the power switch; the CN809J threshold the unit carries (4.00 V by the datasheet, not printed); the key operating force of this unit (260 or 160 gf, by build date); the straps the ROM latches with the microphone on G46 and a key line on G3; whether a key can wake the chip from deep sleep; the backlight level below which the RGB LED loses its supply; the display panel's offsets and color order as the firmware will drive it; the places on a unit of the top edge's buttons, switch and IR LED, which measurements.json places first on a vendor photo of the edge; the case material (schematic/README.md and sources.md list the rest). The back label is not drawn yet, though M5Stack's v1.1 print holds a straight-on photo of it whose texts are read here (sources.md).",
   "sources": {
     "v11-docs": {
       "url": "https://docs.m5stack.com/en/core/Cardputer_v1.1",
@@ -1491,6 +1504,12 @@
       "kind": "vendor_docs",
       "checked": "2026-12-10",
       "notes": "The vendor's keyboard reader for the original Cardputer and the v1.1: outputs G8, G9, G11, inputs G13, G15, G3, G4, G5, G6, G7 with INPUT_PULLUP, eight address steps a scan, a key reading low when pressed."
+    },
+    "bench-identity": {
+      "title": "Chip, flash ID and eFuses of the owner's Cardputer v1.1 (Kleidos boards bench record cardputer-v11/schematic/bench/2026-12-24-esptool-chip-flash-efuse.md)",
+      "kind": "measured",
+      "checked": "2026-12-24",
+      "method": "Read only, over the module's USB-C (USB-Serial/JTAG) in ROM download mode, case closed: esptool v5.7.0 chip-id and flash-id, espefuse v5.7.0 summary; nothing written to flash or eFuse. The stock image's layout from a read-flash backup of the whole flash the same day."
     }
   }
 }

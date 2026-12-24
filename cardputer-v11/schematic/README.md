@@ -7,7 +7,7 @@ SPDX-License-Identifier: MIT
 
 Kleidos boards: the Cardputer v1.1's connectivity in KiCad, documented from the vendor's public documentation, with Kleidos additions and corrections listed on page 1 (sources below and in `netlist.yaml`): every part, pin and net of the carrier board and of the Stamp-S3A core module that sits on it, with the values the vendor documents, laid out with this project's own layout and symbols. It tells what connects where and how: pull-ups and pull-downs with their values, series parts, the filter and protection parts on each interface, every rail and what feeds it, and the ESP32-S3 GPIO of every signal.
 
-It was drawn on 2026-12-10, before the board reached the bench: no entry rests on a probe, and what a probe would settle is under "Open questions".
+It was drawn on 2026-12-10, before the board reached the bench. The first bench record, of 2026-12-24, holds read-only reads of the chip, its flash and its eFuses ([`bench/`](bench/)); K12 and K14 cite it, and what the other probes would settle is under "Open questions".
 
 [`cardputer-v11.pdf`](cardputer-v11.pdf) has the seven pages, made to be read on a screen and followed by clicking; the export also writes one SVG per page into `svg/`, which git does not keep. Both are drawn with the Kleidos KiCad kit ([`_shared/kicad/`](../../_shared/kicad/), copied from the brand repository). The pages are A2, as the Cardputer-Adv's.
 
@@ -61,9 +61,11 @@ The connections were taken, pin by pin, from the netlist Altium wrote into each 
 
 The base sheet holds P1 (2P@1.25, the cell), F1 (fuse 0805 6V 2A) and the pads JP1-JP4: P1 pin 1 through F1 to VBAT, which reaches JP1 and JP3; P1 pin 2 on GND with JP2 and JP4. The base's pogo pins and which carrier pads they touch are on no sheet, so it is not drawn: drawing its VBAT and GND would join nets the print does not join.
 
+The bench record in [`bench/`](bench/), taken on 2026-12-24 on the bench unit with its case closed, over its USB-C: the chip's identity, the flash's JEDEC ID and the eFuses, read only ([`2026-12-24-esptool-chip-flash-efuse.md`](bench/2026-12-24-esptool-chip-flash-efuse.md)).
+
 ## Kleidos additions and corrections
 
-There are 15: 13 additions and 2 corrections, each in `kleidos` in `netlist.yaml`, marked on the drawing in amber and listed with its source on page 1; the triage is [`improvements.md`](improvements.md). K1-K6 are the Cardputer-Adv's K1-K6 on the same circuit (the v1.1 carrier's power path has the Adv's designators and values, but R4 and R6); K7-K15 are the Adv's module entries, on the same module file, with the bench citations left out because no probe has run on a v1.1.
+There are 15: 13 additions and 2 corrections, each in `kleidos` in `netlist.yaml`, marked on the drawing in amber and listed with its source on page 1; the triage is [`improvements.md`](improvements.md). K1-K6 are the Cardputer-Adv's K1-K6 on the same circuit (the v1.1 carrier's power path has the Adv's designators and values, but R4 and R6); K7-K15 are the Adv's module entries, on the same module file, with the Adv's bench citations left out because they are of another carrier; K12 and K14 cite the v1.1's own record instead.
 
 | Ids | What | Source |
 | --- | --- | --- |
@@ -73,8 +75,8 @@ There are 15: 13 additions and 2 corrections, each in `kleidos` in `netlist.yaml
 | K6 | +3.3V from U4 SY8089 is 0.6 V × (1 + 68K / 15K) = 3.32 V | AN_SY8089/SY8089A Rev 0.9A, pp. 2, 4 |
 | K7, K8 | ANT101 is a 2.4 GHz 3D antenna; U103 a WS2812B-2020. Marked on ANT_FEED and GPIO21 | the Stamp-S3A documentation page, specifications |
 | K9 | Correction: J102's block, titled "Type-A USB", is a USB-C port (`USB-TYPEC`, CC pull-downs R101, R102) | the Cardputer v1.1 and Stamp-S3A pages |
-| K10-K13 | The straps: GPIO0 weak pull-up, GPIO3 floating, GPIO45 and GPIO46 weak pull-downs; GPIO0 and GPIO46 pick the boot mode, GPIO45 the VDD_SPI voltage. On this board G3 is a key line and G46 the microphone's DAT | ESP32-S3 datasheet v2.2, Tables 3-1, 3-3, 3-4 |
-| K14 | FLASH_VCC is 3.3 V, the FN8's VDD_SPI voltage | ESP32-S3 datasheet v2.2, Tables 1-1, 3-4 |
+| K10-K13 | The straps: GPIO0 weak pull-up, GPIO3 floating, GPIO45 and GPIO46 weak pull-downs; GPIO0 and GPIO46 pick the boot mode, GPIO45 the VDD_SPI voltage unless an eFuse forces it, as the bench unit's does. On this board G3 is a key line and G46 the microphone's DAT | ESP32-S3 datasheet v2.2, Tables 3-1, 3-3, 3-4; for K12, [`bench/2026-12-24-esptool-chip-flash-efuse.md`](bench/2026-12-24-esptool-chip-flash-efuse.md) |
+| K14 | FLASH_VCC is 3.3 V, the FN8's VDD_SPI voltage; on the bench unit the eFuses force it (`VDD_SPI_FORCE`, `VDD_SPI_TIEH` set) | ESP32-S3 datasheet v2.2, Tables 1-1, 3-4; [`bench/2026-12-24-esptool-chip-flash-efuse.md`](bench/2026-12-24-esptool-chip-flash-efuse.md) |
 | K15 | Correction: C114 is 12pF; the print writes `12pF 12pF` | the Stamp-S3 schematic v0.3.3 itself (C109 on the crystal's other pin) |
 
 ## Files
@@ -83,6 +85,7 @@ There are 15: 13 additions and 2 corrections, each in `kleidos` in `netlist.yaml
 | --- | --- | --- |
 | `netlist.yaml` | The facts: every component, its value, the vendor's sheet, each pin and its net; aliases, rails, ESP32 GPIO map, every pull-up and pull-down; the Kleidos additions and corrections | hand |
 | `improvements.md` | The triage of every candidate addition or correction, with its evidence and status, and the bench probes that would settle what is open | hand |
+| `bench/` | The bench records, one per probe: the board's state, the commands, the results and what they prove | hand |
 | `layout.yaml` | How it is drawn: our symbols, which symbol each part takes, the sheets, blocks and rows, the power tree, the revision history | hand |
 | `cardputer-v11.kicad_sch` + six child `.kicad_sch`, `cardputer-v11.kicad_sym`, `kleidos.kicad_sym`, `cardputer-v11.kicad_pro`, `sym-lib-table` | The KiCad project | generated |
 | `links.json` | Where each link of the PDF lands, the named destinations and the bookmarks | generated |
@@ -113,7 +116,7 @@ The committed PDF is a fresh export in KiCad 10.0.9's container, as CI's schemat
 Each names what would settle it; the ids are those of [`improvements.md`](improvements.md).
 
 - **Where the base lands (T10, P04).** The base's sheet puts its cell on two pads per pole, and no document says which carrier pads its pogo pins touch: JP3/JP4, on the internal cell behind the power switch, or JP1/JP2, on VBAT_IN. A continuity meter between the base's pins and the carrier's pads, base fitted, settles it.
-- **The straps with this carrier (T05, P02).** G46 carries the microphone's DAT and G3 a key line; the ROM's boot line on the unit (`boot:0x..`) gives what they latch. K10-K13 rest on the datasheet alone until then.
+- **The straps with this carrier (T05, P02).** G46 carries the microphone's DAT and G3 a key line; the ROM's boot line on the unit (`boot:0x..`), or the latched GPIO_STRAP_REG, gives what they latch. K10, K11 and K13 rest on the datasheet alone until then; GPIO45 (K12) does not set the flash supply on the bench unit, whose eFuses do.
 - **The rails and the charge current on the bench (T06, P03).** K6 (3.32 V), BOOST_OUT's 5.03 V by the printed formula and K5's 0.30 A are computed, not measured.
 - **The NS4168's CTRL level (T03).** The datasheet the vendor links is in Chinese and was not read; until it is, nothing is added about what CTRL on VDD selects.
 - **The SPM1423's SELECT on GND (T04).** Which clock edge the data comes on with SELECT low is the microphone datasheet's, not read for this drawing.

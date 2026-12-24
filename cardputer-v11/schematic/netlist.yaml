@@ -15,8 +15,10 @@
 # which every connection here matches. Values come from the printed pages, except
 # where a Kleidos addition or correction (the "kleidos" list, each marked on the
 # drawing and listed on page 1 with its source) adds what a primary source makes
-# certain: a datasheet or the vendor's other documents. No bench record yet: the
-# board had not reached the bench when this file was written.
+# certain: a datasheet, the vendor's other documents or a bench record
+# (schematic/bench/). Drawn on 2026-12-10, before the board reached the bench;
+# the first record, read-only reads of the chip, its flash and its eFuses, is of
+# 2026-12-24.
 #
 # Conventions:
 # - pins are the vendor's pin numbers;
@@ -213,7 +215,7 @@ rails:   # nominal: the voltage the net's name states (3V3, 5V), USB's 5 V for V
   FLASH_VCC:
     nominal: "3.3 V"
     from: U101
-    what: "The ESP32-S3FN8's VDD_SPI pin (29), decoupled by C104 and C126: the supply of the flash in the package, 3.3 V (the FN8's VDD_SPI voltage) from VDD3P3_RTC through RSPI; GPIO45, unconnected, latches low unless something drives it, which selects 3.3 V unless an eFuse forces VDD_SPI."
+    what: "The ESP32-S3FN8's VDD_SPI pin (29), decoupled by C104 and C126: the supply of the flash in the package, 3.3 V (the FN8's VDD_SPI voltage) from VDD3P3_RTC through RSPI; GPIO45, unconnected, latches low unless something drives it, which selects 3.3 V unless an eFuse forces VDD_SPI, as the bench unit's eFuses do."
   DGND:
     nominal: "0 V"
     from: R26
@@ -369,7 +371,7 @@ kleidos:   # Kleidos additions to and corrections of the vendor's print: each ma
     element: {gpio: GPIO45}
     source:
       type: datasheet
-      cite: "ESP32-S3 datasheet v2.2, Tables 3-1, 3-4, pp. 32, 34"
+      cite: "ESP32-S3 datasheet v2.2, Tables 3-1, 3-4, pp. 32, 34; bench/2026-12-24-esptool-chip-flash-efuse.md (the bench unit's VDD_SPI_FORCE is set)"
   - id: K13
     kind: addition
     what: "GPIO46 is a strap with a weak pull-down: with GPIO0 it picks the boot mode, low for download boot."
@@ -379,11 +381,11 @@ kleidos:   # Kleidos additions to and corrections of the vendor's print: each ma
       cite: "ESP32-S3 datasheet v2.2, Tables 3-1, 3-3, pp. 32-33"
   - id: K14
     kind: addition
-    what: "FLASH_VCC is 3.3 V, the FN8's VDD_SPI voltage, from VDD3P3_RTC through RSPI."
+    what: "FLASH_VCC is 3.3 V, the FN8's VDD_SPI voltage, from VDD3P3_RTC through RSPI; the bench unit's eFuses force it."
     element: {rail: FLASH_VCC}
     source:
       type: datasheet
-      cite: "ESP32-S3 datasheet v2.2, Table 1-1, p. 13, Table 3-4, p. 34"
+      cite: "ESP32-S3 datasheet v2.2, Table 1-1, p. 13, Table 3-4, p. 34; bench/2026-12-24-esptool-chip-flash-efuse.md (VDD_SPI_FORCE and VDD_SPI_TIEH set)"
   - id: K15
     kind: correction
     what: "C114 is 12pF, X101's second load capacitor beside C109."

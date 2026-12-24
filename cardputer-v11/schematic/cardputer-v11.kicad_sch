@@ -6,8 +6,8 @@
 	(paper "A2")
 	(title_block
 		(title "M5Stack Cardputer v1.1 (K132-V11): Contents")
-		(date "2026-12-10")
-		(rev "1")
+		(date "2026-12-24")
+		(rev "2")
 		(company "Kleidos boards: connectivity documented from the vendor's public documentation")
 		(comment 1 "Sources: M5Stack Cardputer (2023-09-18) and Stamp-S3 v0.3.3 schematics; README.md")
 		(comment 2 "Values as documented. Layout and symbols: Kleidos boards")
@@ -563,7 +563,7 @@
 		)
 		(uuid "42817fe3-898e-5ea8-9ffb-b009b29a5273")
 	)
-	(text "Every part, pin and net of the Cardputer v1.1, with the values the vendor\ndocuments: connectivity documented from the vendor's public documentation,\nwith Kleidos additions and corrections listed on page 1 (M5Stack's\nCardputer schematic of 2023-09-18, which the v1.1 page links, the\nStamp-S3 schematic v0.3.3, the docs pages and the datasheets each entry\ncites; README.md and netlist.yaml beside this file). Drawn before the\nboard reached the bench: no entry rests on a probe yet.\nLayout and symbols are this project's. No footprints, no PCB, no part\nnumbers beyond the documented ones. Values are as the vendor prints\nthem (10KΩ, 10K/1%, 22uF), but where an entry below says otherwise.\nA value of NC means not fitted: that part is marked DNP.\nPages 2 and 3 are the carrier's two sheets, page 4 the module's.\nBoth number their parts from 1, so the module's are numbered +100\nhere (its U1 is U101, its M1, the module's pins, is M101).\nThe module's pins land on the carrier's sockets P1 and P2. A net\nthey share takes the carrier's name (GPIO8 on the module is G8).\nGI and GO are the vendor's names for the Grove pair (GPIO1, GPIO2).\nNets the vendor left unnamed carry names of ours (U2_FB, SD_CS...).\nThe battery base's own sheet is not drawn (README.md).\nZones: numbered columns and rows A-H, 50 mm apart, printed in the border."
+	(text "Every part, pin and net of the Cardputer v1.1, with the values the vendor\ndocuments: connectivity documented from the vendor's public documentation,\nwith Kleidos additions and corrections listed on page 1 (M5Stack's\nCardputer schematic of 2023-09-18, which the v1.1 page links, the\nStamp-S3 schematic v0.3.3, the docs pages and the datasheets each entry\ncites; README.md and netlist.yaml beside this file). Drawn before the\nboard reached the bench; K12 and K14 also cite its first bench record.\nLayout and symbols are this project's. No footprints, no PCB, no part\nnumbers beyond the documented ones. Values are as the vendor prints\nthem (10KΩ, 10K/1%, 22uF), but where an entry below says otherwise.\nA value of NC means not fitted: that part is marked DNP.\nPages 2 and 3 are the carrier's two sheets, page 4 the module's.\nBoth number their parts from 1, so the module's are numbered +100\nhere (its U1 is U101, its M1, the module's pins, is M101).\nThe module's pins land on the carrier's sockets P1 and P2. A net\nthey share takes the carrier's name (GPIO8 on the module is G8).\nGI and GO are the vendor's names for the Grove pair (GPIO1, GPIO2).\nNets the vendor left unnamed carry names of ours (U2_FB, SD_CS...).\nThe battery base's own sheet is not drawn (README.md).\nZones: numbered columns and rows A-H, 50 mm apart, printed in the border."
 		(exclude_from_sim no)
 		(at 215.9 103.48 0)
 		(effects
@@ -1286,7 +1286,7 @@
 		)
 		(uuid "2a0f5435-047c-5549-aff3-33e0de58dc46")
 	)
-	(text "3-4, pp. 32, 34"
+	(text "3-4, pp. 32, 34;"
 		(exclude_from_sim no)
 		(at 300.99 239.98 0)
 		(effects
@@ -1297,40 +1297,7 @@
 		)
 		(uuid "7900a908-8b01-5da9-9729-447bc78e35be")
 	)
-	(text "addition"
-		(exclude_from_sim no)
-		(at 222.25 242.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f5ddd01a-1db5-5065-b0d6-d7b8ee1fce15")
-	)
-	(text "GPIO46 is a strap with a weak pull-down: with GPIO0 it"
-		(exclude_from_sim no)
-		(at 236.22 242.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fe919303-2fec-58fd-9440-2accae687c69")
-	)
-	(text "picks the boot mode, low for download boot."
-		(exclude_from_sim no)
-		(at 236.22 245.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "44e6487d-1332-56e4-b410-4d97702ea5d6")
-	)
-	(text "datasheet: ESP32-S3 datasheet v2.2, Tables 3-1,"
+	(text "bench/2026-12-24-esptool-chip-flash-efuse.md"
 		(exclude_from_sim no)
 		(at 300.99 242.52 0)
 		(effects
@@ -1339,9 +1306,9 @@
 			)
 			(justify left)
 		)
-		(uuid "5449b20e-5bc4-5c13-abca-1e83b84e7cd1")
+		(uuid "ae296fb2-3e72-55fe-b2c0-e2bdcf44d8d2")
 	)
-	(text "3-3, pp. 32-33"
+	(text "(the bench unit's VDD_SPI_FORCE is set)"
 		(exclude_from_sim no)
 		(at 300.99 245.06 0)
 		(effects
@@ -1350,7 +1317,7 @@
 			)
 			(justify left)
 		)
-		(uuid "888883bd-aaa1-51e5-881b-bba73236a863")
+		(uuid "df6f31e1-2ee6-5472-84f9-cb595b1aeeba")
 	)
 	(text "addition"
 		(exclude_from_sim no)
@@ -1361,9 +1328,9 @@
 			)
 			(justify left)
 		)
-		(uuid "cc2992de-a187-5a08-84ed-57e2110d1b25")
+		(uuid "f5ddd01a-1db5-5065-b0d6-d7b8ee1fce15")
 	)
-	(text "FLASH_VCC is 3.3 V, the FN8's VDD_SPI voltage, from"
+	(text "GPIO46 is a strap with a weak pull-down: with GPIO0 it"
 		(exclude_from_sim no)
 		(at 236.22 247.6 0)
 		(effects
@@ -1372,9 +1339,9 @@
 			)
 			(justify left)
 		)
-		(uuid "a4cc74dc-94ed-5c35-b700-10eacc926ed4")
+		(uuid "fe919303-2fec-58fd-9440-2accae687c69")
 	)
-	(text "VDD3P3_RTC through RSPI."
+	(text "picks the boot mode, low for download boot."
 		(exclude_from_sim no)
 		(at 236.22 250.14 0)
 		(effects
@@ -1383,9 +1350,9 @@
 			)
 			(justify left)
 		)
-		(uuid "f55f1709-4cf7-5565-a953-622f242c204e")
+		(uuid "44e6487d-1332-56e4-b410-4d97702ea5d6")
 	)
-	(text "datasheet: ESP32-S3 datasheet v2.2, Table 1-1,"
+	(text "datasheet: ESP32-S3 datasheet v2.2, Tables 3-1,"
 		(exclude_from_sim no)
 		(at 300.99 247.6 0)
 		(effects
@@ -1394,9 +1361,9 @@
 			)
 			(justify left)
 		)
-		(uuid "8a8a3005-41f8-5291-93df-85548e1db6d3")
+		(uuid "5449b20e-5bc4-5c13-abca-1e83b84e7cd1")
 	)
-	(text "p. 13, Table 3-4, p. 34"
+	(text "3-3, pp. 32-33"
 		(exclude_from_sim no)
 		(at 300.99 250.14 0)
 		(effects
@@ -1405,11 +1372,99 @@
 			)
 			(justify left)
 		)
+		(uuid "888883bd-aaa1-51e5-881b-bba73236a863")
+	)
+	(text "addition"
+		(exclude_from_sim no)
+		(at 222.25 252.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cc2992de-a187-5a08-84ed-57e2110d1b25")
+	)
+	(text "FLASH_VCC is 3.3 V, the FN8's VDD_SPI voltage, from"
+		(exclude_from_sim no)
+		(at 236.22 252.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a4cc74dc-94ed-5c35-b700-10eacc926ed4")
+	)
+	(text "VDD3P3_RTC through RSPI; the bench unit's eFuses force"
+		(exclude_from_sim no)
+		(at 236.22 255.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f55f1709-4cf7-5565-a953-622f242c204e")
+	)
+	(text "it."
+		(exclude_from_sim no)
+		(at 236.22 257.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3047acf8-654e-5f6f-9cfd-dc185a61bc1e")
+	)
+	(text "datasheet: ESP32-S3 datasheet v2.2, Table 1-1,"
+		(exclude_from_sim no)
+		(at 300.99 252.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8a8a3005-41f8-5291-93df-85548e1db6d3")
+	)
+	(text "p. 13, Table 3-4, p. 34;"
+		(exclude_from_sim no)
+		(at 300.99 255.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
 		(uuid "af107b77-c5d0-57ca-86fe-9d90a50dcadd")
+	)
+	(text "bench/2026-12-24-esptool-chip-flash-efuse.md"
+		(exclude_from_sim no)
+		(at 300.99 257.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "299ecb6f-94bb-5573-a313-334815098b73")
+	)
+	(text "(VDD_SPI_FORCE and VDD_SPI_TIEH set)"
+		(exclude_from_sim no)
+		(at 300.99 260.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "91efb9a6-fb36-52a4-bee3-54a7a235fe1a")
 	)
 	(text "correction"
 		(exclude_from_sim no)
-		(at 222.25 252.68 0)
+		(at 222.25 262.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1420,7 +1475,7 @@
 	)
 	(text "C114 is 12pF, X101's second load capacitor beside C109."
 		(exclude_from_sim no)
-		(at 236.22 252.68 0)
+		(at 236.22 262.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1431,7 +1486,7 @@
 	)
 	(text "The vendor's print: the value printed twice, 12pF 12pF"
 		(exclude_from_sim no)
-		(at 236.22 255.22 0)
+		(at 236.22 265.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1442,7 +1497,7 @@
 	)
 	(text "vendor-doc: Stamp-S3 schematic v0.3.3, p. 1:"
 		(exclude_from_sim no)
-		(at 300.99 252.68 0)
+		(at 300.99 262.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1453,7 +1508,7 @@
 	)
 	(text "both printed fields read 12pF, as C109 on X101's"
 		(exclude_from_sim no)
-		(at 300.99 255.22 0)
+		(at 300.99 265.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1464,7 +1519,7 @@
 	)
 	(text "other pin does"
 		(exclude_from_sim no)
-		(at 300.99 257.76 0)
+		(at 300.99 267.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1643,7 +1698,7 @@
 	)
 	(text "K13"
 		(exclude_from_sim no)
-		(at 215.9 242.52 0)
+		(at 215.9 247.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1657,7 +1712,7 @@
 	)
 	(text "K14"
 		(exclude_from_sim no)
-		(at 215.9 247.6 0)
+		(at 215.9 252.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1671,7 +1726,7 @@
 	)
 	(text "K15"
 		(exclude_from_sim no)
-		(at 215.9 252.68 0)
+		(at 215.9 262.84 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1685,7 +1740,7 @@
 	)
 	(text "Revision history"
 		(exclude_from_sim no)
-		(at 215.9 266.65 0)
+		(at 215.9 276.81 0)
 		(effects
 			(font
 				(size 2 2)
@@ -1697,7 +1752,7 @@
 	)
 	(text "Rev"
 		(exclude_from_sim no)
-		(at 215.9 273 0)
+		(at 215.9 283.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1709,7 +1764,7 @@
 	)
 	(text "Date"
 		(exclude_from_sim no)
-		(at 222.25 273 0)
+		(at 222.25 283.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1721,7 +1776,7 @@
 	)
 	(text "Change"
 		(exclude_from_sim no)
-		(at 236.22 273 0)
+		(at 236.22 283.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1733,8 +1788,8 @@
 	)
 	(polyline
 		(pts
-			(xy 215.9 274.6)
-			(xy 314.96 274.6)
+			(xy 215.9 284.76)
+			(xy 314.96 284.76)
 		)
 		(stroke
 			(width 0.15)
@@ -1747,7 +1802,7 @@
 	)
 	(text "1"
 		(exclude_from_sim no)
-		(at 215.9 276.34 0)
+		(at 215.9 286.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1758,7 +1813,7 @@
 	)
 	(text "2026-12-10"
 		(exclude_from_sim no)
-		(at 222.25 276.34 0)
+		(at 222.25 286.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1769,7 +1824,7 @@
 	)
 	(text "First drawing, before the board reached the bench: every part, pin and"
 		(exclude_from_sim no)
-		(at 236.22 276.34 0)
+		(at 236.22 286.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1780,7 +1835,7 @@
 	)
 	(text "net of the carrier's two sheets and the module's sheet, from the"
 		(exclude_from_sim no)
-		(at 236.22 278.88 0)
+		(at 236.22 289.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1791,7 +1846,7 @@
 	)
 	(text "vendor's public documentation, with Kleidos additions K1-K15 from the"
 		(exclude_from_sim no)
-		(at 236.22 281.42 0)
+		(at 236.22 291.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1802,7 +1857,7 @@
 	)
 	(text "datasheets and the vendor's pages."
 		(exclude_from_sim no)
-		(at 236.22 283.96 0)
+		(at 236.22 294.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1810,6 +1865,61 @@
 			(justify left)
 		)
 		(uuid "6012d3fb-602b-5d15-9784-63496fc0a89c")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 215.9 296.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4b53f2ef-5fa6-524b-8753-e0e1fdc26613")
+	)
+	(text "2026-12-24"
+		(exclude_from_sim no)
+		(at 222.25 296.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fbdd3b88-83f6-54d8-b62b-4f8233b1dab0")
+	)
+	(text "The first bench record, read-only reads of the chip, its flash and its"
+		(exclude_from_sim no)
+		(at 236.22 296.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c3da4a55-82e9-56c7-a7c6-1d8d64fa9fbf")
+	)
+	(text "eFuses: K12 and K14 cite it, and FLASH_VCC is 3.3 V by eFuse on the"
+		(exclude_from_sim no)
+		(at 236.22 299.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "550e130f-86ca-5027-ac27-d2b51c6d2126")
+	)
+	(text "bench unit."
+		(exclude_from_sim no)
+		(at 236.22 301.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d0e208e6-5323-5d01-bd91-dfbf45ccd4fa")
 	)
 	(sheet_instances
 		(path "/"
