@@ -23,8 +23,8 @@
     "origin_x_mm": 20.75,
     "origin_y_mm": 2.95,
     "native_orientation": "landscape",
-    "firmware_rotation_deg": null,
-    "note": "Controller and resolution: the v1.1 page (ST7789V2, 1.14 inch, 240 x 135). The active area is the 1.14 inch glass's, as on the ADV (board.json). The origin is the ADV front's: the v1.1 front photo shows the window at the same place in the same top shell: its dark area spans x 20.95 to 45.84 and y 3.35 to 17.80 mm on the 7.47 px/mm registration of sources.md, within 0.2 mm of the ADV's 20.75, 45.66 and 17.79 (1.5 px of that photo); its top edge reads 0.4 mm low because the vendor's demo screen lights a bar there. firmware_rotation_deg is null: the Kleidos firmware has no v1.1 variant yet, so there is no DISPLAY_ROTATION to repeat."
+    "firmware_rotation_deg": 270,
+    "note": "Controller and resolution: the v1.1 page (ST7789V2, 1.14 inch, 240 x 135). The active area is the 1.14 inch glass's, as on the ADV (board.json). The origin is the ADV front's: the v1.1 front photo shows the window at the same place in the same top shell: its dark area spans x 20.95 to 45.84 and y 3.35 to 17.80 mm on the 7.47 px/mm registration of sources.md, within 0.2 mm of the ADV's 20.75, 45.66 and 17.79 (1.5 px of that photo); its top edge reads 0.4 mm low because the vendor's demo screen lights a bar there. firmware_rotation_deg is the Kleidos firmware's DISPLAY_ROTATION 3 for this board (variants/cardputer_v11/variant.h), three quarter turns, the ADV's value; the direction the picture faces has not been checked by eye on a unit."
   },
   "buttons": [
     {
