@@ -7,7 +7,7 @@ SPDX-License-Identifier: MIT
 
 What `measurements.json`, `svg/front.svg`, `svg/top.svg`, `svg/left.svg` and `model/` were taken on. The vendor files themselves are not kept here: product photos, drawings and CAD files stay the property of M5Stack and are cited by address only (`NOTICE.md`). The numbers taken from them are in `measurements.json` and in the Cardputer block of `_shared/emit_front_svg.py` (`append_cardputer_v11_brand_panel`), whose docstring says which figure came from which view.
 
-The board had not reached the bench when this folder was written (2026-12-10). It reached it on 2026-12-24, and so far only the chip, its flash and its eFuses have been read there (`schematic/bench/`): the drawings, the measurements and the model are still not measured on a unit.
+The board had not reached the bench when this folder was written (2026-12-10). It reached it on 2026-12-24, and the records of `schematic/bench/` hold the chip, its flash, its eFuses and the wiring of the keyboard matrix: the drawings, the measurements and the model are still not measured on a unit.
 
 | Source | Address | Used for |
 | --- | --- | --- |
