@@ -773,11 +773,12 @@
         "pads": "JP1 and JP3 on VBAT, JP2 and JP4 on GND",
         "other": "two magnets and LEGO-compatible holes (vendor page)"
       },
-      "notes": "A separate board in the base, with a sheet of its own (M5Cardputer_Base.pdf). The cell the product photo shows in the base is printed RS 602866 1400mAh 3.7V 5.18Wh, against the label's 602870. Which carrier pads the base's two pogo pins reach (J1's JP3/JP4 behind the power switch, or JP1/JP2 on VBAT_IN) no document states: open until the unit is on the bench.",
+      "notes": "A separate board in the base, with a sheet of its own (M5Cardputer_Base.pdf). The cell the product photo shows in the base is printed RS 602866 1400mAh 3.7V 5.18Wh, against the label's 602870. Which carrier pads the base's two pogo pins reach (J1's JP3/JP4 behind the power switch, or JP1/JP2 on VBAT_IN) no document states: open until probe P04. The bench unit wears its base, marked 1400 mAh (schematic/bench/2026-12-26-key-line-pulls.md); no discharge has measured the cell.",
       "src": [
         "v11-docs",
         "v11-docs-print",
-        "base-schematic"
+        "base-schematic",
+        "bench-key-lines"
       ]
     },
     {
@@ -963,15 +964,16 @@
             "S11/S12 ...": "G6",
             "S13/S14, S27/S28, S41/S42, S55/S56": "G7"
           },
-          "notes": "Top row: the odd key of each pair on Y7, the even on Y3; second row Y6 / Y2; third row Y5 / Y1; bottom row Y4 / Y0. No pull-up is drawn on the key lines."
+          "notes": "Top row: the odd key of each pair on Y7, the even on Y3; second row Y6 / Y2; third row Y5 / Y1; bottom row Y4 / Y0. No pull-up is drawn on the key lines; on the bench unit G3 has one all the same, 10 to 14 kohm as computed from its voltage against the internal pulls, and the other six have none (schematic/bench/2026-12-26-key-line-pulls.md)."
         }
       ],
-      "notes": "The version-change table: on 2025-08-02 the key operating force changed from 260 gf to 160 gf, so a unit's force depends on when it was built. The same 56 switches and R27-R34 sit in the Cardputer-Adv, scanned there by a TCA8418. Read by a standalone key probe on the bench unit (2026-12-25): each key on the cell the sheet draws; with no diodes, W, E and R held together also read T, with G3, where only R was held, at 777 mV; two keys held on one key line read as both, the line at 786 to 799 mV against 5 mV for one key (the ESP32-S3's ADC, not a meter) (schematic/bench/2026-12-25-74hc138-key-matrix.md).",
+      "notes": "The version-change table: on 2025-08-02 the key operating force changed from 260 gf to 160 gf, so a unit's force depends on when it was built. The same 56 switches and R27-R34 sit in the Cardputer-Adv, scanned there by a TCA8418. Read by a standalone key probe on the bench unit (2026-12-25): each key on the cell the sheet draws; with no diodes, W, E and R held together also read T, with G3, where only R was held, at 777 mV; two keys held on one key line read as both, the line at 786 to 799 mV against 5 mV for one key (the ESP32-S3's ADC, not a meter) (schematic/bench/2026-12-25-74hc138-key-matrix.md). With no key down, a line let go from 0 V reads high on the internal pull-up after 9 to 10 us on G13 and G15 and 4 to 5 us on the other five (schematic/bench/2026-12-26-key-line-pulls.md).",
       "src": [
         "v11-docs",
         "v11-docs-print",
         "v11-schematic",
-        "bench-keys"
+        "bench-keys",
+        "bench-key-lines"
       ]
     },
     {
@@ -1516,6 +1518,12 @@
       "kind": "measured",
       "checked": "2026-12-25",
       "method": "Two images over the module's USB-C: a Kleidos cardputer_v11_debug build for the pads against their pull-downs, and a standalone ESP-IDF key probe for the 56 keys pressed by hand, six combinations and the key lines' voltages on the ESP32-S3's own ADC. No meter and no I2C address scan."
+    },
+    "bench-key-lines": {
+      "title": "The key lines' pulls and rise times on the owner's Cardputer v1.1, and its base (Kleidos boards bench record cardputer-v11/schematic/bench/2026-12-26-key-line-pulls.md)",
+      "kind": "measured",
+      "checked": "2026-12-26",
+      "method": "Two Kleidos cardputer_v11_debug builds over the module's USB-C, no key down: each key line's level and voltage on the ESP32-S3's own ADC under each internal pull, and its rise time on the pull-up. The base and its mark as the owner read them on the unit. No meter."
     }
   }
 }
