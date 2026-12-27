@@ -124,7 +124,7 @@
           "USB_D-": "GPIO19 (pin 25)",
           "USB_D+": "GPIO20 (pin 26)"
         },
-        "strapping_note": "Strapping pins (datasheet Table 3-1): GPIO0 weak pull-up, GPIO3 floating, GPIO45 and GPIO46 weak pull-downs. GPIO0 and GPIO46 pick the boot mode (GPIO0 low and GPIO46 low: download boot), GPIO45 the VDD_SPI voltage (low: 3.3 V, unless an eFuse forces it; Table 3-4), which on the bench unit an eFuse does. On the v1.1 carrier G3 is a key line of the keyboard matrix and G46 the microphone's data output (through R16 33 ohm); what the ROM latches with them attached is not measured yet.",
+        "strapping_note": "Strapping pins (datasheet Table 3-1): GPIO0 weak pull-up, GPIO3 floating, GPIO45 and GPIO46 weak pull-downs. GPIO0 and GPIO46 pick the boot mode (GPIO0 low and GPIO46 low: download boot), GPIO45 the VDD_SPI voltage (low: 3.3 V, unless an eFuse forces it; Table 3-4), which on the bench unit an eFuse does. On the v1.1 carrier G3 is a key line of the keyboard matrix and G46 the microphone's data output (through R16 33 ohm); with both attached the bench unit latched GPIO0 high, GPIO46 low, GPIO45 low and GPIO3 high (the ROM's boot:0x2b, schematic/bench/2026-12-25-boot-strap.md); whether a key was held on G3's line at the reset that latched it is not known.",
         "bench_unit_identity": "ESP32-S3 (QFN56) revision v0.2: PKG_VERSION 0, WAFER_VERSION_MAJOR 0, WAFER_VERSION_MINOR 2; feature line 'Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded Flash 8MB (GD)'; USB mode USB-Serial/JTAG",
         "vdd_spi_source_bench_unit": "eFuse: VDD_SPI_FORCE and VDD_SPI_TIEH burned (VDD_SPI on VDD3P3_RTC_IO, 3.3 V), so the GPIO45 strap does not set the flash supply on the bench unit"
       },
@@ -191,7 +191,8 @@
         "stamp-s3a-docs",
         "v11-docs-print",
         "stamp-schematic",
-        "bench-identity"
+        "bench-identity",
+        "bench-straps"
       ]
     },
     {
@@ -514,7 +515,7 @@
       "connects_to": [
         {
           "to": "esp32-s3fn8",
-          "bus": "SPI (write-only, with D/C line)",
+          "bus": "SPI (one data line for writes and reads, with D/C line)",
           "pins": {
             "DISP_BL": "G38",
             "RST": "G33",
@@ -522,14 +523,16 @@
             "DAT (MOSI)": "G35",
             "SCK": "G36",
             "CS": "G37"
-          }
+          },
+          "notes": "The sheet draws no read line, and none is needed: on the bench unit the controller answers its register and memory reads on G35, at 6.15 MHz (schematic/bench/2026-12-27-panel-battery-audio-microsd.md)."
         }
       ],
       "src": [
         "v11-docs",
         "v11-docs-print",
         "stamp-schematic",
-        "v11-schematic"
+        "v11-schematic",
+        "bench-parts"
       ]
     },
     {
@@ -541,11 +544,18 @@
         "resolution_px": [
           240,
           135
-        ]
+        ],
+        "id_bytes_bench_unit": "0x81 0x81 0xB3 (RDDID)",
+        "memory_px": [
+          240,
+          320
+        ],
+        "firmware_window": "135 x 240 from column 52, row 40 of the controller's memory, MADCTL 0x68 (MX, MV, BGR), inversion on, 16 bits a pixel"
       },
-      "notes": "The vendor's specification table: Display ST7789V2@1.14 Inch, 240 x 135px.",
+      "notes": "The vendor's specification table: Display ST7789V2@1.14 Inch, 240 x 135px. It answers as an ST7789 on the bench unit; the reads cannot tell a V2 from another ST7789. firmware_window is what the Kleidos firmware sets (variants/cardputer_v11/variant.h), read back from the controller's registers and memory (schematic/bench/2026-12-27-panel-battery-audio-microsd.md); that the glass shows exactly those columns and rows, and the colors, has not been checked by eye.",
       "src": [
-        "v11-docs"
+        "v11-docs",
+        "bench-parts"
       ]
     },
     {
@@ -800,11 +810,12 @@
           }
         }
       ],
-      "notes": "Divider from VBAT_IN (R8 100 kohm) to GND (R12 100 kohm), midpoint on G10 with C10 100 nF; the vendor pin map lists G10 as Battery ADC.",
+      "notes": "Divider from VBAT_IN (R8 100 kohm) to GND (R12 100 kohm), midpoint on G10 with C10 100 nF; the vendor pin map lists G10 as Battery ADC. On the bench unit, on USB with the cell nearly full, G10 reads 2085 to 2086 mV on the ESP32-S3's own ADC, 4.17 V when doubled (schematic/bench/2026-12-27-panel-battery-audio-microsd.md); the ratio has not been checked against a meter.",
       "src": [
         "v11-docs",
         "v11-docs-print",
-        "v11-schematic"
+        "v11-schematic",
+        "bench-parts"
       ]
     },
     {
@@ -998,11 +1009,12 @@
           "notes": "G43 also drives the amplifier's LRCLK (through R23): one clock line for both, so the microphone and the speaker cannot run at once with these pins as wired."
         }
       ],
-      "notes": "The case prints Mic and DataG46 ClkG43 on the panel left of the screen.",
+      "notes": "The case prints Mic and DataG46 ClkG43 on the panel left of the screen. On the bench unit it answers: clocked at 2.048 MHz on G43, G46 carries a converter's noise, 7 to 9 counts RMS in a quiet room (schematic/bench/2026-12-27-panel-battery-audio-microsd.md). That it hears a sound is not shown yet.",
       "src": [
         "v11-docs",
         "v11-docs-print",
-        "v11-schematic"
+        "v11-schematic",
+        "bench-parts"
       ]
     },
     {
@@ -1035,12 +1047,13 @@
           "notes": "C19, C20 1 nF from each speaker line to DGND."
         }
       ],
-      "notes": "Its ground DGND joins GND at one point through R26 0 ohm. The vendor's driver library drives it on I2S port 1 with BCK G41, WS G43, DOUT G42.",
+      "notes": "Its ground DGND joins GND at one point through R26 0 ohm. The vendor's driver library drives it on I2S port 1 with BCK G41, WS G43, DOUT G42. On the bench unit the ESP32-S3 streams whole sounds on those three pins (schematic/bench/2026-12-27-panel-battery-audio-microsd.md); the amplifier has no line back, so that it plays them is a check by ear, not made yet.",
       "src": [
         "v11-docs",
         "v11-docs-print",
         "v11-schematic",
-        "m5unified"
+        "m5unified",
+        "bench-parts"
       ]
     },
     {
@@ -1126,10 +1139,12 @@
           "notes": "No pull-up is drawn on any card line. ESD: D9-D12 PESDNC2FD3V3B on the four signals, D13 PESDNC2FD5VB on +3.3V."
         }
       ],
+      "notes": "On the bench unit a 16 GB microSDHC card mounts at 20 MHz on these pins and reads back whole what is written to it, with the ESP32-S3's internal pull-up on MISO (schematic/bench/2026-12-27-panel-battery-audio-microsd.md).",
       "src": [
         "v11-docs",
         "v11-docs-print",
-        "v11-schematic"
+        "v11-schematic",
+        "bench-parts"
       ]
     },
     {
@@ -1375,7 +1390,7 @@
       ]
     }
   ],
-  "notes": "Two boards make the product, and a third sits in its base: the Stamp-S3A core module (SoC, crystal, antenna, 3.3 V buck, LCD and RGB LED supply switch, USB-C), the original Cardputer's carrier (charger, power path, boost and buck converters, the 74HC138 keyboard matrix, PDM microphone, I2S amplifier, IR, microSD, Grove), and the battery base (a 1400 mAh cell on a fuse, pogo pins, magnets, LEGO-compatible holes). Designators repeat between the module and the carrier (U1-U4, D1-D4, J1-J3, R1-R7, C1-C25...), so each module-side designator here carries '(on the Stamp-S3A)'. Rails: +5VIN (USB 5 V via the module's fuse), BAT (the internal cell), VBAT_IN (charger output and switched cell), VBAT_OUT (after Q1, or +5VIN through D1), +5VOUT (SY7088 boost, for the Grove port), +3.3V / VDD_3V3 (SY8089 on the carrier and JW5712 on the module, one net), BL_3V3 (switched by GPIO38), AMP_VDD (the amplifier's, through FB1) and DGND (the amplifier's ground). Against the Cardputer-Adv, which shares the module and the case: a GPIO key matrix instead of the TCA8418, an NS4168 amplifier and an SPM1423 microphone instead of the ES8311 codec, NS4150B and analog microphone, no IMU, no headphone jack, no EXT header, and 120 mAh inside plus 1400 mAh in the base. The board reached the bench on 2026-12-24: its records (schematic/bench/) hold read-only reads of the chip, its flash and its eFuses, and the wiring of the keyboard matrix (2026-12-25), and nothing else here is measured. Open until it is, and so left out: which carrier pads the base's pogo pins reach and whether the base cell joins the internal one behind the power switch; the CN809J threshold the unit carries (4.00 V by the datasheet, not printed); the key operating force of this unit (260 or 160 gf, by build date); the straps the ROM latches with the microphone on G46 and a key line on G3; whether a key can wake the chip from deep sleep; the backlight level below which the RGB LED loses its supply; the display panel's offsets and color order as the firmware will drive it; the places on a unit of the top edge's buttons, switch and IR LED, which measurements.json places first on a vendor photo of the edge; the case material (schematic/README.md and sources.md list the rest). The back label is not drawn yet, though M5Stack's v1.1 print holds a straight-on photo of it whose texts are read here (sources.md).",
+  "notes": "Two boards make the product, and a third sits in its base: the Stamp-S3A core module (SoC, crystal, antenna, 3.3 V buck, LCD and RGB LED supply switch, USB-C), the original Cardputer's carrier (charger, power path, boost and buck converters, the 74HC138 keyboard matrix, PDM microphone, I2S amplifier, IR, microSD, Grove), and the battery base (a 1400 mAh cell on a fuse, pogo pins, magnets, LEGO-compatible holes). Designators repeat between the module and the carrier (U1-U4, D1-D4, J1-J3, R1-R7, C1-C25...), so each module-side designator here carries '(on the Stamp-S3A)'. Rails: +5VIN (USB 5 V via the module's fuse), BAT (the internal cell), VBAT_IN (charger output and switched cell), VBAT_OUT (after Q1, or +5VIN through D1), +5VOUT (SY7088 boost, for the Grove port), +3.3V / VDD_3V3 (SY8089 on the carrier and JW5712 on the module, one net), BL_3V3 (switched by GPIO38), AMP_VDD (the amplifier's, through FB1) and DGND (the amplifier's ground). Against the Cardputer-Adv, which shares the module and the case: a GPIO key matrix instead of the TCA8418, an NS4168 amplifier and an SPM1423 microphone instead of the ES8311 codec, NS4150B and analog microphone, no IMU, no headphone jack, no EXT header, and 120 mAh inside plus 1400 mAh in the base. The board reached the bench on 2026-12-24: its records (schematic/bench/) hold read-only reads of the chip, its flash and its eFuses, the straps the ROM latched, the wiring of the keyboard matrix and its key lines' pulls, and what the panel's controller, the battery divider, the microphone and the microSD slot answer. Everything else here is the vendor's documents', not measured. Open until measured, and so left out: which carrier pads the base's pogo pins reach and whether the base cell joins the internal one behind the power switch; the CN809J threshold the unit carries (4.00 V by the datasheet, not printed); the key operating force of this unit (260 or 160 gf, by build date); what GPIO3 latches at a power-up with no key held; whether a key can wake the chip from deep sleep; the backlight level below which the RGB LED loses its supply; whether the glass shows exactly the window the firmware fills, and in the right colors; the battery divider's ratio against a meter; whether the speaker sounds and the microphone hears; the places on a unit of the top edge's buttons, switch and IR LED, which measurements.json places first on a vendor photo of the edge; the case material (schematic/README.md and sources.md list the rest). The back label is not drawn yet, though M5Stack's v1.1 print holds a straight-on photo of it whose texts are read here (sources.md).",
   "sources": {
     "v11-docs": {
       "url": "https://docs.m5stack.com/en/core/Cardputer_v1.1",
@@ -1524,6 +1539,18 @@
       "kind": "measured",
       "checked": "2026-12-26",
       "method": "Two Kleidos cardputer_v11_debug builds over the module's USB-C, no key down: each key line's level and voltage on the ESP32-S3's own ADC under each internal pull, and its rise time on the pull-up. The base and its mark as the owner read them on the unit. No meter."
+    },
+    "bench-straps": {
+      "title": "The straps latched by the owner's Cardputer v1.1 (Kleidos boards bench record cardputer-v11/schematic/bench/2026-12-25-boot-strap.md)",
+      "kind": "measured",
+      "checked": "2026-12-25",
+      "method": "The ROM's boot line over the module's USB-C, twice on one day, decoded with the ESP32-S3 Technical Reference Manual v1.8, Register 6.15."
+    },
+    "bench-parts": {
+      "title": "The panel's controller, the battery divider, the audio lines and the microSD slot of the owner's Cardputer v1.1 (Kleidos boards bench record cardputer-v11/schematic/bench/2026-12-27-panel-battery-audio-microsd.md)",
+      "kind": "measured",
+      "checked": "2026-12-27",
+      "method": "Three Kleidos cardputer_v11_debug builds over the module's USB-C, nobody at the board: the controller's registers and memory read back, G10 on the ESP32-S3's own ADC, the speaker's stream, the microphone's level and a microSDHC card written and read back. No meter, no eye and no ear."
     }
   }
 }
